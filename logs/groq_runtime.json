@@ -251,6 +251,60 @@
       "estimated": false,
       "prompt_tokens": 2234,
       "completion_tokens": 1580
+    },
+    {
+      "at": 1796083876.2435439,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3063,
+      "estimated": false,
+      "prompt_tokens": 2025,
+      "completion_tokens": 1038
+    },
+    {
+      "at": 1796083941.2439682,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3714,
+      "estimated": false,
+      "prompt_tokens": 2549,
+      "completion_tokens": 1165
+    },
+    {
+      "at": 1796084006.244235,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3614,
+      "estimated": false,
+      "prompt_tokens": 2574,
+      "completion_tokens": 1040
+    },
+    {
+      "at": 1796084071.244692,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3680,
+      "estimated": false,
+      "prompt_tokens": 2674,
+      "completion_tokens": 1006
+    },
+    {
+      "at": 1796084136.245103,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3322,
+      "estimated": false,
+      "prompt_tokens": 2264,
+      "completion_tokens": 1058
+    },
+    {
+      "at": 1796084201.245498,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3467,
+      "estimated": false,
+      "prompt_tokens": 2583,
+      "completion_tokens": 884
     }
   ],
   "cache": {
@@ -951,7 +1005,146 @@
         ]
       },
       "model": "openai/gpt-oss-120b"
+    },
+    "e933c4b9667c3694165b106c1e31718738e01e69444c863733103086008eb85b": {
+      "at": 1796083878.8523762,
+      "data": {
+        "projects": [
+          {
+            "name": "cursor/plugins",
+            "category": "Marketplace de plugins pour l'IDE Cursor",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Un dépôt contenant des plugins officiels pour l'IDE Cursor, destinés aux développeurs qui souhaitent enrichir leur environnement de travail avec des outils comme Teaching ou Continual Learning. Il cible les utilisateurs de Cursor cherchant à automatiser des tâches de productivité ou de gestion de connaissances.",
+            "workflow": "Entrée : l'utilisateur installe un plugin via le manifeste `.cursor-plugin/plugin.json` ; Traitement : le plugin s'intègre à Cursor, expose des commandes ou des règles (ex. skills, rules, MCP) ; Résultat : l'utilisateur bénéficie de nouvelles fonctionnalités (ex. plan de pratique, mise à jour incrémentale de la mémoire) . Sources : [S1] décrit la structure du dépôt et les plugins disponibles, mais ne précise pas les performances ou les limites d'exécution.",
+            "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Utiliser le plugin Teaching pour planifier des sessions d'apprentissage et suivre la progression ; Résultat : Génération automatique de plans de pratique et de rétrospectives, réduisant le temps de préparation\n• Utilisateur : Équipe de produit ; Tâche : Intégrer le plugin Continual Learning pour enrichir la mémoire d'un agent IA avec des transcriptions de réunions ; Résultat : Mise à jour incrémentale de la base de connaissances de l'agent, améliorant la pertinence des réponses",
+            "products": "• Cible : PME de services numériques ; Produit : Plateforme SaaS qui propose les plugins Cursor comme services hébergés avec UI web ; difference : Supprime la dépendance à l'IDE local, offre un tableau de bord centralisé et un abonnement mensuel\n• Cible : Indépendants créateurs de contenu ; Produit : Extension navigateur qui expose les fonctionnalités Teaching via une interface web légère ; difference : Permet d'accéder aux plans de pratique sans installer Cursor, élargissant la base d'utilisateurs",
+            "monetization": "Acheteur : PME ou indépendant ; Raison de payer : gain de temps sur la gestion de connaissances et l'automatisation de tâches répétitives ; Unité facturée : abonnement mensuel par utilisateur ; Modèle : abonnement SaaS avec période d'essai gratuite, prix hypothétique 15‑30 €/mois selon le nombre de plugins activés.",
+            "build_plan": "Périmètre limité : héberger les plugins existants sur une API Node.js ; Brique réutilisée : code source des plugins et manifestes du dépôt ; Travail à ajouter : UI web, authentification, facturation Stripe, conteneurisation Docker ; Exclusions : développement de nouveaux plugins natifs ; Dépendances : Node.js, FastAPI possible pour le backend, Vercel/Fly.io pour le déploiement ; Coût estimé : hébergement cloud (~10 €/mois) + licences éventuelles ; Délai : 4‑6 semaines conditionnel selon disponibilité du développeur.",
+            "limitations": "Contraintes établies : licence MIT mentionnée dans le README, mais non vérifiée pour chaque plugin ([S1]) ; inconnues : performances en production, compatibilité avec versions futures de Cursor, support multilingue ; Maintenance : mise à jour des plugins et du marketplace requis régulièrement.",
+            "next_step": "Réaliser un test d'intégration en déployant le plugin Teaching sur un environnement de staging et mesurer le temps de génération du plan ; poser à un utilisateur potentiel la question : « Quel problème rencontrez‑vous aujourd’hui pour structurer vos sessions d’apprentissage ? »",
+            "assessment": "Score 7 reflète la pertinence du dépôt pour créer des outils de productivité ciblant les développeurs, mais l'absence de données de marché et de validation technique limite l'évaluation. Fit_score 5 par défaut faute de profil détaillé. Les preuves proviennent uniquement de [S1]; aucune donnée supplémentaire n'est disponible.",
+            "evidence_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "753a84feeea3ad861e54d8f479fca9d4f9ac3cc0ceadb1f6de09b188650cf816": {
+      "at": 1796083944.173032,
+      "data": {
+        "projects": [
+          {
+            "name": "firecrawl/firecrawl",
+            "category": "Infrastructure de connaissance / SDK de scraping et recherche web",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Firecrawl fournit une API et des SDK (TypeScript, Go, JavaScript) pour rechercher, extraire et interagir avec du contenu web, destiné aux agents IA qui ont besoin d'informations actualisées. Il cible les développeurs d'agents autonomes et les équipes produit qui veulent enrichir leurs modèles avec des données en temps réel.",
+            "workflow": "Entrée : URL ou requête de recherche → Traitement : le serveur Firecrawl (local ou Cloud) rend la page, exécute le JavaScript si nécessaire, extrait le texte en Markdown ou JSON, génère éventuellement une capture d’écran → Résultat : données structurées prêtes à être consommées par un LLM. Limites : dépend du moteur de rendu (Chrome/Playwright) et de la capacité du serveur ; les quotas Cloud ne sont pas détaillés dans les extraits [S1].",
+            "use_cases": "• Utilisateur : Développeur d’assistant juridique ; Tâche : Récupérer les derniers textes de loi et résumés de jurisprudence via une recherche ciblée ; Résultat : Documents Markdown nettoyés et métadonnées structurées intégrés directement dans le prompt LLM\n• Utilisateur : Agence de marketing digital ; Tâche : Scraper les pages produit de concurrents pour alimenter un tableau comparatif automatisé ; Résultat : CSV contenant titres, prix, descriptions, avec captures d’écran pour validation humaine",
+            "products": "• Cible : PME de conseil en conformité ; Produit : Plateforme SaaS qui combine Firecrawl avec un moteur de questions‑réponses sur la législation française ; differential : Ajoute un index local des documents légaux et un UI no‑code, alors que Firecrawl ne fournit que l’extraction brute\n• Cible : Freelance créateur de contenu ; Produit : Extension Chrome qui utilise Firecrawl Local pour transformer n’importe quelle page en brouillon Markdown ; differential : Intégration directe dans le navigateur et stockage local, contrairement au service Cloud de Firecrawl",
+            "monetization": "Acheteur : PME, consultants, créateurs indépendants ; reason to pay : Gain de temps sur la collecte de données fiables, réduction du coût d’appels API multiples ; unit : abonnement mensuel par projet ou paiement à l’usage (pages scrappées) ; model : Freemium : 100 pages/mois gratuites, puis 0,02 €/page + forfait premium 49 €/mois incluant le support et le rendu JavaScript ; price hypothesis : Basé sur le coût d’infrastructure (serveur headless, stockage) et la valeur perçue d’une donnée prête à l’emploi",
+            "build_plan": "scope : Déployer Firecrawl Local sur Docker, ajouter une couche API REST custom pour le tableau de bord ; reused bricks : SDK JavaScript, serveur Node.js fourni dans le repo ; work to add : UI React + authentification (Supabase), facturation Stripe, monitoring des quotas ; exclusions : Gestion avancée de la conformité RGPD (non couvert dans les extraits) ; dependencies : Docker, Playwright, Supabase, Stripe SDK ; Coûts estimés : Infrastructure cloud (~30 €/mois), licences éventuelles de Playwright, temps développeur estimé 120 h ; timeline : 4‑6 semaines si l’on part d’une base fonctionnelle",
+            "limitations": "established : Fonctionne sur pages dynamiques, retourne Markdown ou JSON, nécessite une clé API pour le Cloud [S1] ; unknown : Capacité de mise à l’échelle, SLA, licence exacte (non vérifiée) [S1] ; license : Non vérifiée dans les extraits ; maintenance : Mises à jour du moteur de rendu et des dépendances Node.js",
+            "next_step": "technical test : Déployer Firecrawl Local en local, exécuter le script d’exemple JavaScript pour vérifier le format de sortie ; user question : Quel type de données (texte, tableau, image) vous serait le plus utile à extraire automatiquement d’un site concurrent ?",
+            "assessment": "Score 7 : le projet offre une base solide d’extraction web adaptée aux agents IA, ce qui correspond aux priorités du profil (IA appliquée, wrappers SaaS). Fit_score 5 car aucune contrainte régionale ou de conformité n’est confirmée dans les extraits. Les preuves proviennent du README (features, Cloud vs Local) et de l’exemple SDK [S1, S3]; le reste reste non établi.",
+            "evidence_ids": [
+              "S1",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "d588a8d67a70db90fadac417cee5cfefeb07b0bbd4fd7836a003e82cd562c6cd": {
+      "at": 1796084073.8304522,
+      "data": {
+        "projects": [
+          {
+            "name": "openvinotoolkit/openvino",
+            "category": "Toolkit d'optimisation et de déploiement d'inférence IA",
+            "eligible": true,
+            "score": 8,
+            "fit_score": 5,
+            "summary": "OpenVINO est une boîte à outils open‑source permettant d’optimiser des modèles de deep learning et de les exécuter sur divers matériels. Elle cible les développeurs IA qui souhaitent réduire le temps d’inférence et exploiter le CPU, GPU ou VPU.",
+            "workflow": "Entrée : modèle entraîné (ex. PyTorch). → Traitement : conversion via `ov.convert_model` puis compilation avec `ov.Core().compile_model` pour le dispositif cible. → Résultat : objet modèle compilé prêt à recevoir des tenseurs et à renvoyer des prédictions. Limites : nécessite Python ≥ 3.11, dépend de numpy et de la disponibilité du matériel supporté [S1][S2].",
+            "use_cases": "1. Développeur d’application de vision industrielle : charge un modèle YOLOv11, l’optimise avec OpenVINO et l’intègre dans une chaîne de production pour détecter des défauts en temps réel. 2. Startup SaaS de chatbot LLM : convertit un modèle PyTorch en modèle OpenVINO, le compile pour CPU afin de proposer des réponses à faible latence dans un service web.",
+            "products": "1. Service d’optimisation IA en ligne : cible les PME qui veulent déployer leurs modèles sans expertise hardware, offre une interface web qui accepte un fichier modèle et renvoie un package OpenVINO prêt à l’emploi, différant du dépôt brut par l’automatisation du pipeline. 2. Bibliothèque Python « openvino‑wrapper » : cible les développeurs front‑end qui souhaitent appeler l’inférence depuis du JavaScript via WebAssembly, ajoute une couche d’API REST autour du runtime OpenVINO, ce qui n’existe pas dans le dépôt original.",
+            "monetization": "Acheteur : PME ou agence digitale. Raison de payer : gain de productivité grâce à une latence d’inférence réduite et à la portabilité multi‑device. Unité facturée : abonnement mensuel par instance déployée. Modèle : abonnement SaaS avec tarif de base hypothétique 49 €/mois, ajustable selon le nombre de requêtes.",
+            "build_plan": "Périmètre limité : créer une API REST qui encapsule `ov.Core().compile_model`. Brique réutilisée : le runtime OpenVINO déjà fourni. Travail à ajouter : wrapper HTTP (FastAPI), authentification, tableau de bord minimal. Exclusions : UI front‑end avancée, support de VPU spécifique. Dépendances : Python ≥ 3.11, FastAPI, Docker. Coût estimé : 0 $ pour le runtime, 30 $ / mois pour l’hébergement cloud (Vercel/Fly). Délai : 2‑3 semaines à temps plein (≈ 80‑120 h).",
+            "limitations": "Contraintes établies : nécessite du matériel compatible (CPU, GPU, VPU) et Python ≥ 3.11 [S2]. Inconnues : performances exactes sur chaque dispositif, support complet des modèles non‑PyTorch. Licence : Apache‑2.0 (à vérifier dans le dépôt). Maintenance : dépend du rythme de mise à jour d’Intel, coût potentiel de support commercial.",
+            "next_step": "Réaliser un test technique : convertir un petit modèle PyTorch en OpenVINO et mesurer le temps d’inférence sur le serveur cible. Question utilisateur : « Quel critère de latence ou de coût d’infrastructure vous empêche d’adopter votre modèle actuel en production ? »",
+            "assessment": "Score 8 reflète la maturité du toolkit (documentation, exemples, licence Apache) et son adéquation avec le profil technique (Python, IA, besoin de wrappers). Fit_score 5 par défaut car aucune contrainte régionale ou de délai n’est fournie. Les preuves proviennent des extraits README et pyproject.toml [S1][S2].",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "cb0247e701de4e3431441735537b231f6953c26b5d8ad150fdf205abc67af9a4": {
+      "at": 1796084139.0299249,
+      "data": {
+        "projects": [
+          {
+            "name": "cathrynlavery/diagram-design",
+            "category": "outil de génération de diagrammes (plugin/skill)",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "Diagram Design est un plugin/skill qui génère des diagrammes éditoriaux sous forme de fichier HTML autonome contenant du SVG. Il cible les développeurs et créateurs de contenu qui souhaitent automatiser la production de diagrammes sans recourir à des éditeurs graphiques manuels.",
+            "workflow": "Entrée : texte descriptif du diagramme fourni à l'agent (ex. via Claude Code). Traitement : l'agent interprète le texte, sélectionne un des 52 types de diagrammes, place les éléments sur une grille de 4 px et génère le SVG. Résultat : fichier HTML unique contenant le SVG exportable en PNG ou SVG. Limites : dépend du support de l'agent (Claude, Cursor, etc.) et ne propose pas d'édition manuelle du canvas [S1].",
+            "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Documenter une architecture micro‑services ; Résultat : Diagramme HTML/SVG intégré dans la documentation du repo, généré automatiquement à partir d'une description textuelle\n• Utilisateur : Marketeur produit ; Tâche : Créer des diagrammes de flux pour un guide utilisateur ; Résultat : Fichiers HTML prêts à être publiés sur le site web, sans besoin d'outil de dessin",
+            "products": "• Cible : PME souhaitant automatiser leurs docs techniques ; Produit : Service SaaS qui expose une API REST pour soumettre du texte et recevoir le HTML/SVG ; difference : Ajoute une couche d'authentification, facturation à l'usage et hébergement multi‑tenant, contrairement au dépôt brut qui nécessite un agent local\n• Cible : Agences de design ; Produit : Extension VS Code qui intègre le skill et permet de générer des diagrammes directement depuis l'éditeur ; difference : Interface UI intégrée, raccourcis clavier et prévisualisation en temps réel, alors que le dépôt original se limite à la ligne de commande",
+            "monetization": "Acheteur : PME ou agence ; reason to pay : Accès à une API fiable, support et quotas supérieurs aux limites gratuites des agents ; unit : appel d'API ; model : tarification à la consommation (ex. 0,01 € par diagramme) avec forfait mensuel de base ; price hypothesis : 10 € / mois pour 1 000 diagrammes, justifié par le gain de temps de génération automatisée",
+            "build_plan": "scope : Développer une API wrapper autour du skill existant ; reused bricks : Code du skill, génération SVG, grille de 4 px ; work to add : API HTTP (FastAPI), authentification JWT, facturation Stripe, tableau de bord admin ; exclusions : Interface graphique complète, éditeur de diagrammes manuel ; dependencies : FastAPI, Stripe SDK, Docker, hébergement Vercel/Fly.io ; cost estimate : ≈ 200 € / mois d'infrastructure cloud + 50 € / mois de licences éventuelles ; timeline : 4 à 6 semaines (prototype fonctionnel) sous condition de disponibilité du développeur",
+            "limitations": "Le skill ne fonctionne que sur les agents listés (Claude, Cursor, etc.) [S1]; aucune preuve de compatibilité avec d'autres environnements. Licence non vérifiée, il faut confirmer les droits de redistribution. Maintenance dépend du maintien du skill par l'auteur.",
+            "next_step": "Tester l'intégration du skill via l'API Claude Code avec un texte de diagramme simple ; demander à un développeur s'il préfère un fichier HTML autonome ou une API REST.",
+            "assessment": "Score 6 reflète la pertinence du dépôt pour créer un produit SaaS de génération de diagrammes, mais l'absence de licence claire et de preuves d'intégration large limite le potentiel. Le fit_score reste neutre (5) car le profil ne précise pas de contraintes sectorielles spécifiques.",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "73ee1dde180401b0d970268bf1b4633a191661cda74184c3fbf2682582e18ab1": {
+      "at": 1796084203.5164998,
+      "data": {
+        "projects": [
+          {
+            "name": "mvanhorn/last30days-skill",
+            "category": "agent‑skill / bibliothèque Python",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Un skill d'agent IA qui interroge Reddit, X, YouTube, Hacker News, Polymarket et le web puis génère un résumé synthétique. Destiné aux développeurs d’agents conversationnels qui ont besoin d’une veille automatisée.",
+            "workflow": "Entrée : texte du sujet demandé → Traitement : le skill lance des requêtes parallèles sur les sources listées, agrège les résultats, les classe par engagement et pertinence → Résultat : un JSON contenant les liens, extraits et un résumé structuré. Limites : aucune garantie d’exhaustivité, dépend de l’accès public aux APIs et aux quotas des plateformes (source S1).",
+            "use_cases": "• Utilisateur : Product manager d’une startup SaaS ; Tâche : Obtenir chaque semaine un aperçu des tendances du marché autour d’un nouveau produit ; Résultat : Rapport automatisé avec les articles, posts et métriques d’engagement pertinents\n• Utilisateur : Créateur de contenu vidéo ; Tâche : Collecter les dernières discussions et vidéos sur un sujet d’actualité ; Résultat : Liste de sources prêtes à être intégrées dans le script de la vidéo",
+            "products": "• Cible : PME souhaitant automatiser la veille concurrentielle ; Produit : Dashboard web SaaS qui intègre le skill et visualise les tendances en temps réel ; difference : Ajoute une interface UI, stockage des historiques et alertes personnalisées\n• Cible : Agences de marketing digital ; Produit : Plugin Chrome qui invoque le skill depuis le navigateur et injecte les résumés dans les outils de gestion de projet ; difference : Supprime le besoin de serveur dédié, fonctionne en mode client léger",
+            "monetization": "Abonnement mensuel par agence, facturé par utilisateur actif, modèle freemium avec 100 requêtes gratuites puis paiement à l’usage (ex. 0,01 € / requête). Le prix hypothétique repose sur la valeur du gain de temps et les coûts d’infrastructure cloud.",
+            "build_plan": "Réutiliser le code Python du skill (S1) et le CLI Rust comme worker (S3). Ajouter une API FastAPI, une base PostgreSQL pour stocker les historiques et un front Next.js. Exclusions : création d’un moteur de recherche propriétaire. Dépendances : OpenAI ou Claude pour le LLM, hébergement Vercel/Fly.io. Coût estimé : 200 € / mois d’infra, 40 h de développement initial.",
+            "limitations": "Licence non vérifiée, aucune preuve de conformité RGPD, dépendance aux quotas des plateformes externes, performances limitées par le réseau. Le code Rust n’est pas testé dans cet extrait (non établi dans les extraits).",
+            "next_step": "Tester le skill en mode local avec un sujet réel et mesurer le temps de réponse ; interroger un product manager sur la pertinence du format de résumé.",
+            "assessment": "Score 7 reflète la pertinence du concept pour la veille automatisée et la disponibilité d’un code fonctionnel (S1, S3). Le fit_score reste neutre (5) car le profil ne précise pas de contraintes sectorielles spécifiques. Manque de preuves sur la licence et la conformité légale.",
+            "evidence_ids": [
+              "S1",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
     }
   },
-  "next_call_at": 1796065857.1860464
+  "next_call_at": 1796084266.245498
 }
