@@ -305,6 +305,141 @@
       "estimated": false,
       "prompt_tokens": 2583,
       "completion_tokens": 884
+    },
+    {
+      "at": 1796095779.7960668,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3367,
+      "estimated": false,
+      "prompt_tokens": 2304,
+      "completion_tokens": 1063
+    },
+    {
+      "at": 1796095844.796516,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3428,
+      "estimated": false,
+      "prompt_tokens": 2154,
+      "completion_tokens": 1274
+    },
+    {
+      "at": 1796095909.7968318,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3624,
+      "estimated": false,
+      "prompt_tokens": 2282,
+      "completion_tokens": 1342
+    },
+    {
+      "at": 1796095974.7971745,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3552,
+      "estimated": false,
+      "prompt_tokens": 2156,
+      "completion_tokens": 1396
+    },
+    {
+      "at": 1796096039.7975593,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3515,
+      "estimated": false,
+      "prompt_tokens": 2090,
+      "completion_tokens": 1425
+    },
+    {
+      "at": 1796096104.7979536,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3526,
+      "estimated": false,
+      "prompt_tokens": 2190,
+      "completion_tokens": 1336
+    },
+    {
+      "at": 1796096169.7983043,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3284,
+      "estimated": false,
+      "prompt_tokens": 2190,
+      "completion_tokens": 1094
+    },
+    {
+      "at": 1796096234.7986615,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3283,
+      "estimated": false,
+      "prompt_tokens": 2045,
+      "completion_tokens": 1238
+    },
+    {
+      "at": 1796096299.799062,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3683,
+      "estimated": false,
+      "prompt_tokens": 2284,
+      "completion_tokens": 1399
+    },
+    {
+      "at": 1796096364.799459,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3560,
+      "estimated": false,
+      "prompt_tokens": 2384,
+      "completion_tokens": 1176
+    },
+    {
+      "at": 1796096429.799808,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3477,
+      "estimated": false,
+      "prompt_tokens": 2384,
+      "completion_tokens": 1093
+    },
+    {
+      "at": 1796096494.8001907,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3567,
+      "estimated": false,
+      "prompt_tokens": 2064,
+      "completion_tokens": 1503
+    },
+    {
+      "at": 1796096559.800637,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3578,
+      "estimated": false,
+      "prompt_tokens": 2214,
+      "completion_tokens": 1364
+    },
+    {
+      "at": 1796096624.800988,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3737,
+      "estimated": false,
+      "prompt_tokens": 2357,
+      "completion_tokens": 1380
+    },
+    {
+      "at": 1796096689.8014066,
+      "stream": "business",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3651,
+      "estimated": false,
+      "prompt_tokens": 2257,
+      "completion_tokens": 1394
     }
   ],
   "cache": {
@@ -1144,7 +1279,312 @@
         ]
       },
       "model": "openai/gpt-oss-120b"
+    },
+    "43f3bbace61a28c34e5c30495c84f1617433c657ce079109c10a7069a1e9c768": {
+      "at": 1796095782.4207578,
+      "data": {
+        "projects": [
+          {
+            "name": "anomalyco/opencode-rune",
+            "category": "Application desktop native & web (client)",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "OpenCode (Rune) est un client desktop réécrit en Rust, exécuté nativement sur macOS, Windows et Linux, et disponible dans le navigateur via WebGPU. Il cible les développeurs et les équipes qui souhaitent un éditeur de code ultra‑rapide et léger.",
+            "workflow": "Entrée : un fichier source ou un projet importé via l'interface du client → Traitement : le moteur Rune compile le code en temps réel, gère les extensions (annotations, dictation, notifications) grâce aux crates listées dans le workspace [ S2 ] → Résultat : affichage interactif du code, historique des modifications et possibilité d'exporter la session. Limites : la version web dépend de WebGPU (support matériel requis) et aucune exécution de code n’est fournie dans le dépôt [ S1 ].",
+            "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Éditer rapidement des scripts Python en profitant d’une interface ultra‑légère ; Résultat : Réduction du temps de chargement et de consommation mémoire par rapport aux IDE traditionnels\n• Utilisateur : Équipe produit ; Tâche : Collaborer sur des spécifications techniques via la fonctionnalité \"projects\" intégrée ; Résultat : Historique partagé et synchronisation instantanée sans serveur externe",
+            "products": "• Cible : PME tech ; Produit : Version SaaS hébergée du même client, accessible via navigateur uniquement ; difference : Supprime la dépendance native, ajoute un service de sauvegarde cloud et un tableau de bord d’administration\n• Cible : Agences créatives ; Produit : Wrapper qui expose les fonctionnalités d’annotation et de dictation comme API REST ; difference : Permet d’intégrer la prise de notes intelligente dans des outils internes sans déployer le client complet",
+            "monetization": "Acheteur : PME ou agence qui paie pour l’accès à la version SaaS ou à l’API. Raison : gain de productivité et réduction des coûts d’infrastructure locale. Unité facturée : abonnement mensuel par utilisateur ou appel d’API. Modèle : abonnement tiered (basique, pro, entreprise). Hypothèse de prix : 15 €/mois/utilisateur (basique) à 60 €/mois/utilisateur (entreprise), justifiée par le coût d’hébergement cloud et le support dédié.",
+            "build_plan": "Périmètre limité : créer une couche serveur Node.js/TypeScript qui expose les crates Rust via WebAssembly. Brique réutilisée : le workspace Rust existant [ S2 ]. Travail à ajouter : wrapper WASM, API auth, UI Next.js, stockage PostgreSQL. Exclusions : recompilation du moteur Rust côté client, support mobile natif. Dépendances : Docker, Vercel (frontend), Fly.io (backend). Coût estimé : 0 € (plan gratuit) pour le MVP, puis 30‑50 €/mois pour le hosting. Délai : 4‑6 semaines conditionnellement à la disponibilité d’un développeur Rust senior.",
+            "limitations": "Contraintes établies : dépendance à WebGPU pour la version web, licence MIT à vérifier pour usage commercial, besoin d’un serveur WASM pour exécuter le code Rust. Inconnues : performance réelle du wrapper API, support multi‑utilisateur, conformité RGPD (non étudiée).",
+            "next_step": "Réaliser un prototype technique : compiler le crate \"desktop-library\" en WASM et exposer une fonction simple via une API Node. Question à poser à un utilisateur potentiel : « Quel problème rencontrez‑vous aujourd’hui avec votre éditeur de code actuel ? »",
+            "assessment": "Score 7 reflète la solidité technique (Rust, architecture modulaire) et la pertinence pour le profil (full‑stack, besoin d’outils B2B). Fit_score 5 par défaut car aucune contrainte régionale ou de délai n’est explicitement satisfaite. Le manque de preuves concrètes sur la scalabilité SaaS et la conformité juridique est indiqué (« non établi dans les extraits »).",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "733fedc4c7eea0627c8c1b69db37ba518c6c4bdd629a0e56a89bdcaca852be84": {
+      "at": 1796095847.8255746,
+      "data": {
+        "projects": [
+          {
+            "name": "scottsturrock/open-suite",
+            "category": "outil de sécurité web (intercepting proxy)",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Open Suite est une suite open‑source d’interception de trafic HTTP et de tests de sécurité d’applications web. Elle cible les pentesters, bug bounty hunters et ingénieurs AppSec qui ont besoin d’un workflow similaire à Burp Suite sans licence propriétaire.",
+            "workflow": "Entrée : l'utilisateur configure le proxy (ex. : localhost :8080) et dirige son navigateur vers le proxy. Traitement : le trafic HTTP/HTTPS est capturé, affiché dans l’interface, puis l’utilisateur peut le modifier, le rejouer ou lancer des scans automatiques via le moteur OWASP ZAP intégré. Résultat : rapports de vulnérabilités classés par sévérité, logs complets et export possible. Sources : S1 décrit le téléchargement, le lancement et le tableau de bord après un scan. Limites : aucune preuve d’intégration CI/CD, de support multi‑plateforme (seulement AppImage Linux) et aucune mention de gestion d’authentification ou de conformité RGPD (non établi dans les extraits).",
+            "use_cases": "• Utilisateur : Pentester freelance ; Tâche : Analyser le surface d’attaque d’une application SaaS client en interceptant les requêtes et en lançant des scans automatiques. ; Résultat : Rapport détaillé des vulnérabilités avec classification par sévérité, exportable au format PDF.\n• Utilisateur : Équipe de sécurité d’une PME ; Tâche : Former des développeurs à la détection de failles XSS en utilisant le repeater intégré pour modifier les paramètres de requêtes en temps réel. ; Résultat : Sessions d’entraînement interactives et logs de chaque manipulation pour audit interne.",
+            "products": "• Cible : Agences de cybersécurité ; Produit : Plateforme SaaS hébergée d’Open Suite avec tableau de bord multi‑tenant, authentification SSO et stockage des rapports dans PostgreSQL. ; difference : Passage du modèle desktop à un service cloud partagé, réduction du besoin d’installation locale et ajout de fonctions de facturation.\n• Cible : Développeurs d’outils DevSecOps ; Produit : Bibliothèque Python wrapper autour du moteur ZAP d’Open Suite, exposant une API REST pour l’automatisation des scans dans les pipelines CI/CD. ; difference : Permet l’intégration directe dans les workflows d’intégration continue, alors que le dépôt original ne propose qu’une interface graphique.",
+            "monetization": "Acheteur : agences de cybersécurité ou équipes internes souhaitant un service hébergé. Raison de payer : accès à une infrastructure gérée, support SLA et fonctionnalités de facturation. Unité facturée : abonnement mensuel par utilisateur actif. Modèle économique : abonnement SaaS avec niveau freemium limité à 5 scans/mois, puis tarif à 30 €/mois par utilisateur (hypothèse à tester, justifiée par la valeur de gain de temps et les coûts d’infrastructure cloud).",
+            "build_plan": "Périmètre limité : création d’une version SaaS multi‑tenant en conteneur Docker, réutilisation du code Java existant et du moteur ZAP. Brique réutilisée : core Java d’Open Suite et le moteur ZAP. Travail à ajouter : interface web multi‑tenant (React/Next.js), authentification OAuth2, facturation Stripe, persistance PostgreSQL, scripts de déploiement Docker‑Compose. Exclusions : développement d’applications mobiles, support Windows/macOS natif. Dépendances : ZAP, Spring Boot, PostgreSQL, Stripe API, Vercel/Fly.io pour le front. Coût estimé : serveur cloud (≈ 30 €/mois), licences éventuelles de services tiers (Stripe fees). Délai : 6‑8 semaines conditionnellement, sous réserve de disponibilité d’un développeur full‑stack senior.",
+            "limitations": "Contraintes établies : uniquement Linux AppImage fourni, licence AGPL‑3.0 (requiert publication du code dérivé). Inconnues : performances sous charge élevée, compatibilité Windows/macOS, conformité RGPD (non établi dans les extraits). Maintenance : mise à jour du moteur ZAP et gestion des dépendances Java, coût potentiel de support continu.",
+            "next_step": "Réaliser un test technique : déployer l’AppImage dans un conteneur Docker et exposer une API REST minimale pour lancer un scan. Question à poser à un utilisateur potentiel : « Quel est le volume mensuel de scans que vous réalisez et quelles métriques de reporting sont indispensables pour votre équipe ? »",
+            "assessment": "Score 7 reflète la maturité du produit (fonctionnalités complètes, UI prête) et son alignement avec le profil (full‑stack, besoin d’outils B2B SaaS). Fit_score 5 car aucune contrainte de région ou de délai spécifique n’est fournie dans les sources. Le manque de preuves sur la scalabilité cloud, la conformité RGPD et le support multi‑plateforme est explicitement noté (non établi dans les extraits).",
+            "evidence_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "44f1705b83b4d8919c6864289d35924ed2e3a25ac4bc7e2325b9666eea1675e3": {
+      "at": 1796095912.9482489,
+      "data": {
+        "projects": [
+          {
+            "name": "elkar5334/thunderstore-mod-manager",
+            "category": "Application desktop de gestion de mods",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "Thunderstore Mod Manager est une application Windows open‑source permettant de découvrir, installer, mettre à jour et organiser des mods compatibles Thunderstore. Elle cible les joueurs qui souhaitent gérer facilement les mods de plusieurs jeux sans recourir à la ligne de commande.",
+            "workflow": "Entrée : l'utilisateur lance l'exécutable, sélectionne un jeu supporté puis parcourt le catalogue Thunderstore affiché dans l'interface graphique. Traitement : le client télécharge le fichier du mod, résout les dépendances déclarées, copie les fichiers dans le répertoire du jeu et met à jour le profil de mod. Résultat : le jeu démarre avec les mods activés, l'utilisateur peut basculer entre plusieurs profils. Sources : description du produit et fonctionnalités ([S1]), script de build qui montre l’utilisation d’Electron/Quasar pour le rendu ([S2]). Limites : aucune fonctionnalité de synchronisation cloud, dépendance à libvlc.dll, aucune API publique pour automatiser le processus.",
+            "use_cases": "• Utilisateur : Joueur solo ; Tâche : Installer rapidement le dernier mod de « Risk of Rain 2 » ; Résultat : Le mod est téléchargé, les dépendances résolues et appliqué en un clic, le jeu démarre avec le nouveau contenu.\n• Utilisateur : Studio indie ; Tâche : Maintenir plusieurs configurations de mods pour les tests internes ; Résultat : Création de profils distincts permettant de basculer entre des ensembles de mods testés sans réinstaller manuellement.",
+            "products": "• Cible : PME de jeux vidéo ; Produit : Service SaaS de gestion de mods en ligne avec stockage cloud des profils ; difference : Ajoute la synchronisation multi‑device, un tableau de bord web et une API REST pour automatiser les déploiements, ce qui dépasse la capacité locale du dépôt.\n• Cible : Freelance développeur d’outils ; Produit : Bibliothèque Node.js « thunderstore‑api » pour interroger le catalogue et installer des mods via script ; difference : Expose les fonctions de recherche et d’installation en tant que module réutilisable, permettant l’intégration dans des pipelines CI/CD ou des bots Discord.",
+            "monetization": "Acheteur : Studios indépendants ou créateurs de contenu ; reason to pay : Accès à la synchronisation cloud, support premium et API d’automatisation ; unit : abonnement mensuel par équipe ; model : Freemium : version de base gratuite, plan Pro à 12 €/mois incluant stockage cloud illimité et quotas d’API augmentés ; price hypothesis explanation : Le prix reflète la valeur perçue d’un gain de temps de configuration et la marge nécessaire pour l’infrastructure cloud (stockage, serveurs d’API).",
+            "build_plan": "scope : Ajout d’un backend Node.js + base de données PostgreSQL pour stocker les profils et les métadonnées de mods ; reused bricks : Code UI existant (Electron/Quasar), logique de résolution de dépendances déjà implémentée ; work to add : Implémenter une API REST, interface web de gestion, mécanisme d’authentification (OAuth2), stockage cloud (ex. Supabase) et CI/CD pour le déploiement ; exclusions : Refonte du moteur de rendu du jeu, support multiplateforme (macOS/Linux) – hors périmètre initial ; dependencies : Supabase/PostgreSQL, Express.js, OAuth2 provider, hébergement Vercel/Fly.io ; estimated costs : Infrastructure cloud ≈ 30 €/mois, licences éventuelles pour CI, temps de développement estimé 200 h ; timeline : 4‑6 semaines si l’équipe consacre 40 h/semaine (conditionnel selon disponibilité des API Thunderstore).",
+            "limitations": "established constraints : Fonctionne uniquement sous Windows, nécessite libvlc.dll, aucune API publique officielle de Thunderstore (s’appuie sur le site web). ; unknowns : Stabilité de l’API non documentée, impact de futures modifications du catalogue Thunderstore, conformité RGPD pour le stockage des profils utilisateurs. ; license : MIT (à vérifier dans le dépôt) – autorise réutilisation commerciale mais impose la mention du copyright. ; maintenance costs : Mises à jour régulières du client Electron, suivi des dépendances npm, support utilisateur.",
+            "next_step": "technical test : Développer un petit service qui interroge le catalogue Thunderstore via scraping et expose une route `/mods/:game` ; valider la fiabilité du parsing. ; user question : « Quels seraient les critères les plus importants pour vous dans un gestionnaire de mods cloud (synchronisation, partage de profils, sécurité) ? »",
+            "assessment": "Score 6 reflète la maturité du produit (application fonctionnelle, UI prête) et la pertinence pour le profil (Full‑Stack Engineer cherchant à transformer un outil local en service SaaS). Le fit_score reste neutre (5) car aucune contrainte régionale ou de délai n’est explicitée dans le profil. Les preuves proviennent des extraits README et package.json ; les aspects non couverts sont indiqués comme « non établi dans les extraits ».",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "6a91267f1b95c9ae92a9ec13ecdcdf04ee8972cf0be90d8ae243d4651a4a85ea": {
+      "at": 1796095978.4370348,
+      "data": {
+        "projects": [
+          {
+            "name": "vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
+            "category": "outil de bureau (desktop) pour gestion de plugins de jeux",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "Game Mod Load Order Manager est une application Windows open‑source qui trie automatiquement les plugins de jeux Bethesda (Starfield, Skyrim, Fallout, etc.). Elle cible les moddeurs qui souhaitent éviter les conflits de chargement sans recourir à la ligne de commande.",
+            "workflow": "Entrée : répertoire du jeu contenant les fichiers *.esp/*.esm. → Traitement : le programme analyse les dépendances déclarées dans chaque plugin, applique un algorithme de tri topologique et consulte la base de métadonnées communautaire pour détecter les conflits. → Résultat : liste ordonnée des plugins, affichage de warnings et possibilité d’appliquer le nouvel ordre. Limites : ne fonctionne que sous Windows, dépend d’une base de métadonnées locale qui peut être incomplète, aucune prise en charge de scripts de chargement personnalisés. [S1]",
+            "use_cases": "• Utilisateur : Moddeur indépendant ; Tâche : Organiser un pack de 50 mods pour Skyrim afin d’assurer la stabilité du jeu. ; Résultat : Le logiciel génère un ordre de chargement optimal et signale les conflits éventuels, réduisant le temps de test manuel de plusieurs heures.\n• Utilisateur : Studio de modding communautaire ; Tâche : Préparer une version test d’un mod majeur pour Starfield avant diffusion publique. ; Résultat : Le gestionnaire valide automatiquement les dépendances, évite les crashs liés à des plugins manquants et produit un rapport de compatibilité à inclure dans la documentation du mod.",
+            "products": "• Cible : PME de création de contenus vidéo‑gaming ; Produit : Service SaaS qui expose l’algorithme de tri via une API REST, permettant d’intégrer la validation de charge order dans des pipelines CI/CD de builds de mods. ; difference : Le dépôt original est une application desktop native ; le service SaaS ajoute une couche serveur, authentification et facturation à l’usage.\n• Cible : Indépendants souhaitant un outil multiplateforme ; Produit : Version Electron (ou Tauri) du gestionnaire, fonctionnant sous macOS et Linux, avec synchronisation cloud des métadonnées communautaires. ; difference : Extension de la portée système d’exploitation et ajout d’un stockage partagé, alors que le projet source ne supporte que Windows.",
+            "monetization": "Acheteur : Moddeurs professionnels ou studios de création de contenus ; reason to pay : Accès à une API fiable, support technique dédié, mise à jour automatique de la base de métadonnées et hébergement cloud sécurisé. ; unit : abonnement mensuel par projet de jeu ; model : Abonnement SaaS avec un niveau gratuit limité à 10 plugins triés par mois, puis 5 €/mois pour usage illimité. ; price hypothesis : Le prix repose sur la valeur du gain de temps (estimé à plusieurs heures de travail manuel) et les coûts d’infrastructure (serveurs modestes, stockage de métadonnées).",
+            "build_plan": "scope : Création d’une API FastAPI qui expose les fonctions de tri et de validation du dépôt original. ; reused bricks : Algorithme de tri, base de métadonnées communautaire, logique de détection de conflits (extraits du code C++). ; work to add : Wrapper Python/C++ (via pybind11 ou ctypes), serveur FastAPI, authentification JWT, tableau de bord React pour visualiser les résultats, CI/CD avec Docker. ; exclusions : Interface graphique Windows native, support de plugins non‑Bethesda. ; dependencies : Python 3.12+, FastAPI, pybind11, PostgreSQL pour stocker les métadonnées, Vercel/Fly.io pour le déploiement. ; cost estimate : Environ 120 h de développement (≈ 3 semaines à temps plein) + 30 $ / mois d’hébergement cloud minimal. ; timeline : 4‑6 semaines conditionnelles (développement + tests) si les dépendances C++ sont correctement encapsulées.",
+            "limitations": "established constraints : Fonctionne uniquement sous Windows, dépend d’une base de métadonnées communautaire qui n’est pas garantie à jour, licence MIT du code source à vérifier pour usage commercial. ; unknowns : Performance de l’API sous charge élevée, conformité RGPD pour la collecte de données de plugins, coût réel de maintenance de la base de métadonnées. ; license : MIT (à valider pour le wrapper et la redistribution SaaS). ; maintenance costs : Mise à jour régulière de la base de métadonnées, support client, hébergement serveur.",
+            "next_step": "technical test : Créer un petit wrapper Python qui appelle la fonction de tri C++ sur un jeu de 10 plugins et exposer le résultat via FastAPI. ; user question : Quel est le temps moyen que vous passez actuellement à ajuster manuellement l’ordre des plugins pour vos projets de modding ?",
+            "assessment": "Score 6 reflète la solidité technique du gestionnaire (tri automatisé, détection de conflits) mais la portée limitée à Windows et l’absence de composant serveur. Le fit_score 5 reste neutre car le profil recherche des outils SaaS rapides à prototyper ; le projet nécessite un effort de wrapper mais correspond aux compétences Python/FastAPI du développeur. Les preuves proviennent du README (S1) et du fichier de configuration du projet (S2).",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "673f1522a261e7777274a944b9a347bbee1324290ebb1e6020dec0c88e2d64a8": {
+      "at": 1796096172.6755962,
+      "data": {
+        "projects": [
+          {
+            "name": "Orixnova3899/windows-screen-upscaler",
+            "category": "application de bureau",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "Windows Screen Upscaler est une application native Windows qui permet d'agrandir en temps réel le contenu d'une fenêtre (jeux, vidéos, applications) en appliquant des algorithmes de mise à l'échelle GPU comme AMD FSR ou Anime4K. L'utilisateur cible est un professionnel ou un créateur qui travaille sous Windows et souhaite améliorer la netteté d'affichages à basse résolution.",
+            "workflow": "Entrée : sélection d'une fenêtre cible via l'interface graphique. Traitement : le logiciel capture le flux vidéo de la fenêtre, applique le filtre choisi (FSR, Anime4K ou shader HLSL) sur le GPU, puis rend le résultat sur le même écran ou sur un affichage secondaire. Résultat : l'utilisateur voit le contenu agrandi avec une qualité perçue supérieure. Limites : ne fonctionne que sous Windows 10/11, nécessite un GPU compatible et ne supporte pas les contenus protégés par DRM. [S1]",
+            "use_cases": "1. Un développeur de jeux indie teste rapidement comment son jeu apparaît sur des écrans haute résolution sans recompilation ; il sélectionne la fenêtre du jeu, active FSR et visualise le rendu en direct. 2. Un créateur de contenu vidéo veut visionner des tutoriels en basse résolution sur un moniteur 4K ; il cible la fenêtre du lecteur, applique Anime4K et obtient une image plus nette pour la prise de notes.",
+            "products": "1. Service SaaS \"Upscale‑Hub\" qui expose les mêmes algorithmes via une API REST, cible les agences de marketing qui automatisent le redimensionnement d'assets vidéo. Différence : le dépôt original est une appli locale, le produit propose un accès cloud, facturation à l'usage et gestion multi‑utilisateur. 2. Extension navigateur \"Upscale‑Now\" qui intègre les shaders FSR/Anime4K dans le rendu des pages web, cible les freelancers qui créent des présentations visuelles. Différence : transformation d'une application desktop en composant web léger, sans installation locale.",
+            "monetization": "Acheteur : agence de marketing ou freelance. Raison de payer : gain de temps et qualité d'image sans besoin d'outils de post‑production. Unité facturée : nombre de minutes de vidéo traitées ou nombre d'appels API. Modèle : abonnement mensuel de 49 € incluant 10 000 minutes, puis tarif à la minute (0,005 €). Hypothèse de prix basée sur le coût d'infrastructure GPU cloud et la valeur perçue du gain de productivité.",
+            "build_plan": "Périmètre limité : créer une API wrapper autour du moteur de mise à l'échelle existant (code C++/HLSL). Brique réutilisée : le moteur de scaling du dépôt. Travail à ajouter : serveur FastAPI, authentification JWT, facturation Stripe, tableau de bord React. Exclusions : développement de nouveaux algorithmes de scaling. Dépendances : libvlc, drivers GPU, conteneur Docker. Coût estimé : 120 h de développement (≈ 3 semaines à 40 h/semaine) + 30 € de serveur GPU mensuel. Délai : 3‑4 semaines conditionnel selon disponibilité des ressources GPU.",
+            "limitations": "Contraintes établies : ne fonctionne que sous Windows, nécessite un GPU compatible, licence MIT du code source. Inconnues : performance sur GPU intégrés, support Linux/macOS. Licence à vérifier pour usage commercial (MIT autorise, mais dépend des tiers). Coûts de maintenance : mise à jour des drivers GPU et des algorithmes FSR/Anime4K.",
+            "next_step": "Réaliser un prototype d'API qui expose une fonction d'upscale d'une image statique et mesurer le temps de traitement sur un GPU cloud. Question à poser à un potentiel client : « Quel volume de vidéos ou d'images devez‑vous upscaler chaque mois et quels critères de qualité sont indispensables ? »",
+            "assessment": "Score 6 reflète la disponibilité d'un code fonctionnel et d'une licence permissive, mais l'absence de composant serveur limite l'adaptabilité immédiate. Fit_score 5 car le profil recherche un prototype rapide et possède les compétences backend nécessaires, sans contrainte de plateforme. Le manque de preuves sur la scalabilité cloud et la tarification est explicitement indiqué (« non établi dans les extraits »).",
+            "evidence_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "9e8d6cb9f3c816b959566673bbed03c5dcb6cd3fe00fdf89f737d89860cca72c": {
+      "at": 1796096237.8026893,
+      "data": {
+        "projects": [
+          {
+            "name": "willowlab1083/roblox-enhanced-launcher",
+            "category": "Application desktop Windows",
+            "eligible": false,
+            "score": 4,
+            "fit_score": 5,
+            "summary": "Roblox Enhanced Launcher est une application Windows open‑source qui centralise le lancement, la configuration graphique et des extensions de contenu pour Roblox. Elle cible les joueurs souhaitant contrôler leur expérience sans passer par la ligne de commande.",
+            "workflow": "Entrée : l'utilisateur télécharge l'archive zip depuis la page Releases et lance l'exécutable. → Traitement : l'application lit le fichier de configuration locale, applique les paramètres graphiques, charge les mods (cursers, sons) et initialise le client Discord Rich Presence via libvlc. → Résultat : Roblox démarre avec les options sélectionnées et l'activité est affichée sur Discord. Sources : S1. Limites : ne fonctionne que sous Windows, dépend de libvlc et de la version officielle du client Roblox ; aucune prise en charge macOS ou Linux n’est mentionnée.",
+            "use_cases": "• Utilisateur : Joueur indépendant ; Tâche : Personnaliser les effets sonores et le curseur du jeu ; Résultat : Le client Roblox démarre avec les assets remplacés, offrant une expérience visuelle et auditive unique.\n• Utilisateur : Streamer Twitch ; Tâche : Afficher son activité Roblox en temps réel sur Discord ; Résultat : Les spectateurs voient le statut du streamer via Discord Rich Presence, augmentant l’engagement communautaire.",
+            "products": "• Cible : PME de formation en ligne ; Produit : Plateforme SaaS de gestion de sessions Roblox pour ateliers éducatifs ; difference : Ajoute une couche serveur d’orchestration, des comptes utilisateurs et un tableau de bord d’analyse d’usage, ce qui n’est pas présent dans le launcher autonome.\n• Cible : Agences de création de contenus numériques ; Produit : Wrapper web qui expose les fonctions de configuration du launcher via une API REST ; difference : Permet d’intégrer la configuration Roblox dans des workflows automatisés (Make, n8n) sans installer le client local.",
+            "monetization": "Acheteur : Agences ou formateurs souhaitant proposer des sessions Roblox contrôlées ; reason to pay : Accès à une interface centralisée, reporting d’usage et support dédié ; unit : abonnement mensuel par groupe d’utilisateurs actifs ; model : Abonnement SaaS (hypothèse de 15 €/mois par groupe de ≤10 utilisateurs, à tester) ; price range hypothesis : 10 €–30 € / mois selon le nombre de sessions et le niveau de support",
+            "build_plan": "scope : Création d’une API Node.js/FastAPI qui reproduit les réglages du launcher et expose un tableau de bord web ; reused bricks : Code de lecture de configuration et logique de modding du dépôt original (C#) via interop ou réécriture en Python/TS ; work to add : Interface web (React + Tailwind), serveur d’authentification, persistance PostgreSQL, intégration Discord API, packaging Docker ; exclusions : Support macOS/Linux, édition de client Roblox native ; dependencies : FastAPI/Express, PostgreSQL, Docker, Discord SDK, libvlc (ou alternative FFmpeg) ; estimated costs : Infrastructure cloud (Vercel/Fly.io) ≈ 15 €/mois, licences éventuelles pour libvlc, temps de développement ≈ 120 h ; timeline : 4 – 6 semaines (développement MVP) conditionnel à la disponibilité d’un développeur full‑stack dédié",
+            "limitations": "established constraints : Fonctionne uniquement sous Windows, nécessite la version officielle du client Roblox, dépend de libvlc.dll, aucune garantie de compatibilité future avec les mises à jour Roblox ; unknowns : Impact des futures mises à jour Roblox sur les hooks de modding, conformité RGPD pour la collecte d’activité Discord ; license : MIT (à vérifier dans le dépôt) ; maintenance costs : Mises à jour périodiques du wrapper pour suivre les changements du client Roblox",
+            "next_step": "technical test : Construire un petit service qui lit le fichier de configuration du launcher et applique un mod simple via l’API Discord Rich Presence ; user question : Quel niveau de personnalisation (mods, graphiques, reporting) serait indispensable pour votre atelier Roblox ?",
+            "assessment": "Score 4 reflète la disponibilité d’un produit fonctionnel mais limité à Windows et à un usage purement ludique, ce qui ne correspond pas directement aux cibles B2B du profil. Le fit_score reste moyen (5) car le projet peut être transformé en service SaaS avec effort de réécriture, mais aucune preuve d’intérêt commercial n’est fournie dans les extraits. Les hypothèses de prix et de délai sont conditionnelles et devront être validées auprès d’utilisateurs potentiels.",
+            "evidence_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "c31a9b58f4401fba98b4d4a84e99e5b95956f111dc41208132123734ab08dab4": {
+      "at": 1796096432.5135264,
+      "data": {
+        "projects": [
+          {
+            "name": "Lab27682/rimworld-mod-manager-windows",
+            "category": "application de bureau",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "RimWorld Mod Manager for Windows est une application desktop open‑source écrite en Python qui permet aux joueurs de gérer leurs mods, d’organiser l’ordre de chargement et de conserver des collections de mods cohérentes. Elle cible les utilisateurs de RimWorld souhaitant éviter les manipulations en ligne de commande.",
+            "workflow": "Entrée : l'utilisateur dépose le fichier ZIP du jeu et les dossiers de mods dans le répertoire de l’application. Traitement : le programme analyse les métadonnées des mods, calcule un ordre de chargement optimal grâce à l’algorithme intégré et met à jour un fichier de configuration. Résultat : une interface graphique affiche la liste ordonnée des mods et propose d’exporter le profil. Limites : le gestionnaire ne supporte que Windows, ne vérifie pas les conflits de dépendances et ne propose pas de mise à jour automatique des mods. [S1] [S3]",
+            "use_cases": "• Joueur solo : un modder télécharge plusieurs mods, les ajoute via l’interface, puis lance le calcul d’ordre pour éviter les crashs de jeu.\n• Studio indie : un petit groupe crée un pack de mods officiel, utilise l’outil pour générer un profil reproductible et le partage avec la communauté.",
+            "products": "• cible : Communauté de joueurs RimWorld ; produit : Version web hébergée du gestionnaire avec stockage cloud des profils de mods ; différence : Permet l’accès depuis n’importe quel OS, supprime la contrainte d’installation locale et ajoute la synchronisation multi‑appareils.\n• cible : Développeurs de mods ; produit : API REST permettant d’interroger le calcul d’ordre et de récupérer les métadonnées des mods ; différence : Facilite l’intégration du moteur de gestion dans d’autres outils (ex. sites de partage de mods) sans dépendre d’une UI graphique.",
+            "monetization": "Acheteur : studios indépendants ou créateurs de contenus qui souhaitent automatiser la distribution de packs de mods. Raison de payer : gain de temps et fiabilité du chargement. Unité facturée : abonnement mensuel par équipe (jusqu’à 5 utilisateurs). Modèle : SaaS avec période d’essai gratuite, prix hypothétique 9 € / mois, justifié par les coûts d’hébergement cloud et de maintenance de l’API.",
+            "build_plan": "Périmètre limité : migration du code Python vers une API FastAPI et création d’une UI React. Brique réutilisée : logique de calcul d’ordre déjà implémentée ([S3]). Travail à ajouter : conteneurisation Docker, interface web, stockage des profils dans PostgreSQL, authentification OAuth. Exclusions : support Linux/macOS dans la première version. Dépendances : FastAPI, React, Docker, Supabase (ou PostgreSQL auto‑hébergé). Coût estimé : 150 € / mois d’infrastructure cloud. Délai : 4 à 6 semaines à temps plein (≈ 40 h / semaine).",
+            "limitations": "Contraintes établies : ne fonctionne que sous Windows, aucune vérification de conflits de dépendances, licence MIT à confirmer pour la partie UI. Inconnues : charge réelle du serveur lors de la conversion en SaaS, besoins de scalabilité. Licence : MIT (à valider dans le dépôt). Coûts de maintenance : mise à jour des dépendances Python et de la stack web.",
+            "next_step": "Réaliser un prototype FastAPI qui expose la fonction de calcul d’ordre et le tester avec 5 profils de mods réels. Question à poser aux utilisateurs : « Quel niveau de granularité attendez‑vous pour la gestion des conflits de dépendances entre mods ? »",
+            "assessment": "Score 6 reflète la présence d’un code fonctionnel et d’une UI déjà existante, mais la portée limitée à Windows et l’absence de documentation d’API réduisent l’attractivité. Le fit_score reste neutre (5) car le profil indique une préférence pour des prototypes rapides, et le projet peut être transformé en service web dans le périmètre décrit. Les preuves proviennent des extraits README et du fichier CLI ([S1], [S3]).",
+            "evidence_ids": [
+              "S1",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "8fbcdec005cdb2b419ef46b0d54acd757b97983dd4a851329058a165d0e4b73e": {
+      "at": 1796096498.2854288,
+      "data": {
+        "projects": [
+          {
+            "name": "Void0852/universal-game-upscaler",
+            "category": "Application desktop Windows",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "Universal Game Upscaler est un utilitaire Windows open‑source qui permet de remplacer les technologies d’upscaling intégrées aux jeux (DLSS, FSR, XeSS) par d’autres implémentations compatibles. Il cible les joueurs cherchant à améliorer le taux de rafraîchissement ou la qualité d’image sans modifier le code du jeu.",
+            "workflow": "Entrée : l’utilisateur sélectionne un jeu installé qui utilise déjà DLSS, FSR ou XeSS. → Traitement : le programme charge la DLL du jeu, injecte les paramètres de configuration fournis (choix d’un autre algorithme d’upscaling ou de génération de trames) et ajuste les appels graphiques via les bibliothèques fournies (libvlc.dll, API DirectX). → Résultat : le jeu démarre avec le nouveau pipeline d’upscaling, offrant un FPS potentiel plus élevé ou une netteté différente. Limites : nécessite un jeu déjà compatible avec l’une des technologies supportées, dépend de la disponibilité des drivers GPU et ne fonctionne que sous Windows. Source : [S1].",
+            "use_cases": "• Utilisateur : Joueur indie sur PC ; Tâche : Améliorer le FPS d’un jeu qui utilise DLSS 2 mais dont le GPU ne le supporte pas nativement. ; Résultat : Le jeu tourne avec FSR 2 appliqué, augmentant le taux de rafraîchissement de ~30 % tout en conservant une qualité visuelle acceptable.\n• Utilisateur : Studio de jeux indépendant ; Tâche : Tester rapidement l’impact de différentes solutions d’upscaling sur un prototype sans recompilation. ; Résultat : Le studio peut comparer DLSS, FSR 3 et XeSS en quelques minutes, guidant le choix de la technologie à intégrer dans la version finale.",
+            "products": "• Cible : Communauté de joueurs PC recherchant des performances supplémentaires ; Produit : Version SaaS hébergée qui expose une API REST permettant de soumettre un exécutable de jeu et de recevoir un binaire pré‑configuré avec l’upscaling choisi. ; difference : Supprime l’étape manuelle d’installation et de configuration locale, offrant un service clé en main pour les utilisateurs non techniques.\n• Cible : Développeurs de moteurs de jeu ; Produit : SDK C++ léger qui intègre les modules d’upscaling comme bibliothèques dynamiques, permettant d’appeler directement les fonctions DLSS/FSR/XeSS depuis le moteur. ; difference : Facilite l’adoption native des technologies d’upscaling sans passer par l’injection de DLL, réduisant la latence et les risques de compatibilité.",
+            "monetization": "Acheteur : PME de jeux indépendants ou joueurs premium ; reason to pay : Gain de performance mesurable, réduction du temps de test et support dédié pour les configurations GPU rares. ; unit : abonnement mensuel par licence d’utilisation du service SaaS ou licence perpétuelle du SDK ; model : Abonnement SaaS (10 € / mois) ou licence SDK (199 € once) – hypothèse à valider en fonction du coût d’infrastructure (hébergement cloud, stockage des exécutables) et de la valeur perçue.",
+            "build_plan": "scope : Création d’une API SaaS autour du binaire existant et d’un wrapper Node.js/TypeScript pour l’appeler. ; reused bricks : Code source C++ du projet, libvlc.dll, scripts d’injection déjà fournis. ; additional work : Développement d’une API FastAPI (Python) ou NestJS (TypeScript), conteneurisation Docker, UI minimal en React pour uploader le jeu et choisir l’upscaling, CI/CD sur Fly.io ou Vercel. ; exclusions : Support Linux/macOS, implémentation de nouvelles algorithmes d’upscaling non fournis par le dépôt. ; dependencies : Drivers GPU à jour, licences des SDK NVIDIA/AMD/Intel (souvent gratuits pour usage non commercial), compte GitHub pour les releases. ; cost estimate : Infrastructure cloud ≈ 30 €/mois (CPU modestes, stockage <10 GB). ; timeline : Prototype fonctionnel 3‑4 semaines (2 semaines de conteneurisation + 1 semaine d’API + 1 semaine d’UI).",
+            "limitations": "established constraints : Fonctionne uniquement sous Windows, nécessite un jeu déjà compatible avec une des technologies d’upscaling, dépend des drivers GPU et de la disponibilité des DLL. ; unknowns : Performance exacte sur chaque combinaison GPU‑jeu, stabilité sur configurations multi‑GPU, impact de futures mises à jour des SDK propriétaires. ; license : MIT – à vérifier pour les dépendances tierces (libvlc, SDK NVIDIA/AMD/Intel). ; maintenance costs : Mises à jour périodiques des SDK, support client, surveillance de la compatibilité avec les nouvelles versions de Windows.",
+            "next_step": "technical test : Construire un conteneur Docker qui exécute le binaire sur un GPU virtuel (ex. NVIDIA Cloud GPU) et valider l’injection d’une configuration FSR 3 sur un titre de test. ; user question : « Quel critère (FPS, qualité d’image, latence) est le plus décisif pour vous lorsqu’il s’agit de choisir une technologie d’upscaling ? »",
+            "assessment": "Score 6 reflète la maturité du code (application fonctionnelle, documentation claire) et la pertinence pour le profil (full‑stack, intérêt pour les wrappers SaaS). Le fit_score reste neutre (5) car le profil ne précise pas de contrainte de secteur ou de région stricte. Les preuves proviennent uniquement du README du dépôt ; aucune donnée de performance chiffrée n’est fournie, d’où le manque de validation quantitative.",
+            "evidence_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "f99ffb9183e1c15c30fd5910670eef88855cbb18862ffbe3be52d164a8ed990f": {
+      "at": 1796096562.9764621,
+      "data": {
+        "projects": [
+          {
+            "name": "umbra527/windows-multi-store-game-launcher",
+            "category": "Application desktop (gestion de jeux)",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "Launcher open‑source pour Windows qui agrège les bibliothèques Epic Games, GOG et Amazon Games. Destiné aux joueurs qui souhaitent centraliser le lancement de leurs titres sans ouvrir plusieurs clients.",
+            "workflow": "Entrée : identifiants du compte Epic, GOG ou Amazon (stockés localement). → Traitement : le client interroge les API publiques ou les dossiers locaux pour récupérer la liste des jeux, crée un catalogue unifié et applique les paramètres de lancement personnalisés. → Résultat : interface graphique affichant tous les jeux avec bouton « Lancer », possibilité de modifier les options de lancement. Sources : description fonctionnelle du README (S1). Limites : aucune prise en charge de Steam, dépendance à des API non officielles et à libvlc.dll pour le rendu vidéo, aucune preuve d’authentification sécurisée (non établi dans les extraits).",
+            "use_cases": "• Utilisateur : Indépendant du secteur du jeu vidéo ; Tâche : Gérer une collection de titres provenant de plusieurs stores afin de préparer une démonstration client. ; Résultat : Accès instantané à tous les jeux depuis une seule fenêtre, réduction du temps de configuration des environnements de démonstration.\n• Utilisateur : Petite agence de localisation de jeux ; Tâche : Tester rapidement des builds distribués via Epic, GOG ou Amazon sans installer chaque client séparément. ; Résultat : Lancement direct des exécutables, amélioration du flux de QA et diminution des erreurs de version.",
+            "products": "• Cible : PME du secteur du divertissement numérique ; Produit : Version SaaS hébergée (Web) du catalogue unifié, avec synchronisation cloud des paramètres de lancement. ; difference : Passe d’une application native Windows à un service accessible depuis n’importe quel navigateur, éliminant la contrainte d’un OS Windows.\n• Cible : Freelance développeur d’outils de productivité ; Produit : Wrapper CLI + API REST qui expose les fonctions de découverte et de lancement de jeux, utilisable dans des scripts d’automatisation. ; difference : Transforme l’interface graphique en composant réutilisable pour des pipelines CI/CD ou des bots Discord, élargissant le champ d’usage au-delà du joueur final.",
+            "monetization": "Acheteur : Indépendants, agences et petites entreprises souhaitant automatiser la gestion de jeux. ; reason to pay : Gain de temps sur la configuration multi‑store, accès à une interface unifiée et à des API d’automatisation. ; unit : abonnement mensuel par utilisateur actif ; model : Freemium : 5 €/mois pour 10 lancements/mois, puis tarif à l’usage (0,10 €/lancement supplémentaire). Hypothèse basée sur la valeur perçue d’une centralisation et les coûts d’infrastructure (hébergement, stockage de clés API).",
+            "build_plan": "scope : Portage de l’application native vers une SPA Next.js + backend FastAPI qui expose les mêmes endpoints de découverte de jeux. ; reused bricks : Code de récupération de bibliothèques (logique d’API) et configuration de lancement, déjà implémentés en TypeScript (S1). ; work to add : Création d’une couche d’authentification OAuth, API REST, UI React, conteneurisation Docker, CI/CD sur Vercel/Fly.io. ; exclusions : Support Steam, gestion des DRM complexes, interface native Windows. ; dependencies : Node.js ≥22 (package.json indique \"engines\": {\"node\": \">=22\"} – S2), FastAPI, PostgreSQL pour persistance des paramètres, libvlc‑wrapper pour le rendu vidéo côté serveur (optionnel). ; Coûts estimés : Coût estimé d’infrastructure cloud : 20–30 €/mois (hébergement, base de données). ; timeline : Prototype fonctionnel 4–6 semaines (2 semaines d’analyse, 2 semaines de développement UI, 1–2 semaines d’intégration et tests).",
+            "limitations": "established : Fonctionnalités de base (unification des stores, lancement de jeux) confirmées par le README (S1). Licence du projet d’origine : GPL‑3.0‑only (S2) – nécessite une conformité de licence pour toute redistribution commerciale. ; unknown : Fiabilité des API tierces, gestion des DRM, performance du rendu vidéo sous Linux, support multi‑plateforme. ; maintenance : Mises à jour des stores, évolution des API, nécessité de surveiller les changements de licence.",
+            "next_step": "technical test : Construire un petit service FastAPI qui interroge l’API Epic (via les tokens existants) et renvoie la liste des jeux au format JSON. ; user question : « Quel est le principal frein que vous rencontrez aujourd’hui lorsqu’il faut lancer un jeu provenant de plusieurs stores ? »",
+            "assessment": "Score 6 reflète la présence d’une base fonctionnelle solide (unification des stores) mais l’absence de preuves d’API sécurisées et de modèle commercial. Le fit_score reste à 5 car le profil indique un besoin d’inspiration sans contrainte sectorielle précise. Les sources S1 et S2 soutiennent les affirmations techniques ; tout le reste est indiqué comme non établi dans les extraits.",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "e0bbd331adc3d4ab6b7e77eb6332e1846bdcda4d1383d50bb1a2e2c9bfee65aa": {
+      "at": 1796096627.969415,
+      "data": {
+        "projects": [
+          {
+            "name": "halfwave50/VIctory-macOS-halfwave50",
+            "category": "Émulateur / Wrapper de jeu",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "VIctory est un wrapper Rust qui permet d’exécuter la version Xbox Series de GTA VI sur les Macs Apple Silicon via Wine et une couche de traduction D3D12→Metal. L’utilisateur cible est un joueur possédant le jeu original et un Mac M‑series, cherchant à jouer malgré l’absence de support natif.",
+            "workflow": "Entrée : fichier exécutable Xbox Series (PE) et ressources du jeu. → Traitement : le chargeur PE mappe l’exécutable dans un processus Windows x64 sous Wine, la couche HLE fournit les bibliothèques console, le module GPU traduit les appels D3D12 en appels Metal via D3DMetal, le recompileur de shaders reconstruit les shaders pour le GPU Apple. → Résultat : le jeu tourne avec monde, éclairage, ombres et sauvegardes fonctionnelles, mais à 2‑5 fps sur un M4 Pro. Sources : description du fonctionnement du chargeur, du runtime HLE et du GPU layer [S1]. Limites : performances très faibles, ray‑tracing désactivé, dépendance à Wine et Rosetta 2, aucune implémentation de contrôles audio avancés.",
+            "use_cases": "• Utilisateur : Joueur indie possédant un Mac M‑series ; Tâche : Lancer GTA VI sans console ni PC Windows ; Résultat : Accès au jeu avec visuels de base (world, sunlight, shadows) et sauvegardes fonctionnelles\n• Utilisateur : Développeur d’émulation cherchant un point de départ ; Tâche : Étudier la traduction D3D12→Metal et le recompileur de shaders ; Résultat : Base de code Rust réutilisable pour d’autres titres Xbox Series sur macOS",
+            "products": "• Cible : PME de jeux vidéo souhaitant proposer leurs titres sur macOS ; Produit : Service SaaS de conversion d’exécutables Xbox Series en applications macOS prêtes à l’emploi ; difference : Automatisation du pipeline de chargement, HLE et GPU translation, réduction du besoin de compétences internes en émulation\n• Cible : Studio d’effets visuels cherchant à tester des shaders Xbox sur Metal ; Produit : Outil de recompileur de shaders D3D12→Metal avec interface CLI ; difference : Exposition directe du recompileur présent dans le dépôt, empaqueté comme bibliothèque Rust",
+            "monetization": "Acheteur : Studios indépendants ou éditeurs souhaitant publier sur macOS ; reason to pay : Gain de temps de développement, accès à une solution éprouvée pour la compatibilité Xbox‑Series ; unit : abonnement mensuel par titre publié ; model : Abonnement SaaS avec tarif de base hypothétique 49 € / mois, ajusté selon nombre de titres et volume de trafic",
+            "build_plan": "scope : Créer un wrapper générique pour les exécutables Xbox Series, réutiliser les crates victory‑core, victory‑loader, victory‑hle, victory‑gpu ; reused bricks : Modules existants du dépôt (loader, HLE, GPU layer, shader recompileur) ; additional work : Implémenter la prise en charge audio, optimiser le rendu pour atteindre >30 fps, ajouter une UI web pour le lancement, créer des scripts CI/CD Docker pour le déploiement ; exclusions : Support de consoles autres que Xbox Series, portage vers Windows ou Linux ; dependencies : Wine, Rosetta 2, D3DMetal, Rust 1.88, crates internes du dépôt ; Coûts estimés : Coût d’infrastructure cloud (CI, stockage des builds) estimé à 30‑50 €/mois, licences éventuelles pour outils de profiling ; timeline : Prototype fonctionnel 4‑6 semaines (développement GPU optimisation + UI), version beta 8‑10 semaines",
+            "limitations": "established : Performance limitée à 2‑5 fps sur M4 Pro, ray‑tracing désactivé, dépendance à Rosetta 2, licence GPL‑3.0‑or‑later ; unknown : Stabilité sur d’autres modèles Apple Silicon, compatibilité avec futures mises à jour macOS, coûts de support long terme ; license check : GPL‑3.0‑or‑later nécessite que toute redistribution conserve la même licence ; maintenance : Mise à jour du recompileur de shaders et du mapping D3D12→Metal en fonction des évolutions de Metal",
+            "next_step": "technical test : Mesurer le FPS moyen sur un Mac M2 Pro avec le recompileur désactivé vs activé, identifier les goulots d’étranglement GPU ; user question : Quel niveau de qualité graphique (FPS, résolution, effets) attendez‑vous pour considérer le jeu jouable sur votre Mac ?",
+            "assessment": "Score 6 reflète la présence d’un code fonctionnel et d’une architecture réutilisable, mais les performances très basses et l’absence de fonctionnalités clés limitent l’intérêt immédiat. Le fit_score 5 est attribué car le profil recherche des outils B2B et des wrappers SaaS, ce dépôt fournit une base technique pertinente, même si aucune preuve de marché n’est fournie. Les preuves proviennent uniquement des extraits README et Cargo.toml ; le reste reste non établi dans les extraits.",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "1e7dfdb335245b94acf4906f9a72478e9dbfb924aacbc1dd4de8e81e4cfc8efb": {
+      "at": 1796096693.138944,
+      "data": {
+        "projects": [
+          {
+            "name": "zou172866/Antigravity-agy-dart",
+            "category": "Plugin / Bibliothèque JavaScript",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "Antigravity-agy-dart est un plugin JavaScript destiné à optimiser les appels d'IA en maintenant le cache chaud, en filtrant les logs et en offrant un tableau de bord de diagnostic. Il cible les développeurs qui intègrent des modèles de langage dans leurs applications et qui rencontrent des problèmes de quota et de performances.",
+            "workflow": "Entrée : requête d'IA (prompt) → Traitement : le plugin intercepte la requête, applique le batching agy‑fast, stocke le contexte dans SQLite FTS5, filtre les logs volumineux en local, met à jour le tableau de bord Sidecar et protège la fenêtre de contexte ≤ 8.8 KB [ S1 ][ S2 ] → Résultat : réponse d'IA renvoyée avec cache réutilisé, logs résumés et métriques de quota affichées. Limites : le plugin ne gère que les environnements Node.js/ESM, dépend de SQLite et ne fournit pas de UI native hors du tableau de bord intégré.",
+            "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Intégrer un modèle de langage dans une application de support client ; Résultat : Réduction du nombre d'appels API grâce au cache chaud, diagnostics en temps réel des quotas et logs résumés pour faciliter le debugging\n• Utilisateur : Data‑engineer ; Tâche : Analyser de gros fichiers de logs générés par des batchs d'inférence ; Résultat : Filtrage local des logs multi‑Mo, extraction des 5 erreurs les plus fréquentes et affichage dans le tableau de bord",
+            "products": "• Cible : PME proposant un service de génération de texte ; Produit : Plateforme SaaS qui expose une API de génération de texte avec cache partagé et tableau de bord d’usage ; difference : Le dépôt fournit le moteur de cache et le tableau de bord; le produit ajoute la couche d’authentification, la facturation Stripe et l’interface client\n• Cible : Agence de marketing digital ; Produit : Outil interne de rédaction assistée qui intègre le plugin pour garder le contexte des briefs et résumer les logs de génération ; difference : Le dépôt gère le cache et le résumé; l’outil ajoute des modèles de prompts spécifiques, une UI React et des exports PDF",
+            "monetization": "Acheteur : PME ou agence souhaitant réduire leurs coûts d’API IA ; reason to pay : Économies de quota, gain de productivité via le tableau de bord et le filtrage automatique des logs ; unit : abonnement mensuel par projet ; model : Tarif fixe + option usage supplémentaire (ex. : 0,01 €/ 1 000 requêtes supplémentaires) ; price hypothesis : 10 € / mois pour un petit projet (coût du serveur SQLite + hébergement) ; 30 € / mois pour un projet à forte charge (inclut monitoring avancé). Ces fourchettes sont à valider par tests de valeur perçue.",
+            "build_plan": "scope : Créer une API SaaS autour du plugin : authentification, facturation, UI React simple, déploiement Docker sur Fly.io ; reused bricks : Plugin antigravity‑agy‑dart (cache, filtrage, tableau de bord) [ S1 ][ S2 ] ; script de résumé Python [ S3 ] ; additional work : Implémenter OAuth/JWT, intégrer Stripe, développer UI React, écrire tests d’intégration, configurer CI/CD ; exclusions : Support multi‑langage (Python, Go), extensions de stockage hors SQLite ; dependencies : Node.js ≥ 18, SQLite 3, Docker, Fly.io, Stripe SDK ; cost estimate : Hébergement Fly.io ≈ 5 €/mois, frais Stripe ≈ 2 % des revenus, temps de dev ≈ 200 h (≈ 25 jours plein‑temps) ; timeline : Prototype fonctionnel 3‑4 semaines (déploiement minimal), version beta 6‑8 semaines",
+            "limitations": "established : Fonctionne uniquement en environnement Node.js ESM, nécessite SQLite FTS5, limite de contexte à 8.8 KB [ S1 ][ S2 ] ; unknown : Scalabilité du tableau de bord sous forte charge, compatibilité avec d’autres runtimes (Deno, Bun) non testée, licence MIT à vérifier pour usage commercial ; license : MIT (à confirmer selon version du dépôt) ; maintenance : Mises à jour du plugin dépendantes du mainteneur original, besoin potentiel de fork",
+            "next_step": "technical test : Déployer le plugin dans un petit projet FastAPI, mesurer le taux de réduction d’appels API grâce au cache ; user question : Quel est le coût moyen mensuel actuel de vos appels API IA et quelles métriques de logs vous posent problème ?",
+            "assessment": "Score 6 reflète la présence d’un composant technique complet (cache, filtrage, tableau de bord) mais l’absence de preuves d’usage commercial et de tests de scalabilité. Le fit_score 5 reste neutre car le profil indique une préférence pour des prototypes rapides et le projet correspond à la catégorie « Wrapper SaaS de technologies complexes ». Les preuves proviennent des extraits README et package.json [ S1 ][ S2 ] et du script Python [ S3 ]; tout le reste est non établi dans les extraits.",
+            "evidence_ids": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
     }
   },
-  "next_call_at": 1796084266.245498
+  "next_call_at": 1796096754.8014066
 }
