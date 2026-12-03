@@ -1,240 +1,6 @@
 {
   "calls": [
     {
-      "at": 1796095779.7960668,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3367,
-      "estimated": false,
-      "prompt_tokens": 2304,
-      "completion_tokens": 1063
-    },
-    {
-      "at": 1796095844.796516,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3428,
-      "estimated": false,
-      "prompt_tokens": 2154,
-      "completion_tokens": 1274
-    },
-    {
-      "at": 1796095909.7968318,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3624,
-      "estimated": false,
-      "prompt_tokens": 2282,
-      "completion_tokens": 1342
-    },
-    {
-      "at": 1796095974.7971745,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3552,
-      "estimated": false,
-      "prompt_tokens": 2156,
-      "completion_tokens": 1396
-    },
-    {
-      "at": 1796096039.7975593,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3515,
-      "estimated": false,
-      "prompt_tokens": 2090,
-      "completion_tokens": 1425
-    },
-    {
-      "at": 1796096104.7979536,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3526,
-      "estimated": false,
-      "prompt_tokens": 2190,
-      "completion_tokens": 1336
-    },
-    {
-      "at": 1796096169.7983043,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3284,
-      "estimated": false,
-      "prompt_tokens": 2190,
-      "completion_tokens": 1094
-    },
-    {
-      "at": 1796096234.7986615,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3283,
-      "estimated": false,
-      "prompt_tokens": 2045,
-      "completion_tokens": 1238
-    },
-    {
-      "at": 1796096299.799062,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3683,
-      "estimated": false,
-      "prompt_tokens": 2284,
-      "completion_tokens": 1399
-    },
-    {
-      "at": 1796096364.799459,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3560,
-      "estimated": false,
-      "prompt_tokens": 2384,
-      "completion_tokens": 1176
-    },
-    {
-      "at": 1796096429.799808,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3477,
-      "estimated": false,
-      "prompt_tokens": 2384,
-      "completion_tokens": 1093
-    },
-    {
-      "at": 1796096494.8001907,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3567,
-      "estimated": false,
-      "prompt_tokens": 2064,
-      "completion_tokens": 1503
-    },
-    {
-      "at": 1796096559.800637,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3578,
-      "estimated": false,
-      "prompt_tokens": 2214,
-      "completion_tokens": 1364
-    },
-    {
-      "at": 1796096624.800988,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3737,
-      "estimated": false,
-      "prompt_tokens": 2357,
-      "completion_tokens": 1380
-    },
-    {
-      "at": 1796096689.8014066,
-      "stream": "business",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3651,
-      "estimated": false,
-      "prompt_tokens": 2257,
-      "completion_tokens": 1394
-    },
-    {
-      "at": 1796170129.6752152,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3526,
-      "estimated": false,
-      "prompt_tokens": 2468,
-      "completion_tokens": 1058
-    },
-    {
-      "at": 1796170194.6755197,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3440,
-      "estimated": false,
-      "prompt_tokens": 2333,
-      "completion_tokens": 1107
-    },
-    {
-      "at": 1796170259.6758294,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3704,
-      "estimated": false,
-      "prompt_tokens": 2658,
-      "completion_tokens": 1046
-    },
-    {
-      "at": 1796170324.6761034,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3664,
-      "estimated": false,
-      "prompt_tokens": 2662,
-      "completion_tokens": 1002
-    },
-    {
-      "at": 1796170389.676391,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 2898,
-      "estimated": false,
-      "prompt_tokens": 2025,
-      "completion_tokens": 873
-    },
-    {
-      "at": 1796170454.6766417,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3580,
-      "estimated": false,
-      "prompt_tokens": 2561,
-      "completion_tokens": 1019
-    },
-    {
-      "at": 1796170519.6769521,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 2961,
-      "estimated": false,
-      "prompt_tokens": 2003,
-      "completion_tokens": 958
-    },
-    {
-      "at": 1796170584.6772423,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3614,
-      "estimated": false,
-      "prompt_tokens": 2574,
-      "completion_tokens": 1040
-    },
-    {
-      "at": 1796170649.67753,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3291,
-      "estimated": false,
-      "prompt_tokens": 2270,
-      "completion_tokens": 1021
-    },
-    {
-      "at": 1796170714.6778188,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3543,
-      "estimated": false,
-      "prompt_tokens": 2580,
-      "completion_tokens": 963
-    },
-    {
-      "at": 1796170779.6781108,
-      "stream": "trending",
-      "model": "openai/gpt-oss-120b",
-      "tokens": 3671,
-      "estimated": false,
-      "prompt_tokens": 2680,
-      "completion_tokens": 991
-    },
-    {
       "at": 1796176443.0960362,
       "stream": "business",
       "model": "openai/gpt-oss-120b",
@@ -377,595 +143,135 @@
       "estimated": false,
       "prompt_tokens": 2119,
       "completion_tokens": 1289
+    },
+    {
+      "at": 1796259140.7509854,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3595,
+      "estimated": false,
+      "prompt_tokens": 2465,
+      "completion_tokens": 1130
+    },
+    {
+      "at": 1796259205.751367,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3407,
+      "estimated": false,
+      "prompt_tokens": 2333,
+      "completion_tokens": 1074
+    },
+    {
+      "at": 1796259270.7517178,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3700,
+      "estimated": false,
+      "prompt_tokens": 2658,
+      "completion_tokens": 1042
+    },
+    {
+      "at": 1796259335.7520535,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3826,
+      "estimated": false,
+      "prompt_tokens": 2758,
+      "completion_tokens": 1068
+    },
+    {
+      "at": 1796259400.7524352,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3679,
+      "estimated": false,
+      "prompt_tokens": 2758,
+      "completion_tokens": 921
+    },
+    {
+      "at": 1796259465.752819,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3775,
+      "estimated": false,
+      "prompt_tokens": 2758,
+      "completion_tokens": 1017
+    },
+    {
+      "at": 1796259530.7531855,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3592,
+      "estimated": false,
+      "prompt_tokens": 2662,
+      "completion_tokens": 930
+    },
+    {
+      "at": 1796259595.7535663,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 2978,
+      "estimated": false,
+      "prompt_tokens": 2037,
+      "completion_tokens": 941
+    },
+    {
+      "at": 1796259660.7539449,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3519,
+      "estimated": false,
+      "prompt_tokens": 2546,
+      "completion_tokens": 973
+    },
+    {
+      "at": 1796259725.7542965,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 2889,
+      "estimated": false,
+      "prompt_tokens": 2003,
+      "completion_tokens": 886
+    },
+    {
+      "at": 1796259790.7546678,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3554,
+      "estimated": false,
+      "prompt_tokens": 2583,
+      "completion_tokens": 971
+    },
+    {
+      "at": 1796259855.7550147,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3246,
+      "estimated": false,
+      "prompt_tokens": 2270,
+      "completion_tokens": 976
+    },
+    {
+      "at": 1796259920.7553751,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3669,
+      "estimated": false,
+      "prompt_tokens": 2592,
+      "completion_tokens": 1077
+    },
+    {
+      "at": 1796259985.755745,
+      "stream": "trending",
+      "model": "openai/gpt-oss-120b",
+      "tokens": 3600,
+      "estimated": false,
+      "prompt_tokens": 2692,
+      "completion_tokens": 908
     }
   ],
   "cache": {
-    "43f3bbace61a28c34e5c30495c84f1617433c657ce079109c10a7069a1e9c768": {
-      "at": 1796095782.4207578,
-      "data": {
-        "projects": [
-          {
-            "name": "anomalyco/opencode-rune",
-            "category": "Application desktop native & web (client)",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "OpenCode (Rune) est un client desktop réécrit en Rust, exécuté nativement sur macOS, Windows et Linux, et disponible dans le navigateur via WebGPU. Il cible les développeurs et les équipes qui souhaitent un éditeur de code ultra‑rapide et léger.",
-            "workflow": "Entrée : un fichier source ou un projet importé via l'interface du client → Traitement : le moteur Rune compile le code en temps réel, gère les extensions (annotations, dictation, notifications) grâce aux crates listées dans le workspace [ S2 ] → Résultat : affichage interactif du code, historique des modifications et possibilité d'exporter la session. Limites : la version web dépend de WebGPU (support matériel requis) et aucune exécution de code n’est fournie dans le dépôt [ S1 ].",
-            "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Éditer rapidement des scripts Python en profitant d’une interface ultra‑légère ; Résultat : Réduction du temps de chargement et de consommation mémoire par rapport aux IDE traditionnels\n• Utilisateur : Équipe produit ; Tâche : Collaborer sur des spécifications techniques via la fonctionnalité \"projects\" intégrée ; Résultat : Historique partagé et synchronisation instantanée sans serveur externe",
-            "products": "• Cible : PME tech ; Produit : Version SaaS hébergée du même client, accessible via navigateur uniquement ; difference : Supprime la dépendance native, ajoute un service de sauvegarde cloud et un tableau de bord d’administration\n• Cible : Agences créatives ; Produit : Wrapper qui expose les fonctionnalités d’annotation et de dictation comme API REST ; difference : Permet d’intégrer la prise de notes intelligente dans des outils internes sans déployer le client complet",
-            "monetization": "Acheteur : PME ou agence qui paie pour l’accès à la version SaaS ou à l’API. Raison : gain de productivité et réduction des coûts d’infrastructure locale. Unité facturée : abonnement mensuel par utilisateur ou appel d’API. Modèle : abonnement tiered (basique, pro, entreprise). Hypothèse de prix : 15 €/mois/utilisateur (basique) à 60 €/mois/utilisateur (entreprise), justifiée par le coût d’hébergement cloud et le support dédié.",
-            "build_plan": "Périmètre limité : créer une couche serveur Node.js/TypeScript qui expose les crates Rust via WebAssembly. Brique réutilisée : le workspace Rust existant [ S2 ]. Travail à ajouter : wrapper WASM, API auth, UI Next.js, stockage PostgreSQL. Exclusions : recompilation du moteur Rust côté client, support mobile natif. Dépendances : Docker, Vercel (frontend), Fly.io (backend). Coût estimé : 0 € (plan gratuit) pour le MVP, puis 30‑50 €/mois pour le hosting. Délai : 4‑6 semaines conditionnellement à la disponibilité d’un développeur Rust senior.",
-            "limitations": "Contraintes établies : dépendance à WebGPU pour la version web, licence MIT à vérifier pour usage commercial, besoin d’un serveur WASM pour exécuter le code Rust. Inconnues : performance réelle du wrapper API, support multi‑utilisateur, conformité RGPD (non étudiée).",
-            "next_step": "Réaliser un prototype technique : compiler le crate \"desktop-library\" en WASM et exposer une fonction simple via une API Node. Question à poser à un utilisateur potentiel : « Quel problème rencontrez‑vous aujourd’hui avec votre éditeur de code actuel ? »",
-            "assessment": "Score 7 reflète la solidité technique (Rust, architecture modulaire) et la pertinence pour le profil (full‑stack, besoin d’outils B2B). Fit_score 5 par défaut car aucune contrainte régionale ou de délai n’est explicitement satisfaite. Le manque de preuves concrètes sur la scalabilité SaaS et la conformité juridique est indiqué (« non établi dans les extraits »).",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "733fedc4c7eea0627c8c1b69db37ba518c6c4bdd629a0e56a89bdcaca852be84": {
-      "at": 1796095847.8255746,
-      "data": {
-        "projects": [
-          {
-            "name": "scottsturrock/open-suite",
-            "category": "outil de sécurité web (intercepting proxy)",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "Open Suite est une suite open‑source d’interception de trafic HTTP et de tests de sécurité d’applications web. Elle cible les pentesters, bug bounty hunters et ingénieurs AppSec qui ont besoin d’un workflow similaire à Burp Suite sans licence propriétaire.",
-            "workflow": "Entrée : l'utilisateur configure le proxy (ex. : localhost :8080) et dirige son navigateur vers le proxy. Traitement : le trafic HTTP/HTTPS est capturé, affiché dans l’interface, puis l’utilisateur peut le modifier, le rejouer ou lancer des scans automatiques via le moteur OWASP ZAP intégré. Résultat : rapports de vulnérabilités classés par sévérité, logs complets et export possible. Sources : S1 décrit le téléchargement, le lancement et le tableau de bord après un scan. Limites : aucune preuve d’intégration CI/CD, de support multi‑plateforme (seulement AppImage Linux) et aucune mention de gestion d’authentification ou de conformité RGPD (non établi dans les extraits).",
-            "use_cases": "• Utilisateur : Pentester freelance ; Tâche : Analyser le surface d’attaque d’une application SaaS client en interceptant les requêtes et en lançant des scans automatiques. ; Résultat : Rapport détaillé des vulnérabilités avec classification par sévérité, exportable au format PDF.\n• Utilisateur : Équipe de sécurité d’une PME ; Tâche : Former des développeurs à la détection de failles XSS en utilisant le repeater intégré pour modifier les paramètres de requêtes en temps réel. ; Résultat : Sessions d’entraînement interactives et logs de chaque manipulation pour audit interne.",
-            "products": "• Cible : Agences de cybersécurité ; Produit : Plateforme SaaS hébergée d’Open Suite avec tableau de bord multi‑tenant, authentification SSO et stockage des rapports dans PostgreSQL. ; difference : Passage du modèle desktop à un service cloud partagé, réduction du besoin d’installation locale et ajout de fonctions de facturation.\n• Cible : Développeurs d’outils DevSecOps ; Produit : Bibliothèque Python wrapper autour du moteur ZAP d’Open Suite, exposant une API REST pour l’automatisation des scans dans les pipelines CI/CD. ; difference : Permet l’intégration directe dans les workflows d’intégration continue, alors que le dépôt original ne propose qu’une interface graphique.",
-            "monetization": "Acheteur : agences de cybersécurité ou équipes internes souhaitant un service hébergé. Raison de payer : accès à une infrastructure gérée, support SLA et fonctionnalités de facturation. Unité facturée : abonnement mensuel par utilisateur actif. Modèle économique : abonnement SaaS avec niveau freemium limité à 5 scans/mois, puis tarif à 30 €/mois par utilisateur (hypothèse à tester, justifiée par la valeur de gain de temps et les coûts d’infrastructure cloud).",
-            "build_plan": "Périmètre limité : création d’une version SaaS multi‑tenant en conteneur Docker, réutilisation du code Java existant et du moteur ZAP. Brique réutilisée : core Java d’Open Suite et le moteur ZAP. Travail à ajouter : interface web multi‑tenant (React/Next.js), authentification OAuth2, facturation Stripe, persistance PostgreSQL, scripts de déploiement Docker‑Compose. Exclusions : développement d’applications mobiles, support Windows/macOS natif. Dépendances : ZAP, Spring Boot, PostgreSQL, Stripe API, Vercel/Fly.io pour le front. Coût estimé : serveur cloud (≈ 30 €/mois), licences éventuelles de services tiers (Stripe fees). Délai : 6‑8 semaines conditionnellement, sous réserve de disponibilité d’un développeur full‑stack senior.",
-            "limitations": "Contraintes établies : uniquement Linux AppImage fourni, licence AGPL‑3.0 (requiert publication du code dérivé). Inconnues : performances sous charge élevée, compatibilité Windows/macOS, conformité RGPD (non établi dans les extraits). Maintenance : mise à jour du moteur ZAP et gestion des dépendances Java, coût potentiel de support continu.",
-            "next_step": "Réaliser un test technique : déployer l’AppImage dans un conteneur Docker et exposer une API REST minimale pour lancer un scan. Question à poser à un utilisateur potentiel : « Quel est le volume mensuel de scans que vous réalisez et quelles métriques de reporting sont indispensables pour votre équipe ? »",
-            "assessment": "Score 7 reflète la maturité du produit (fonctionnalités complètes, UI prête) et son alignement avec le profil (full‑stack, besoin d’outils B2B SaaS). Fit_score 5 car aucune contrainte de région ou de délai spécifique n’est fournie dans les sources. Le manque de preuves sur la scalabilité cloud, la conformité RGPD et le support multi‑plateforme est explicitement noté (non établi dans les extraits).",
-            "evidence_ids": [
-              "S1"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "44f1705b83b4d8919c6864289d35924ed2e3a25ac4bc7e2325b9666eea1675e3": {
-      "at": 1796095912.9482489,
-      "data": {
-        "projects": [
-          {
-            "name": "elkar5334/thunderstore-mod-manager",
-            "category": "Application desktop de gestion de mods",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "Thunderstore Mod Manager est une application Windows open‑source permettant de découvrir, installer, mettre à jour et organiser des mods compatibles Thunderstore. Elle cible les joueurs qui souhaitent gérer facilement les mods de plusieurs jeux sans recourir à la ligne de commande.",
-            "workflow": "Entrée : l'utilisateur lance l'exécutable, sélectionne un jeu supporté puis parcourt le catalogue Thunderstore affiché dans l'interface graphique. Traitement : le client télécharge le fichier du mod, résout les dépendances déclarées, copie les fichiers dans le répertoire du jeu et met à jour le profil de mod. Résultat : le jeu démarre avec les mods activés, l'utilisateur peut basculer entre plusieurs profils. Sources : description du produit et fonctionnalités ([S1]), script de build qui montre l’utilisation d’Electron/Quasar pour le rendu ([S2]). Limites : aucune fonctionnalité de synchronisation cloud, dépendance à libvlc.dll, aucune API publique pour automatiser le processus.",
-            "use_cases": "• Utilisateur : Joueur solo ; Tâche : Installer rapidement le dernier mod de « Risk of Rain 2 » ; Résultat : Le mod est téléchargé, les dépendances résolues et appliqué en un clic, le jeu démarre avec le nouveau contenu.\n• Utilisateur : Studio indie ; Tâche : Maintenir plusieurs configurations de mods pour les tests internes ; Résultat : Création de profils distincts permettant de basculer entre des ensembles de mods testés sans réinstaller manuellement.",
-            "products": "• Cible : PME de jeux vidéo ; Produit : Service SaaS de gestion de mods en ligne avec stockage cloud des profils ; difference : Ajoute la synchronisation multi‑device, un tableau de bord web et une API REST pour automatiser les déploiements, ce qui dépasse la capacité locale du dépôt.\n• Cible : Freelance développeur d’outils ; Produit : Bibliothèque Node.js « thunderstore‑api » pour interroger le catalogue et installer des mods via script ; difference : Expose les fonctions de recherche et d’installation en tant que module réutilisable, permettant l’intégration dans des pipelines CI/CD ou des bots Discord.",
-            "monetization": "Acheteur : Studios indépendants ou créateurs de contenu ; reason to pay : Accès à la synchronisation cloud, support premium et API d’automatisation ; unit : abonnement mensuel par équipe ; model : Freemium : version de base gratuite, plan Pro à 12 €/mois incluant stockage cloud illimité et quotas d’API augmentés ; price hypothesis explanation : Le prix reflète la valeur perçue d’un gain de temps de configuration et la marge nécessaire pour l’infrastructure cloud (stockage, serveurs d’API).",
-            "build_plan": "scope : Ajout d’un backend Node.js + base de données PostgreSQL pour stocker les profils et les métadonnées de mods ; reused bricks : Code UI existant (Electron/Quasar), logique de résolution de dépendances déjà implémentée ; work to add : Implémenter une API REST, interface web de gestion, mécanisme d’authentification (OAuth2), stockage cloud (ex. Supabase) et CI/CD pour le déploiement ; exclusions : Refonte du moteur de rendu du jeu, support multiplateforme (macOS/Linux) – hors périmètre initial ; dependencies : Supabase/PostgreSQL, Express.js, OAuth2 provider, hébergement Vercel/Fly.io ; estimated costs : Infrastructure cloud ≈ 30 €/mois, licences éventuelles pour CI, temps de développement estimé 200 h ; timeline : 4‑6 semaines si l’équipe consacre 40 h/semaine (conditionnel selon disponibilité des API Thunderstore).",
-            "limitations": "established constraints : Fonctionne uniquement sous Windows, nécessite libvlc.dll, aucune API publique officielle de Thunderstore (s’appuie sur le site web). ; unknowns : Stabilité de l’API non documentée, impact de futures modifications du catalogue Thunderstore, conformité RGPD pour le stockage des profils utilisateurs. ; license : MIT (à vérifier dans le dépôt) – autorise réutilisation commerciale mais impose la mention du copyright. ; maintenance costs : Mises à jour régulières du client Electron, suivi des dépendances npm, support utilisateur.",
-            "next_step": "technical test : Développer un petit service qui interroge le catalogue Thunderstore via scraping et expose une route `/mods/:game` ; valider la fiabilité du parsing. ; user question : « Quels seraient les critères les plus importants pour vous dans un gestionnaire de mods cloud (synchronisation, partage de profils, sécurité) ? »",
-            "assessment": "Score 6 reflète la maturité du produit (application fonctionnelle, UI prête) et la pertinence pour le profil (Full‑Stack Engineer cherchant à transformer un outil local en service SaaS). Le fit_score reste neutre (5) car aucune contrainte régionale ou de délai n’est explicitée dans le profil. Les preuves proviennent des extraits README et package.json ; les aspects non couverts sont indiqués comme « non établi dans les extraits ».",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "6a91267f1b95c9ae92a9ec13ecdcdf04ee8972cf0be90d8ae243d4651a4a85ea": {
-      "at": 1796095978.4370348,
-      "data": {
-        "projects": [
-          {
-            "name": "vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
-            "category": "outil de bureau (desktop) pour gestion de plugins de jeux",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "Game Mod Load Order Manager est une application Windows open‑source qui trie automatiquement les plugins de jeux Bethesda (Starfield, Skyrim, Fallout, etc.). Elle cible les moddeurs qui souhaitent éviter les conflits de chargement sans recourir à la ligne de commande.",
-            "workflow": "Entrée : répertoire du jeu contenant les fichiers *.esp/*.esm. → Traitement : le programme analyse les dépendances déclarées dans chaque plugin, applique un algorithme de tri topologique et consulte la base de métadonnées communautaire pour détecter les conflits. → Résultat : liste ordonnée des plugins, affichage de warnings et possibilité d’appliquer le nouvel ordre. Limites : ne fonctionne que sous Windows, dépend d’une base de métadonnées locale qui peut être incomplète, aucune prise en charge de scripts de chargement personnalisés. [S1]",
-            "use_cases": "• Utilisateur : Moddeur indépendant ; Tâche : Organiser un pack de 50 mods pour Skyrim afin d’assurer la stabilité du jeu. ; Résultat : Le logiciel génère un ordre de chargement optimal et signale les conflits éventuels, réduisant le temps de test manuel de plusieurs heures.\n• Utilisateur : Studio de modding communautaire ; Tâche : Préparer une version test d’un mod majeur pour Starfield avant diffusion publique. ; Résultat : Le gestionnaire valide automatiquement les dépendances, évite les crashs liés à des plugins manquants et produit un rapport de compatibilité à inclure dans la documentation du mod.",
-            "products": "• Cible : PME de création de contenus vidéo‑gaming ; Produit : Service SaaS qui expose l’algorithme de tri via une API REST, permettant d’intégrer la validation de charge order dans des pipelines CI/CD de builds de mods. ; difference : Le dépôt original est une application desktop native ; le service SaaS ajoute une couche serveur, authentification et facturation à l’usage.\n• Cible : Indépendants souhaitant un outil multiplateforme ; Produit : Version Electron (ou Tauri) du gestionnaire, fonctionnant sous macOS et Linux, avec synchronisation cloud des métadonnées communautaires. ; difference : Extension de la portée système d’exploitation et ajout d’un stockage partagé, alors que le projet source ne supporte que Windows.",
-            "monetization": "Acheteur : Moddeurs professionnels ou studios de création de contenus ; reason to pay : Accès à une API fiable, support technique dédié, mise à jour automatique de la base de métadonnées et hébergement cloud sécurisé. ; unit : abonnement mensuel par projet de jeu ; model : Abonnement SaaS avec un niveau gratuit limité à 10 plugins triés par mois, puis 5 €/mois pour usage illimité. ; price hypothesis : Le prix repose sur la valeur du gain de temps (estimé à plusieurs heures de travail manuel) et les coûts d’infrastructure (serveurs modestes, stockage de métadonnées).",
-            "build_plan": "scope : Création d’une API FastAPI qui expose les fonctions de tri et de validation du dépôt original. ; reused bricks : Algorithme de tri, base de métadonnées communautaire, logique de détection de conflits (extraits du code C++). ; work to add : Wrapper Python/C++ (via pybind11 ou ctypes), serveur FastAPI, authentification JWT, tableau de bord React pour visualiser les résultats, CI/CD avec Docker. ; exclusions : Interface graphique Windows native, support de plugins non‑Bethesda. ; dependencies : Python 3.12+, FastAPI, pybind11, PostgreSQL pour stocker les métadonnées, Vercel/Fly.io pour le déploiement. ; cost estimate : Environ 120 h de développement (≈ 3 semaines à temps plein) + 30 $ / mois d’hébergement cloud minimal. ; timeline : 4‑6 semaines conditionnelles (développement + tests) si les dépendances C++ sont correctement encapsulées.",
-            "limitations": "established constraints : Fonctionne uniquement sous Windows, dépend d’une base de métadonnées communautaire qui n’est pas garantie à jour, licence MIT du code source à vérifier pour usage commercial. ; unknowns : Performance de l’API sous charge élevée, conformité RGPD pour la collecte de données de plugins, coût réel de maintenance de la base de métadonnées. ; license : MIT (à valider pour le wrapper et la redistribution SaaS). ; maintenance costs : Mise à jour régulière de la base de métadonnées, support client, hébergement serveur.",
-            "next_step": "technical test : Créer un petit wrapper Python qui appelle la fonction de tri C++ sur un jeu de 10 plugins et exposer le résultat via FastAPI. ; user question : Quel est le temps moyen que vous passez actuellement à ajuster manuellement l’ordre des plugins pour vos projets de modding ?",
-            "assessment": "Score 6 reflète la solidité technique du gestionnaire (tri automatisé, détection de conflits) mais la portée limitée à Windows et l’absence de composant serveur. Le fit_score 5 reste neutre car le profil recherche des outils SaaS rapides à prototyper ; le projet nécessite un effort de wrapper mais correspond aux compétences Python/FastAPI du développeur. Les preuves proviennent du README (S1) et du fichier de configuration du projet (S2).",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "673f1522a261e7777274a944b9a347bbee1324290ebb1e6020dec0c88e2d64a8": {
-      "at": 1796096172.6755962,
-      "data": {
-        "projects": [
-          {
-            "name": "Orixnova3899/windows-screen-upscaler",
-            "category": "application de bureau",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "Windows Screen Upscaler est une application native Windows qui permet d'agrandir en temps réel le contenu d'une fenêtre (jeux, vidéos, applications) en appliquant des algorithmes de mise à l'échelle GPU comme AMD FSR ou Anime4K. L'utilisateur cible est un professionnel ou un créateur qui travaille sous Windows et souhaite améliorer la netteté d'affichages à basse résolution.",
-            "workflow": "Entrée : sélection d'une fenêtre cible via l'interface graphique. Traitement : le logiciel capture le flux vidéo de la fenêtre, applique le filtre choisi (FSR, Anime4K ou shader HLSL) sur le GPU, puis rend le résultat sur le même écran ou sur un affichage secondaire. Résultat : l'utilisateur voit le contenu agrandi avec une qualité perçue supérieure. Limites : ne fonctionne que sous Windows 10/11, nécessite un GPU compatible et ne supporte pas les contenus protégés par DRM. [S1]",
-            "use_cases": "1. Un développeur de jeux indie teste rapidement comment son jeu apparaît sur des écrans haute résolution sans recompilation ; il sélectionne la fenêtre du jeu, active FSR et visualise le rendu en direct. 2. Un créateur de contenu vidéo veut visionner des tutoriels en basse résolution sur un moniteur 4K ; il cible la fenêtre du lecteur, applique Anime4K et obtient une image plus nette pour la prise de notes.",
-            "products": "1. Service SaaS \"Upscale‑Hub\" qui expose les mêmes algorithmes via une API REST, cible les agences de marketing qui automatisent le redimensionnement d'assets vidéo. Différence : le dépôt original est une appli locale, le produit propose un accès cloud, facturation à l'usage et gestion multi‑utilisateur. 2. Extension navigateur \"Upscale‑Now\" qui intègre les shaders FSR/Anime4K dans le rendu des pages web, cible les freelancers qui créent des présentations visuelles. Différence : transformation d'une application desktop en composant web léger, sans installation locale.",
-            "monetization": "Acheteur : agence de marketing ou freelance. Raison de payer : gain de temps et qualité d'image sans besoin d'outils de post‑production. Unité facturée : nombre de minutes de vidéo traitées ou nombre d'appels API. Modèle : abonnement mensuel de 49 € incluant 10 000 minutes, puis tarif à la minute (0,005 €). Hypothèse de prix basée sur le coût d'infrastructure GPU cloud et la valeur perçue du gain de productivité.",
-            "build_plan": "Périmètre limité : créer une API wrapper autour du moteur de mise à l'échelle existant (code C++/HLSL). Brique réutilisée : le moteur de scaling du dépôt. Travail à ajouter : serveur FastAPI, authentification JWT, facturation Stripe, tableau de bord React. Exclusions : développement de nouveaux algorithmes de scaling. Dépendances : libvlc, drivers GPU, conteneur Docker. Coût estimé : 120 h de développement (≈ 3 semaines à 40 h/semaine) + 30 € de serveur GPU mensuel. Délai : 3‑4 semaines conditionnel selon disponibilité des ressources GPU.",
-            "limitations": "Contraintes établies : ne fonctionne que sous Windows, nécessite un GPU compatible, licence MIT du code source. Inconnues : performance sur GPU intégrés, support Linux/macOS. Licence à vérifier pour usage commercial (MIT autorise, mais dépend des tiers). Coûts de maintenance : mise à jour des drivers GPU et des algorithmes FSR/Anime4K.",
-            "next_step": "Réaliser un prototype d'API qui expose une fonction d'upscale d'une image statique et mesurer le temps de traitement sur un GPU cloud. Question à poser à un potentiel client : « Quel volume de vidéos ou d'images devez‑vous upscaler chaque mois et quels critères de qualité sont indispensables ? »",
-            "assessment": "Score 6 reflète la disponibilité d'un code fonctionnel et d'une licence permissive, mais l'absence de composant serveur limite l'adaptabilité immédiate. Fit_score 5 car le profil recherche un prototype rapide et possède les compétences backend nécessaires, sans contrainte de plateforme. Le manque de preuves sur la scalabilité cloud et la tarification est explicitement indiqué (« non établi dans les extraits »).",
-            "evidence_ids": [
-              "S1"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "9e8d6cb9f3c816b959566673bbed03c5dcb6cd3fe00fdf89f737d89860cca72c": {
-      "at": 1796096237.8026893,
-      "data": {
-        "projects": [
-          {
-            "name": "willowlab1083/roblox-enhanced-launcher",
-            "category": "Application desktop Windows",
-            "eligible": false,
-            "score": 4,
-            "fit_score": 5,
-            "summary": "Roblox Enhanced Launcher est une application Windows open‑source qui centralise le lancement, la configuration graphique et des extensions de contenu pour Roblox. Elle cible les joueurs souhaitant contrôler leur expérience sans passer par la ligne de commande.",
-            "workflow": "Entrée : l'utilisateur télécharge l'archive zip depuis la page Releases et lance l'exécutable. → Traitement : l'application lit le fichier de configuration locale, applique les paramètres graphiques, charge les mods (cursers, sons) et initialise le client Discord Rich Presence via libvlc. → Résultat : Roblox démarre avec les options sélectionnées et l'activité est affichée sur Discord. Sources : S1. Limites : ne fonctionne que sous Windows, dépend de libvlc et de la version officielle du client Roblox ; aucune prise en charge macOS ou Linux n’est mentionnée.",
-            "use_cases": "• Utilisateur : Joueur indépendant ; Tâche : Personnaliser les effets sonores et le curseur du jeu ; Résultat : Le client Roblox démarre avec les assets remplacés, offrant une expérience visuelle et auditive unique.\n• Utilisateur : Streamer Twitch ; Tâche : Afficher son activité Roblox en temps réel sur Discord ; Résultat : Les spectateurs voient le statut du streamer via Discord Rich Presence, augmentant l’engagement communautaire.",
-            "products": "• Cible : PME de formation en ligne ; Produit : Plateforme SaaS de gestion de sessions Roblox pour ateliers éducatifs ; difference : Ajoute une couche serveur d’orchestration, des comptes utilisateurs et un tableau de bord d’analyse d’usage, ce qui n’est pas présent dans le launcher autonome.\n• Cible : Agences de création de contenus numériques ; Produit : Wrapper web qui expose les fonctions de configuration du launcher via une API REST ; difference : Permet d’intégrer la configuration Roblox dans des workflows automatisés (Make, n8n) sans installer le client local.",
-            "monetization": "Acheteur : Agences ou formateurs souhaitant proposer des sessions Roblox contrôlées ; reason to pay : Accès à une interface centralisée, reporting d’usage et support dédié ; unit : abonnement mensuel par groupe d’utilisateurs actifs ; model : Abonnement SaaS (hypothèse de 15 €/mois par groupe de ≤10 utilisateurs, à tester) ; price range hypothesis : 10 €–30 € / mois selon le nombre de sessions et le niveau de support",
-            "build_plan": "scope : Création d’une API Node.js/FastAPI qui reproduit les réglages du launcher et expose un tableau de bord web ; reused bricks : Code de lecture de configuration et logique de modding du dépôt original (C#) via interop ou réécriture en Python/TS ; work to add : Interface web (React + Tailwind), serveur d’authentification, persistance PostgreSQL, intégration Discord API, packaging Docker ; exclusions : Support macOS/Linux, édition de client Roblox native ; dependencies : FastAPI/Express, PostgreSQL, Docker, Discord SDK, libvlc (ou alternative FFmpeg) ; estimated costs : Infrastructure cloud (Vercel/Fly.io) ≈ 15 €/mois, licences éventuelles pour libvlc, temps de développement ≈ 120 h ; timeline : 4 – 6 semaines (développement MVP) conditionnel à la disponibilité d’un développeur full‑stack dédié",
-            "limitations": "established constraints : Fonctionne uniquement sous Windows, nécessite la version officielle du client Roblox, dépend de libvlc.dll, aucune garantie de compatibilité future avec les mises à jour Roblox ; unknowns : Impact des futures mises à jour Roblox sur les hooks de modding, conformité RGPD pour la collecte d’activité Discord ; license : MIT (à vérifier dans le dépôt) ; maintenance costs : Mises à jour périodiques du wrapper pour suivre les changements du client Roblox",
-            "next_step": "technical test : Construire un petit service qui lit le fichier de configuration du launcher et applique un mod simple via l’API Discord Rich Presence ; user question : Quel niveau de personnalisation (mods, graphiques, reporting) serait indispensable pour votre atelier Roblox ?",
-            "assessment": "Score 4 reflète la disponibilité d’un produit fonctionnel mais limité à Windows et à un usage purement ludique, ce qui ne correspond pas directement aux cibles B2B du profil. Le fit_score reste moyen (5) car le projet peut être transformé en service SaaS avec effort de réécriture, mais aucune preuve d’intérêt commercial n’est fournie dans les extraits. Les hypothèses de prix et de délai sont conditionnelles et devront être validées auprès d’utilisateurs potentiels.",
-            "evidence_ids": [
-              "S1"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "c31a9b58f4401fba98b4d4a84e99e5b95956f111dc41208132123734ab08dab4": {
-      "at": 1796096432.5135264,
-      "data": {
-        "projects": [
-          {
-            "name": "Lab27682/rimworld-mod-manager-windows",
-            "category": "application de bureau",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "RimWorld Mod Manager for Windows est une application desktop open‑source écrite en Python qui permet aux joueurs de gérer leurs mods, d’organiser l’ordre de chargement et de conserver des collections de mods cohérentes. Elle cible les utilisateurs de RimWorld souhaitant éviter les manipulations en ligne de commande.",
-            "workflow": "Entrée : l'utilisateur dépose le fichier ZIP du jeu et les dossiers de mods dans le répertoire de l’application. Traitement : le programme analyse les métadonnées des mods, calcule un ordre de chargement optimal grâce à l’algorithme intégré et met à jour un fichier de configuration. Résultat : une interface graphique affiche la liste ordonnée des mods et propose d’exporter le profil. Limites : le gestionnaire ne supporte que Windows, ne vérifie pas les conflits de dépendances et ne propose pas de mise à jour automatique des mods. [S1] [S3]",
-            "use_cases": "• Joueur solo : un modder télécharge plusieurs mods, les ajoute via l’interface, puis lance le calcul d’ordre pour éviter les crashs de jeu.\n• Studio indie : un petit groupe crée un pack de mods officiel, utilise l’outil pour générer un profil reproductible et le partage avec la communauté.",
-            "products": "• cible : Communauté de joueurs RimWorld ; produit : Version web hébergée du gestionnaire avec stockage cloud des profils de mods ; différence : Permet l’accès depuis n’importe quel OS, supprime la contrainte d’installation locale et ajoute la synchronisation multi‑appareils.\n• cible : Développeurs de mods ; produit : API REST permettant d’interroger le calcul d’ordre et de récupérer les métadonnées des mods ; différence : Facilite l’intégration du moteur de gestion dans d’autres outils (ex. sites de partage de mods) sans dépendre d’une UI graphique.",
-            "monetization": "Acheteur : studios indépendants ou créateurs de contenus qui souhaitent automatiser la distribution de packs de mods. Raison de payer : gain de temps et fiabilité du chargement. Unité facturée : abonnement mensuel par équipe (jusqu’à 5 utilisateurs). Modèle : SaaS avec période d’essai gratuite, prix hypothétique 9 € / mois, justifié par les coûts d’hébergement cloud et de maintenance de l’API.",
-            "build_plan": "Périmètre limité : migration du code Python vers une API FastAPI et création d’une UI React. Brique réutilisée : logique de calcul d’ordre déjà implémentée ([S3]). Travail à ajouter : conteneurisation Docker, interface web, stockage des profils dans PostgreSQL, authentification OAuth. Exclusions : support Linux/macOS dans la première version. Dépendances : FastAPI, React, Docker, Supabase (ou PostgreSQL auto‑hébergé). Coût estimé : 150 € / mois d’infrastructure cloud. Délai : 4 à 6 semaines à temps plein (≈ 40 h / semaine).",
-            "limitations": "Contraintes établies : ne fonctionne que sous Windows, aucune vérification de conflits de dépendances, licence MIT à confirmer pour la partie UI. Inconnues : charge réelle du serveur lors de la conversion en SaaS, besoins de scalabilité. Licence : MIT (à valider dans le dépôt). Coûts de maintenance : mise à jour des dépendances Python et de la stack web.",
-            "next_step": "Réaliser un prototype FastAPI qui expose la fonction de calcul d’ordre et le tester avec 5 profils de mods réels. Question à poser aux utilisateurs : « Quel niveau de granularité attendez‑vous pour la gestion des conflits de dépendances entre mods ? »",
-            "assessment": "Score 6 reflète la présence d’un code fonctionnel et d’une UI déjà existante, mais la portée limitée à Windows et l’absence de documentation d’API réduisent l’attractivité. Le fit_score reste neutre (5) car le profil indique une préférence pour des prototypes rapides, et le projet peut être transformé en service web dans le périmètre décrit. Les preuves proviennent des extraits README et du fichier CLI ([S1], [S3]).",
-            "evidence_ids": [
-              "S1",
-              "S3"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "8fbcdec005cdb2b419ef46b0d54acd757b97983dd4a851329058a165d0e4b73e": {
-      "at": 1796096498.2854288,
-      "data": {
-        "projects": [
-          {
-            "name": "Void0852/universal-game-upscaler",
-            "category": "Application desktop Windows",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "Universal Game Upscaler est un utilitaire Windows open‑source qui permet de remplacer les technologies d’upscaling intégrées aux jeux (DLSS, FSR, XeSS) par d’autres implémentations compatibles. Il cible les joueurs cherchant à améliorer le taux de rafraîchissement ou la qualité d’image sans modifier le code du jeu.",
-            "workflow": "Entrée : l’utilisateur sélectionne un jeu installé qui utilise déjà DLSS, FSR ou XeSS. → Traitement : le programme charge la DLL du jeu, injecte les paramètres de configuration fournis (choix d’un autre algorithme d’upscaling ou de génération de trames) et ajuste les appels graphiques via les bibliothèques fournies (libvlc.dll, API DirectX). → Résultat : le jeu démarre avec le nouveau pipeline d’upscaling, offrant un FPS potentiel plus élevé ou une netteté différente. Limites : nécessite un jeu déjà compatible avec l’une des technologies supportées, dépend de la disponibilité des drivers GPU et ne fonctionne que sous Windows. Source : [S1].",
-            "use_cases": "• Utilisateur : Joueur indie sur PC ; Tâche : Améliorer le FPS d’un jeu qui utilise DLSS 2 mais dont le GPU ne le supporte pas nativement. ; Résultat : Le jeu tourne avec FSR 2 appliqué, augmentant le taux de rafraîchissement de ~30 % tout en conservant une qualité visuelle acceptable.\n• Utilisateur : Studio de jeux indépendant ; Tâche : Tester rapidement l’impact de différentes solutions d’upscaling sur un prototype sans recompilation. ; Résultat : Le studio peut comparer DLSS, FSR 3 et XeSS en quelques minutes, guidant le choix de la technologie à intégrer dans la version finale.",
-            "products": "• Cible : Communauté de joueurs PC recherchant des performances supplémentaires ; Produit : Version SaaS hébergée qui expose une API REST permettant de soumettre un exécutable de jeu et de recevoir un binaire pré‑configuré avec l’upscaling choisi. ; difference : Supprime l’étape manuelle d’installation et de configuration locale, offrant un service clé en main pour les utilisateurs non techniques.\n• Cible : Développeurs de moteurs de jeu ; Produit : SDK C++ léger qui intègre les modules d’upscaling comme bibliothèques dynamiques, permettant d’appeler directement les fonctions DLSS/FSR/XeSS depuis le moteur. ; difference : Facilite l’adoption native des technologies d’upscaling sans passer par l’injection de DLL, réduisant la latence et les risques de compatibilité.",
-            "monetization": "Acheteur : PME de jeux indépendants ou joueurs premium ; reason to pay : Gain de performance mesurable, réduction du temps de test et support dédié pour les configurations GPU rares. ; unit : abonnement mensuel par licence d’utilisation du service SaaS ou licence perpétuelle du SDK ; model : Abonnement SaaS (10 € / mois) ou licence SDK (199 € once) – hypothèse à valider en fonction du coût d’infrastructure (hébergement cloud, stockage des exécutables) et de la valeur perçue.",
-            "build_plan": "scope : Création d’une API SaaS autour du binaire existant et d’un wrapper Node.js/TypeScript pour l’appeler. ; reused bricks : Code source C++ du projet, libvlc.dll, scripts d’injection déjà fournis. ; additional work : Développement d’une API FastAPI (Python) ou NestJS (TypeScript), conteneurisation Docker, UI minimal en React pour uploader le jeu et choisir l’upscaling, CI/CD sur Fly.io ou Vercel. ; exclusions : Support Linux/macOS, implémentation de nouvelles algorithmes d’upscaling non fournis par le dépôt. ; dependencies : Drivers GPU à jour, licences des SDK NVIDIA/AMD/Intel (souvent gratuits pour usage non commercial), compte GitHub pour les releases. ; cost estimate : Infrastructure cloud ≈ 30 €/mois (CPU modestes, stockage <10 GB). ; timeline : Prototype fonctionnel 3‑4 semaines (2 semaines de conteneurisation + 1 semaine d’API + 1 semaine d’UI).",
-            "limitations": "established constraints : Fonctionne uniquement sous Windows, nécessite un jeu déjà compatible avec une des technologies d’upscaling, dépend des drivers GPU et de la disponibilité des DLL. ; unknowns : Performance exacte sur chaque combinaison GPU‑jeu, stabilité sur configurations multi‑GPU, impact de futures mises à jour des SDK propriétaires. ; license : MIT – à vérifier pour les dépendances tierces (libvlc, SDK NVIDIA/AMD/Intel). ; maintenance costs : Mises à jour périodiques des SDK, support client, surveillance de la compatibilité avec les nouvelles versions de Windows.",
-            "next_step": "technical test : Construire un conteneur Docker qui exécute le binaire sur un GPU virtuel (ex. NVIDIA Cloud GPU) et valider l’injection d’une configuration FSR 3 sur un titre de test. ; user question : « Quel critère (FPS, qualité d’image, latence) est le plus décisif pour vous lorsqu’il s’agit de choisir une technologie d’upscaling ? »",
-            "assessment": "Score 6 reflète la maturité du code (application fonctionnelle, documentation claire) et la pertinence pour le profil (full‑stack, intérêt pour les wrappers SaaS). Le fit_score reste neutre (5) car le profil ne précise pas de contrainte de secteur ou de région stricte. Les preuves proviennent uniquement du README du dépôt ; aucune donnée de performance chiffrée n’est fournie, d’où le manque de validation quantitative.",
-            "evidence_ids": [
-              "S1"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "f99ffb9183e1c15c30fd5910670eef88855cbb18862ffbe3be52d164a8ed990f": {
-      "at": 1796096562.9764621,
-      "data": {
-        "projects": [
-          {
-            "name": "umbra527/windows-multi-store-game-launcher",
-            "category": "Application desktop (gestion de jeux)",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "Launcher open‑source pour Windows qui agrège les bibliothèques Epic Games, GOG et Amazon Games. Destiné aux joueurs qui souhaitent centraliser le lancement de leurs titres sans ouvrir plusieurs clients.",
-            "workflow": "Entrée : identifiants du compte Epic, GOG ou Amazon (stockés localement). → Traitement : le client interroge les API publiques ou les dossiers locaux pour récupérer la liste des jeux, crée un catalogue unifié et applique les paramètres de lancement personnalisés. → Résultat : interface graphique affichant tous les jeux avec bouton « Lancer », possibilité de modifier les options de lancement. Sources : description fonctionnelle du README (S1). Limites : aucune prise en charge de Steam, dépendance à des API non officielles et à libvlc.dll pour le rendu vidéo, aucune preuve d’authentification sécurisée (non établi dans les extraits).",
-            "use_cases": "• Utilisateur : Indépendant du secteur du jeu vidéo ; Tâche : Gérer une collection de titres provenant de plusieurs stores afin de préparer une démonstration client. ; Résultat : Accès instantané à tous les jeux depuis une seule fenêtre, réduction du temps de configuration des environnements de démonstration.\n• Utilisateur : Petite agence de localisation de jeux ; Tâche : Tester rapidement des builds distribués via Epic, GOG ou Amazon sans installer chaque client séparément. ; Résultat : Lancement direct des exécutables, amélioration du flux de QA et diminution des erreurs de version.",
-            "products": "• Cible : PME du secteur du divertissement numérique ; Produit : Version SaaS hébergée (Web) du catalogue unifié, avec synchronisation cloud des paramètres de lancement. ; difference : Passe d’une application native Windows à un service accessible depuis n’importe quel navigateur, éliminant la contrainte d’un OS Windows.\n• Cible : Freelance développeur d’outils de productivité ; Produit : Wrapper CLI + API REST qui expose les fonctions de découverte et de lancement de jeux, utilisable dans des scripts d’automatisation. ; difference : Transforme l’interface graphique en composant réutilisable pour des pipelines CI/CD ou des bots Discord, élargissant le champ d’usage au-delà du joueur final.",
-            "monetization": "Acheteur : Indépendants, agences et petites entreprises souhaitant automatiser la gestion de jeux. ; reason to pay : Gain de temps sur la configuration multi‑store, accès à une interface unifiée et à des API d’automatisation. ; unit : abonnement mensuel par utilisateur actif ; model : Freemium : 5 €/mois pour 10 lancements/mois, puis tarif à l’usage (0,10 €/lancement supplémentaire). Hypothèse basée sur la valeur perçue d’une centralisation et les coûts d’infrastructure (hébergement, stockage de clés API).",
-            "build_plan": "scope : Portage de l’application native vers une SPA Next.js + backend FastAPI qui expose les mêmes endpoints de découverte de jeux. ; reused bricks : Code de récupération de bibliothèques (logique d’API) et configuration de lancement, déjà implémentés en TypeScript (S1). ; work to add : Création d’une couche d’authentification OAuth, API REST, UI React, conteneurisation Docker, CI/CD sur Vercel/Fly.io. ; exclusions : Support Steam, gestion des DRM complexes, interface native Windows. ; dependencies : Node.js ≥22 (package.json indique \"engines\": {\"node\": \">=22\"} – S2), FastAPI, PostgreSQL pour persistance des paramètres, libvlc‑wrapper pour le rendu vidéo côté serveur (optionnel). ; Coûts estimés : Coût estimé d’infrastructure cloud : 20–30 €/mois (hébergement, base de données). ; timeline : Prototype fonctionnel 4–6 semaines (2 semaines d’analyse, 2 semaines de développement UI, 1–2 semaines d’intégration et tests).",
-            "limitations": "established : Fonctionnalités de base (unification des stores, lancement de jeux) confirmées par le README (S1). Licence du projet d’origine : GPL‑3.0‑only (S2) – nécessite une conformité de licence pour toute redistribution commerciale. ; unknown : Fiabilité des API tierces, gestion des DRM, performance du rendu vidéo sous Linux, support multi‑plateforme. ; maintenance : Mises à jour des stores, évolution des API, nécessité de surveiller les changements de licence.",
-            "next_step": "technical test : Construire un petit service FastAPI qui interroge l’API Epic (via les tokens existants) et renvoie la liste des jeux au format JSON. ; user question : « Quel est le principal frein que vous rencontrez aujourd’hui lorsqu’il faut lancer un jeu provenant de plusieurs stores ? »",
-            "assessment": "Score 6 reflète la présence d’une base fonctionnelle solide (unification des stores) mais l’absence de preuves d’API sécurisées et de modèle commercial. Le fit_score reste à 5 car le profil indique un besoin d’inspiration sans contrainte sectorielle précise. Les sources S1 et S2 soutiennent les affirmations techniques ; tout le reste est indiqué comme non établi dans les extraits.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "e0bbd331adc3d4ab6b7e77eb6332e1846bdcda4d1383d50bb1a2e2c9bfee65aa": {
-      "at": 1796096627.969415,
-      "data": {
-        "projects": [
-          {
-            "name": "halfwave50/VIctory-macOS-halfwave50",
-            "category": "Émulateur / Wrapper de jeu",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "VIctory est un wrapper Rust qui permet d’exécuter la version Xbox Series de GTA VI sur les Macs Apple Silicon via Wine et une couche de traduction D3D12→Metal. L’utilisateur cible est un joueur possédant le jeu original et un Mac M‑series, cherchant à jouer malgré l’absence de support natif.",
-            "workflow": "Entrée : fichier exécutable Xbox Series (PE) et ressources du jeu. → Traitement : le chargeur PE mappe l’exécutable dans un processus Windows x64 sous Wine, la couche HLE fournit les bibliothèques console, le module GPU traduit les appels D3D12 en appels Metal via D3DMetal, le recompileur de shaders reconstruit les shaders pour le GPU Apple. → Résultat : le jeu tourne avec monde, éclairage, ombres et sauvegardes fonctionnelles, mais à 2‑5 fps sur un M4 Pro. Sources : description du fonctionnement du chargeur, du runtime HLE et du GPU layer [S1]. Limites : performances très faibles, ray‑tracing désactivé, dépendance à Wine et Rosetta 2, aucune implémentation de contrôles audio avancés.",
-            "use_cases": "• Utilisateur : Joueur indie possédant un Mac M‑series ; Tâche : Lancer GTA VI sans console ni PC Windows ; Résultat : Accès au jeu avec visuels de base (world, sunlight, shadows) et sauvegardes fonctionnelles\n• Utilisateur : Développeur d’émulation cherchant un point de départ ; Tâche : Étudier la traduction D3D12→Metal et le recompileur de shaders ; Résultat : Base de code Rust réutilisable pour d’autres titres Xbox Series sur macOS",
-            "products": "• Cible : PME de jeux vidéo souhaitant proposer leurs titres sur macOS ; Produit : Service SaaS de conversion d’exécutables Xbox Series en applications macOS prêtes à l’emploi ; difference : Automatisation du pipeline de chargement, HLE et GPU translation, réduction du besoin de compétences internes en émulation\n• Cible : Studio d’effets visuels cherchant à tester des shaders Xbox sur Metal ; Produit : Outil de recompileur de shaders D3D12→Metal avec interface CLI ; difference : Exposition directe du recompileur présent dans le dépôt, empaqueté comme bibliothèque Rust",
-            "monetization": "Acheteur : Studios indépendants ou éditeurs souhaitant publier sur macOS ; reason to pay : Gain de temps de développement, accès à une solution éprouvée pour la compatibilité Xbox‑Series ; unit : abonnement mensuel par titre publié ; model : Abonnement SaaS avec tarif de base hypothétique 49 € / mois, ajusté selon nombre de titres et volume de trafic",
-            "build_plan": "scope : Créer un wrapper générique pour les exécutables Xbox Series, réutiliser les crates victory‑core, victory‑loader, victory‑hle, victory‑gpu ; reused bricks : Modules existants du dépôt (loader, HLE, GPU layer, shader recompileur) ; additional work : Implémenter la prise en charge audio, optimiser le rendu pour atteindre >30 fps, ajouter une UI web pour le lancement, créer des scripts CI/CD Docker pour le déploiement ; exclusions : Support de consoles autres que Xbox Series, portage vers Windows ou Linux ; dependencies : Wine, Rosetta 2, D3DMetal, Rust 1.88, crates internes du dépôt ; Coûts estimés : Coût d’infrastructure cloud (CI, stockage des builds) estimé à 30‑50 €/mois, licences éventuelles pour outils de profiling ; timeline : Prototype fonctionnel 4‑6 semaines (développement GPU optimisation + UI), version beta 8‑10 semaines",
-            "limitations": "established : Performance limitée à 2‑5 fps sur M4 Pro, ray‑tracing désactivé, dépendance à Rosetta 2, licence GPL‑3.0‑or‑later ; unknown : Stabilité sur d’autres modèles Apple Silicon, compatibilité avec futures mises à jour macOS, coûts de support long terme ; license check : GPL‑3.0‑or‑later nécessite que toute redistribution conserve la même licence ; maintenance : Mise à jour du recompileur de shaders et du mapping D3D12→Metal en fonction des évolutions de Metal",
-            "next_step": "technical test : Mesurer le FPS moyen sur un Mac M2 Pro avec le recompileur désactivé vs activé, identifier les goulots d’étranglement GPU ; user question : Quel niveau de qualité graphique (FPS, résolution, effets) attendez‑vous pour considérer le jeu jouable sur votre Mac ?",
-            "assessment": "Score 6 reflète la présence d’un code fonctionnel et d’une architecture réutilisable, mais les performances très basses et l’absence de fonctionnalités clés limitent l’intérêt immédiat. Le fit_score 5 est attribué car le profil recherche des outils B2B et des wrappers SaaS, ce dépôt fournit une base technique pertinente, même si aucune preuve de marché n’est fournie. Les preuves proviennent uniquement des extraits README et Cargo.toml ; le reste reste non établi dans les extraits.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "1e7dfdb335245b94acf4906f9a72478e9dbfb924aacbc1dd4de8e81e4cfc8efb": {
-      "at": 1796096693.138944,
-      "data": {
-        "projects": [
-          {
-            "name": "zou172866/Antigravity-agy-dart",
-            "category": "Plugin / Bibliothèque JavaScript",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "Antigravity-agy-dart est un plugin JavaScript destiné à optimiser les appels d'IA en maintenant le cache chaud, en filtrant les logs et en offrant un tableau de bord de diagnostic. Il cible les développeurs qui intègrent des modèles de langage dans leurs applications et qui rencontrent des problèmes de quota et de performances.",
-            "workflow": "Entrée : requête d'IA (prompt) → Traitement : le plugin intercepte la requête, applique le batching agy‑fast, stocke le contexte dans SQLite FTS5, filtre les logs volumineux en local, met à jour le tableau de bord Sidecar et protège la fenêtre de contexte ≤ 8.8 KB [ S1 ][ S2 ] → Résultat : réponse d'IA renvoyée avec cache réutilisé, logs résumés et métriques de quota affichées. Limites : le plugin ne gère que les environnements Node.js/ESM, dépend de SQLite et ne fournit pas de UI native hors du tableau de bord intégré.",
-            "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Intégrer un modèle de langage dans une application de support client ; Résultat : Réduction du nombre d'appels API grâce au cache chaud, diagnostics en temps réel des quotas et logs résumés pour faciliter le debugging\n• Utilisateur : Data‑engineer ; Tâche : Analyser de gros fichiers de logs générés par des batchs d'inférence ; Résultat : Filtrage local des logs multi‑Mo, extraction des 5 erreurs les plus fréquentes et affichage dans le tableau de bord",
-            "products": "• Cible : PME proposant un service de génération de texte ; Produit : Plateforme SaaS qui expose une API de génération de texte avec cache partagé et tableau de bord d’usage ; difference : Le dépôt fournit le moteur de cache et le tableau de bord; le produit ajoute la couche d’authentification, la facturation Stripe et l’interface client\n• Cible : Agence de marketing digital ; Produit : Outil interne de rédaction assistée qui intègre le plugin pour garder le contexte des briefs et résumer les logs de génération ; difference : Le dépôt gère le cache et le résumé; l’outil ajoute des modèles de prompts spécifiques, une UI React et des exports PDF",
-            "monetization": "Acheteur : PME ou agence souhaitant réduire leurs coûts d’API IA ; reason to pay : Économies de quota, gain de productivité via le tableau de bord et le filtrage automatique des logs ; unit : abonnement mensuel par projet ; model : Tarif fixe + option usage supplémentaire (ex. : 0,01 €/ 1 000 requêtes supplémentaires) ; price hypothesis : 10 € / mois pour un petit projet (coût du serveur SQLite + hébergement) ; 30 € / mois pour un projet à forte charge (inclut monitoring avancé). Ces fourchettes sont à valider par tests de valeur perçue.",
-            "build_plan": "scope : Créer une API SaaS autour du plugin : authentification, facturation, UI React simple, déploiement Docker sur Fly.io ; reused bricks : Plugin antigravity‑agy‑dart (cache, filtrage, tableau de bord) [ S1 ][ S2 ] ; script de résumé Python [ S3 ] ; additional work : Implémenter OAuth/JWT, intégrer Stripe, développer UI React, écrire tests d’intégration, configurer CI/CD ; exclusions : Support multi‑langage (Python, Go), extensions de stockage hors SQLite ; dependencies : Node.js ≥ 18, SQLite 3, Docker, Fly.io, Stripe SDK ; cost estimate : Hébergement Fly.io ≈ 5 €/mois, frais Stripe ≈ 2 % des revenus, temps de dev ≈ 200 h (≈ 25 jours plein‑temps) ; timeline : Prototype fonctionnel 3‑4 semaines (déploiement minimal), version beta 6‑8 semaines",
-            "limitations": "established : Fonctionne uniquement en environnement Node.js ESM, nécessite SQLite FTS5, limite de contexte à 8.8 KB [ S1 ][ S2 ] ; unknown : Scalabilité du tableau de bord sous forte charge, compatibilité avec d’autres runtimes (Deno, Bun) non testée, licence MIT à vérifier pour usage commercial ; license : MIT (à confirmer selon version du dépôt) ; maintenance : Mises à jour du plugin dépendantes du mainteneur original, besoin potentiel de fork",
-            "next_step": "technical test : Déployer le plugin dans un petit projet FastAPI, mesurer le taux de réduction d’appels API grâce au cache ; user question : Quel est le coût moyen mensuel actuel de vos appels API IA et quelles métriques de logs vous posent problème ?",
-            "assessment": "Score 6 reflète la présence d’un composant technique complet (cache, filtrage, tableau de bord) mais l’absence de preuves d’usage commercial et de tests de scalabilité. Le fit_score 5 reste neutre car le profil indique une préférence pour des prototypes rapides et le projet correspond à la catégorie « Wrapper SaaS de technologies complexes ». Les preuves proviennent des extraits README et package.json [ S1 ][ S2 ] et du script Python [ S3 ]; tout le reste est non établi dans les extraits.",
-            "evidence_ids": [
-              "S1",
-              "S2",
-              "S3"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "85fd18dc78097fe8d424cf74f76de13e58cb5d8ba69f4da6e22cee08ab62e8e1": {
-      "at": 1796170132.2928221,
-      "data": {
-        "projects": [
-          {
-            "name": "elementalsouls/Claude-BugHunter",
-            "category": "outil de sécurité / wrapper CLI",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "Claude‑BugHunter est un bundle de compétences Claude destiné au bug‑bounty et au red‑teaming, utilisable via un CLI Python qui orchestre la reconnaissance, la classification, la triage et le reporting [ S1 ].",
-            "workflow": "Entrée : cible (URL ou domaine) → traitement : `cbh recon` collecte sous‑domaines, teste la disponibilité et génère un manifest [ S3 ]; `cbh classify` compare chaque URL aux 681 modèles de rapports pour identifier les vecteurs d’attaque [ S1 ]; sortie : liste classée de vulnérabilités potentielles et rapport prêt à être soumis, limité aux compétences intégrées et à la disponibilité d’un compte HackerOne (optionnel).",
-            "use_cases": "• Utilisateur : pentester freelance ; Tâche : automatiser la phase de reconnaissance d’un programme de bug bounty ; Résultat : un répertoire `recon/target/` contenant un manifest JSON exploitable pour la phase de chasse\n• Utilisateur : équipe de sécurité interne ; Tâche : valider rapidement une découverte via le 7‑Question Gate ; Résultat : un verdict PASS ou DOWNGRADE accompagné des justifications requises pour le reporting",
-            "products": "• cible : PME souhaitant externaliser la première passe de pentest ; produit : service SaaS qui expose les commandes `cbh` via une interface web sécurisée ; différence : abstraction du CLI en UI, gestion multi‑projets et stockage cloud des manifests\n• cible : agences de cybersécurité ; produit : module Python réutilisable intégrable dans leurs pipelines CI/CD ; différence : exposition d’APIs Python pour déclencher les phases de recon/classify depuis des scripts automatisés",
-            "monetization": "acheteur : agences ou freelances payant pour l’accès à l’interface web ou au module premium ; raison : gain de temps sur la collecte et la priorisation des vulnérabilités ; unité facturée : abonnement mensuel par utilisateur ou par projet ; modèle : abonnement SaaS avec tarif hypothétique 30‑80 €/mois selon le nombre de cibles, justifié par la réduction du temps de recon (estimé à plusieurs heures) et les coûts d’infrastructure (hébergement, stockage).",
-            "build_plan": "Périmètre limité : UI web qui encapsule les sous‑commandes existantes ; brique réutilisée : le package `claude-bughunter` et le CLI `cbh` [ S2 , S3 ]; travail à ajouter : frontend React, API FastAPI, authentification OAuth, persistance PostgreSQL pour les manifests ; exclusions : implémentation de nouvelles compétences de sécurité ; dépendances : Docker, Vercel/Fly.io, éventuellement `requests` pour appels HTTP [ S2 ]; coût estimé : 200‑300 € de services cloud mensuels, 2‑3 semaines de développement intensif.",
-            "limitations": "Contraintes établies : dépend du modèle Claude, nécessite un compte HackerOne pour certaines intégrations [ S1 ]; licence MIT du code mais licence du bundle non vérifiée [ S2 ]; inconnues : performance à grande échelle, conformité RGPD du stockage des données de recon ; maintenance requise pour suivre les évolutions de Claude et des API tierces.",
-            "next_step": "Réaliser un test technique en déployant le CLI dans un conteneur Docker et exécuter `cbh recon example.com` ; question à poser à un pentester : « Quel est le principal obstacle dans votre flux de travail actuel de reconnaissance ? »",
-            "assessment": "Score 7 reflète la présence d’un produit fonctionnel complet (CLI, documentation, workflow en 6 phases) et d’un potentiel de transformation en service SaaS ; le fit_score reste neutre (5) car le profil ne précise pas de contraintes sectorielles ou de budget stricts. Les preuves proviennent des extraits README, pyproject.toml et cli.py.",
-            "evidence_ids": [
-              "S1",
-              "S2",
-              "S3"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "7e167a55a7fde9946a0e4844382ef6b4abb9abb3f239b0a13cf4c0e2d9a71adb": {
-      "at": 1796170197.4316092,
-      "data": {
-        "projects": [
-          {
-            "name": "obra/superpowers",
-            "category": "framework de méthodologie de développement assisté par IA",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "Superpowers propose un cadre de compétences agentiques pour guider les agents de codage dans la spécification, la conception et l’implémentation de logiciels, destiné aux développeurs souhaitant structurer l’interaction avec des IA de génération de code.",
-            "workflow": "Entrée : l'utilisateur lance un agent de codage et décrit le besoin fonctionnel. → Traitement : l'agent interroge l'utilisateur pour extraire un cahier des charges, génère un design découpé en morceaux lisibles, puis crée un plan d’implémentation basé sur TDD et YAGNI. → Résultat : le code est produit étape par étape, validable par l'utilisateur. Limites : le README indique que le processus repose sur des échanges textuels et ne garantit pas de tests automatisés ni de prise en charge de contextes complexes (S1).",
-            "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Créer rapidement un prototype d'API REST en suivant les bonnes pratiques TDD ; Résultat : Le code est généré avec des tests unitaires initiaux, réduisant le temps de mise en place\n• Utilisateur : Équipe produit d'une PME ; Tâche : Formaliser les exigences d'une nouvelle fonctionnalité et obtenir un plan d'implémentation exploitable par des développeurs juniors ; Résultat : Un document de spécifications découpé et un squelette de projet prêts à être développés",
-            "products": "• Cible : PME cherchant à externaliser la phase de spécification ; Produit : Service SaaS qui intègre Superpowers pour transformer des briefs texte en spécifications TDD prêtes à coder ; difference : Ajoute une interface web, stockage des specs et génération de tickets, ce qui n’est pas présent dans le dépôt brut\n• Cible : Indépendants voulant un assistant local ; Produit : CLI autonome qui embarque Superpowers et se connecte à un modèle LLM local (Ollama) pour des itérations hors ligne ; difference : Fournit une solution hors cloud, répondant aux exigences de souveraineté et de confidentialité",
-            "monetization": "Acheteur : PME ou freelance. Raison de payer : gain de temps sur la phase de spécification et réduction du coût de revue de code. Unité facturée : abonnement mensuel par utilisateur ou forfait par projet. Modèle : abonnement SaaS avec tarif hypothétique 30‑50 €/mois, justifié par la valeur du temps économisé et les coûts d’infrastructure (serveur LLM, stockage).",
-            "build_plan": "Périmètre limité : interface web de saisie de brief et génération de spec, réutilisation du package npm « superpowers » (S2). Travail à ajouter : front React/Next.js, API FastAPI pour orchestrer le LLM, persistance PostgreSQL. Exclusions : gestion de facturation Stripe (à ajouter séparément). Dépendances : modèle LLM (Ollama ou API tierce), Docker pour le déploiement. Coût estimé : 0 € (open‑source) + 0‑100 $ de cloud pour le LLM. Délai : 4‑6 semaines en mode prototype, conditionnel à la disponibilité du développeur à plein temps.",
-            "limitations": "Contraintes établies : dépendance à un LLM performant, besoin d’interaction texte pour la spécification (S1). Inconnues : robustesse du plan d’implémentation pour des projets très complexes, licence du dépôt non vérifiée. Maintenance : mise à jour du package npm et du modèle LLM.",
-            "next_step": "Réaliser un test technique : intégrer le package superpowers dans un petit projet FastAPI et vérifier la génération d’un squelette de test TDD. Question à poser à un utilisateur potentiel : « Quel niveau de détail attendez‑vous dans la spécification générée avant de commencer le codage ? »",
-            "assessment": "Score 7 reflète la pertinence du cadre pour structurer le travail d’agents de code (S1, S2) et son alignement avec les priorités B2B et productivité du profil. Fit_score 5 par défaut faute de données de profil précises. Le manque de preuves sur la licence et la performance réelle du LLM est explicitement indiqué.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "9cb3b39964a16b5c55f193e294601abbe365c04f527ef4a588e81c13caf2fb1f": {
-      "at": 1796170262.3876889,
-      "data": {
-        "projects": [
-          {
-            "name": "HKUDS/CLI-Anything",
-            "category": "Framework CLI / Automation",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "CLI-Anything propose un hub de gestion de CLI et un générateur d’enveloppes pour agents IA, ciblant les développeurs qui souhaitent automatiser ou exposer des outils en ligne de commande. Il permet d’installer, lancer et orchestrer des CLI existants ou de créer des CLI « agent‑native ».",
-            "workflow": "Entrée : nom d’un CLI (ex. gimp) → le hub télécharge le paquet via pip et résout les dépendances (S1) → le harness génère un wrapper compatible agent et expose une API ou un point d’entrée CLI → résultat : le CLI est invoqué par un agent ou un script automatisé. Limite : les CLI qui requièrent des applications graphiques doivent être installées séparément (S1).",
-            "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Intégrer rapidement un outil de conversion d’image existant (ex. ImageMagick) dans un workflow d’IA ; Résultat : Le CLI est installé via `cli-hub install imagemagick` et invoqué par l’agent, évitant le développement d’une API propriétaire.\n• Utilisateur : Agence marketing ; Tâche : Automatiser la génération de rapports PDF à partir de données CSV via un CLI de traitement ; Résultat : Le CLI est lancé par un agent qui orchestre la lecture, le traitement et la création du PDF, réduisant le temps manuel.",
-            "products": "• Cible : PME souhaitant automatiser des tâches bureautiques ; Produit : Plateforme SaaS qui expose les CLI du hub via une interface web simple ; difference : Ajoute une couche UI et un système de facturation, alors que le dépôt brut ne fournit que le moteur CLI.\n• Cible : Freelance IA ; Produit : Bibliothèque Python qui encapsule les harnesses pour être appelés depuis des notebooks Jupyter ; difference : Transforme le CLI‑Anything en composant réutilisable sans passer par le terminal.",
-            "monetization": "Acheteur : PME ou freelance qui paie pour un accès à la plateforme UI ou à la bibliothèque. Raison : gain de productivité en évitant le développement de wrappers personnalisés. Unité facturée : abonnement mensuel par utilisateur actif. Hypothèse de prix : 15‑30 €/mois selon le nombre d’appels API, justifiée par le coût d’infrastructure cloud et de maintenance du hub.",
-            "build_plan": "Périmètre : UI web légère (Next.js) + API wrapper (FastAPI) autour du hub existant. Brique réutilisée : le package `cli-anything-hub` et le harness n8n (`cli-anything-n8n` – S2). Travail à ajouter : interface de sélection de CLI, facturation Stripe, authentification OAuth. Exclusions : développement de nouveaux CLI natifs. Dépendances : Python ≥ 3.10, Node.js, Docker pour isolation. Coût estimé : 200 € de services cloud mensuels + 40 h de dev initial (≈ 2 semaines).",
-            "limitations": "Licence du dépôt non vérifiée (S1) → risque juridique, dépendance à des outils graphiques externes non gérés (S1), aucune preuve de scalabilité ou de conformité RGPD. Maintenance du hub et des wrappers à prévoir.",
-            "next_step": "Réaliser un test technique : installer `cli-hub`, choisir un CLI graphique (ex. gimp) et vérifier l’appel depuis un agent Python. Question à poser à un utilisateur potentiel : « Quel serait le gain de temps estimé si vous pouviez déclencher ce CLI via un chatbot interne ? »",
-            "assessment": "Score 7 reflète la pertinence du concept pour automatiser des outils existants et la présence d’un harness n8n (S2). Fit_score 5 par défaut car le profil ne précise pas de contraintes de région ou de délai. Les preuves proviennent de S1 et S2 ; aucune donnée sur la licence ou la viabilité commerciale n’est établie dans les extraits.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "ed6e38a203583a276c227f7b3ad2617ca7f5f170c8d878566a3a185f2ed0ca07": {
-      "at": 1796170327.2238839,
-      "data": {
-        "projects": [
-          {
-            "name": "jingyaogong/minimind",
-            "category": "bibliothèque d'entraînement de LLM",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "MiniMind est un code Python permettant d'entraîner un petit LLM de 64 M paramètres en quelques heures sur du matériel modeste. Il cible les chercheurs et développeurs IA qui souhaitent explorer le pré‑entraînement complet sans infrastructure cloud.",
-            "workflow": "Entrée : jeu de données texte brut (ex. datasets) → Traitement : tokenisation, pré‑entraînement dense + MoE via FastAPI et PyTorch (voir README) → Résultat : modèle .bin de 64 M paramètres prêt à être fine‑tuned. Limites : nécessite GPU, dépendances lourdes, aucune preuve de stabilité sur CPU. [S1][S2]",
-            "use_cases": "• Développeur IA : prépare un jeu de données interne, lance le script d'entraînement pour obtenir un modèle propriétaire utilisable en inférence locale.\n• Équipe R&D : expérimente différentes architectures (Dense, MoE) en modifiant les fichiers de configuration fournis, puis compare les performances sur un benchmark interne.",
-            "products": "• cible : PME souhaitant un assistant conversationnel interne sans abonnement cloud ; produit : MiniMind‑Hosted : service SaaS auto‑hébergé qui déploie le modèle entraîné sur un serveur dédié et expose une API FastAPI. ; différence : Valeur ajoutée : contrôle total des données, coût fixe d’infrastructure, pas de dépendance à un fournisseur LLM externe.\n• cible : Indépendants créant des outils de génération de texte sur mesure ; produit : MiniMind‑Toolkit : package npm/py qui encapsule le modèle entraîné et fournit des UI Streamlit prêtes à l’emploi. ; différence : Valeur ajoutée : réduction du temps d’intégration, interface graphique prête à être personnalisée, aucune licence SaaS tierce.",
-            "monetization": "Acheteur : PME ou freelance ; raison : besoin d’un modèle propriétaire pour conformité et coût prévisible; unité facturée : abonnement mensuel par instance serveur; modèle : abonnement fixe + frais d'initialisation pour le déploiement. Hypothèse de prix : 150 €/mois pour 1 CPU + GPU partagé, justifié par le coût du serveur et la valeur de la souveraineté des données.",
-            "build_plan": "Périmètre : conteneuriser le code existant (Docker), ajouter un gestionnaire de tâches Celery, créer une UI Streamlit simplifiée. Brique réutilisée : code d'entraînement et modèle MoE. Travail à ajouter : scripts d'automatisation du déploiement, documentation d'API, tests CI. Exclusions : optimisation multi‑node, support mobile. Dépendances : FastAPI, Streamlit, torch, transformers (déjà listées). Coût estimé : 200 € de cloud GPU pour le prototype. Délai : 3‑4 semaines en mode intensif.",
-            "limitations": "Contraintes établies : besoin d'un GPU compatible, dépendances lourdes, licence non vérifiée (Apache 2.0 mentionnée mais non confirmée). Inconnues : stabilité du code sur CPU, support long terme, conformité RGPD. Maintenance : mise à jour des dépendances PyPI, suivi des versions de torch.",
-            "next_step": "Tester l'entraînement complet sur un petit jeu de données public (ex. WikiText) et interroger un développeur IA sur la pertinence du modèle pour son flux de travail.",
-            "assessment": "Score 6 reflète la pertinence technique (LLM complet, code disponible) mais l'absence de preuves d'usage réel et de licence claire limite l'intérêt immédiat. Fit_score 5 par défaut faute de critères de profil spécifiques. Les sources S1 et S2 soutiennent les affirmations techniques, le reste reste non établi dans les extraits.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "c8140ef9a844ede4ed1ef73455d4cbc9fe832712e93bbc95fba7e88597736a7c": {
-      "at": 1796170391.8832767,
-      "data": {
-        "projects": [
-          {
-            "name": "cursor/plugins",
-            "category": "Marketplace de plugins pour IDE",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "Un dépôt contenant des plugins officiels pour l'IDE Cursor, destinés aux développeurs qui souhaitent étendre leurs outils de productivité.",
-            "workflow": "Entrée : développeur installe un plugin via le manifeste JSON du répertoire. Traitement : le plugin s'intègre à Cursor, expose des règles et des compétences (ex. teaching, continual‑learning). Résultat : l'utilisateur bénéficie de nouvelles fonctionnalités comme la cartographie de compétences ou la mise à jour incrémentale de la mémoire d'agents. Sources : S1. Limites : aucune implémentation serveur n’est fournie, les plugins restent locaux et dépendent de l’écosystème Cursor.",
-            "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Utiliser le plugin \"Teaching\" pour planifier des sessions d’apprentissage ciblées. ; outcome : Gain de temps dans la structuration de son parcours de montée en compétence.\n• Utilisateur : Équipe de devs ; Tâche : Déployer le plugin \"Cursor Team Kit\" pour automatiser les revues de code et le CI. ; outcome : Standardisation du workflow interne sans quitter l’IDE.",
-            "products": "• Cible : PME tech ; Produit : Plateforme SaaS qui agrège les plugins Cursor et les expose via une UI web multi‑tenant. ; difference : Permet d’utiliser les plugins sans installer Cursor, avec gestion centralisée des licences.\n• Cible : Agences de formation ; Produit : Service d’accompagnement qui enrichit le plugin \"Teaching\" avec des contenus personnalisés et des analytics d’apprentissage. ; difference : Ajoute du reporting et du suivi client au plugin open‑source.",
-            "monetization": "Abonnement mensuel par utilisateur (ex. 15 €/mois) pour l’accès à la plateforme SaaS et aux contenus enrichis, facturé par seat. Hypothèse basée sur la valeur perçue d’un workflow intégré et le coût d’infrastructure cloud.",
-            "build_plan": "Périmètre : wrapper web qui charge les manifests JSON et exécute les plugins dans un sandbox Node. Brique réutilisée : code de lecture du marketplace.json (S1). Travail à ajouter : UI React, gestion multi‑tenant, facturation Stripe. Exclusions : développement du moteur d’IA de Cursor. Dépendances : Node.js, Vercel/Fly.io, base PostgreSQL. Coût estimé : 200 € de services cloud mensuels + 40 h de dev initiales.",
-            "limitations": "Licence MIT confirmée dans S1, mais la licence du dépôt principal reste « non vérifiée » (S1). Absence de tests automatisés visibles (S2 montre seulement un script de test). Maintenance dépend du rythme de mise à jour de Cursor.",
-            "next_step": "Réaliser un prototype d’intégration du manifeste marketplace.json dans une app Next.js et interroger un développeur senior sur l’utilité d’un accès web aux plugins.",
-            "assessment": "Score 7 reflète la clarté du concept et la disponibilité d’une structure de plugins (S1). Fit_score 5 par défaut faute de critères de profil détaillés. Manque de preuves sur la viabilité commerciale et la demande réelle.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "308ba306f245d21530aa60404d93e2e9bbb47e94ede1ca9b6ab4acd1f3bd28e0": {
-      "at": 1796170457.3246796,
-      "data": {
-        "projects": [
-          {
-            "name": "firecrawl/firecrawl",
-            "category": "Infrastructure / SDK",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "Firecrawl fournit une API et des SDK (TypeScript, Go, JavaScript) pour extraire, rechercher et interagir avec du contenu web, destiné aux agents IA qui ont besoin de données structurées. Il cible les développeurs d’agents autonomes et les équipes produit qui souhaitent enrichir leurs modèles avec du texte réel.",
-            "workflow": "Entrée : URL ou requête de recherche → Traitement : le serveur lance un navigateur headless, exécute le JavaScript, nettoie le HTML en Markdown ou JSON, éventuellement capture des captures d’écran → Résultat : données structurées prêtes à être consommées par un LLM. Limites : dépendance à un navigateur, performances variables sur les sites très dynamiques, aucune garantie de conformité RGPD ([S1]).",
-            "use_cases": "• Utilisateur : Développeur d’assistant juridique ; Tâche : Récupérer les textes de lois et les résumés de décisions de justice ; Résultat : Markdown propre et métadonnées exploitées par le modèle pour répondre aux questions juridiques\n• Utilisateur : Agence de marketing digital ; Tâche : Scraper les pages produit de concurrents pour créer un tableau comparatif ; Résultat : Dataset CSV contenant titres, prix et descriptions, actualisé en temps réel",
-            "products": "• Cible : PME souhaitant automatiser la veille concurrentielle ; Produit : SaaS de veille web qui intègre Firecrawl en backend pour extraire les catalogues produits ; differentiation : Interface no‑code, tableau de bord personnalisable, facturation à l’usage du nombre de pages scrappées\n• Cible : Start‑up IA générative ; Produit : Bibliothèque interne qui enrichit les prompts avec du contenu web actualisé via Firecrawl ; differentiation : Cache local, contrôle de version des extractions, réduction du nombre de tokens consommés",
-            "monetization": "Acheteur : équipes produit ou consultants IA ; raison : accès à du contenu web fiable et à jour ; unité facturée : nombre de pages scrappées ou minutes de crawl ; modèle : abonnement mensuel avec forfait de base + tarif à l’usage (hypothèse à tester, prix estimé 30‑100 €/mois selon volume).",
-            "build_plan": "Périmètre : API de scraping + interface d’administration minimale. Brique réutilisée : SDK Firecrawl (JS/TS) et le serveur open‑source. Travail à ajouter : authentification OAuth, tableau de bord React, facturation Stripe. Exclusions : moteur de recherche interne, stockage long terme. Dépendances : Node.js, Docker, Vercel/Fly.io pour le déploiement. Coût estimé : 0 $ (plan gratuit) + 20‑50 $/mois d’infrastructure cloud. Délai : 3‑5 semaines de prototypage (conditionnel à la disponibilité du développeur).",
-            "limitations": "Contraintes établies : nécessite un navigateur headless, limité par les quotas de la version cloud, licence du dépôt non vérifiée ([S2]). Inconnues : performances sur sites très lourds, conformité juridique des données extraites. Maintenance : mise à jour du moteur de rendu Chromium, suivi des changements d’API.",
-            "next_step": "Réaliser un test technique de crawl sur 10 pages d’un site concurrent et mesurer le temps et le coût d’API ; interroger un product manager d’une agence marketing sur le besoin de visibilité concurrentielle.",
-            "assessment": "Score 7 reflète la pertinence technique (SDKs, support multi‑langage) et l’adéquation avec le profil (full‑stack, IA, besoin d’infrastructure de données). Le fit_score reste neutre (5) faute de critères de région ou de budget précis. Les preuves proviennent du README et des extraits de code ([S1],[S3]).",
-            "evidence_ids": [
-              "S1",
-              "S2",
-              "S3"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "408dd9302a93092e3a8ab4835e2f605a4e4699e870d9cf7d66b18f7f7afcf4c3": {
-      "at": 1796170522.164054,
-      "data": {
-        "projects": [
-          {
-            "name": "nginx/nginx",
-            "category": "Serveur web / Reverse proxy",
-            "eligible": true,
-            "score": 8,
-            "fit_score": 5,
-            "summary": "NGINX est un serveur web open‑source, load‑balancer et reverse proxy très performant. Il cible les administrateurs systèmes et les développeurs qui ont besoin de servir du trafic HTTP/HTTPS à grande échelle.",
-            "workflow": "Entrée : requête HTTP d’un client → Traitement : NGINX reçoit la requête, applique la configuration (routage, TLS, rate‑limiting) et la transmet au backend ou renvoie un cache → Résultat : réponse HTTP optimisée. Source : S1. Limites : la configuration reste manuelle, aucune interface graphique native n’est fournie.",
-            "use_cases": "• Utilisateur : Agence digitale ; Tâche : Déployer un point d’entrée unique pour plusieurs micro‑services ; Résultat : Répartition du trafic, TLS centralisé et mise en cache des assets statiques\n• Utilisateur : Startup SaaS ; Tâche : Protéger une API publique contre les pics de charge ; Résultat : Limitation du débit et redirection vers des serveurs de secours",
-            "products": "• Cible : PME souhaitant externaliser la gestion d’infrastructure ; Produit : Service managé NGINX‑Lite avec tableau de bord simplifié ; difference : Ajoute une UI web, monitoring intégré et mises à jour automatiques, contrairement au dépôt brut qui ne propose que le binaire\n• Cible : Développeurs front‑end ; Produit : Wrapper JavaScript « nginx‑proxy‑js » qui expose les fonctions de routage via une API REST ; difference : Permet d’utiliser NGINX comme micro‑service dans des stacks Node/Next.js sans toucher à la configuration système",
-            "monetization": "Acheteur : PME ou agence ; raison : réduction du temps d’administration et garantie de disponibilité ; unité facturée : abonnement mensuel par instance ; modèle : SaaS avec forfait de base + tarif à l’usage pour le trafic supplémentaire. Fourchette hypothétique : 30 €–120 €/mois selon le volume, justifiée par les coûts d’infrastructure cloud et de support.",
-            "build_plan": "Périmètre : UI de gestion, scripts de déploiement Docker, monitoring Prometheus. Brique réutilisée : le code source NGINX (S1). Travail à ajouter : interface web, API de configuration, CI/CD. Exclusions : développement du moteur HTTP interne. Dépendances : Docker, Prometheus, Grafana. Coût estimé : 2 k€ de développement initial, hébergement cloud à partir de 50 €/mois. Délai : 6‑8 semaines (prototype fonctionnel) sous condition de disponibilité des développeurs.",
-            "limitations": "Licence : BSD‑like (à vérifier dans le dépôt), aucune garantie de support commercial, besoin de compétences sysadmin pour le déploiement, inconnues : performances exactes sous charge lourde, compatibilité avec Windows (non documentée).",
-            "next_step": "Réaliser un test de déploiement Docker avec configuration TLS automatisée ; interroger un administrateur système sur les critères de choix d’un reverse proxy managé.",
-            "assessment": "Score 8 reflète la maturité du projet (large adoption, documentation claire – S1) et son adéquation avec le profil (full‑stack, besoin de services B2B). Fit_score 5 par défaut faute de contraintes de région ou de budget explicites. Absence de preuves sur la viabilité commerciale directe, d’où la mention « non établi dans les extraits » pour les aspects tarifaires et de support.",
-            "evidence_ids": [
-              "S1"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "a1ba2ffc3cc7808a5e6dad19bee12a3cdb4ad8bd88907f2f3d12fcf0501fbdd6": {
-      "at": 1796170587.2712324,
-      "data": {
-        "projects": [
-          {
-            "name": "openvinotoolkit/openvino",
-            "category": "Toolkit d'optimisation et de déploiement d'inférence IA",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "OpenVINO est une boîte à outils open‑source permettant d’optimiser des modèles de deep learning et de les exécuter sur divers périphériques. Elle cible les développeurs IA qui souhaitent réduire le temps d’inférence et la consommation de ressources.",
-            "workflow": "Entrée : modèle entraîné (ex. PyTorch). → Traitement : conversion via `ov.convert_model` puis compilation avec `ov.Core().compile_model` pour le dispositif cible (CPU, GPU, VPU). → Résultat : objet modèle compilé prêt à recevoir des tenseurs et à produire des prédictions. Sources : S1 (exemple de conversion et compilation) et S2 (description du runtime). Limites : nécessite Python ≥ 3.11, dépendance à des drivers matériels spécifiques, aucune garantie de prise en charge de tous les formats de modèle.",
-            "use_cases": "• Utilisateur : Ingénieur IA en entreprise ; Tâche : Déployer un modèle de classification d’images sur des stations de travail CPU afin de réduire le coût d’inférence. ; Résultat : Temps d’inférence diminué de 30 % selon les benchmarks fournis par le projet.\n• Utilisateur : Développeur d’application edge ; Tâche : Intégrer un modèle de détection d’objets dans un dispositif IoT équipé d’un VPU Intel. ; Résultat : Exécution en temps réel sur le dispositif avec consommation énergétique réduite.",
-            "products": "• Cible : PME du secteur industriel ; Produit : Service SaaS d’optimisation de modèles IA (upload, conversion, API d’inférence). ; differentiation : Utilise OpenVINO en backend pour offrir des latences inférieures aux solutions génériques cloud.\n• Cible : Agences créatives ; Produit : Plugin de design graphique qui applique des modèles de style transfer via OpenVINO localement. ; differentiation : Traitement hors‑ligne, aucune donnée utilisateur envoyée au cloud, conformité RGPD assurée.",
-            "monetization": "Acheteur : entreprises ou agences payant pour chaque appel d’API d’inférence. Raison : réduction de latence et coûts d’infrastructure. Unité facturée : appel d’inférence. Modèle : abonnement mensuel avec quota d’appels + tarif à l’usage pour dépassement. Fourchette de prix hypothétique : 50 €–200 €/mois selon le volume, justifiée par les économies de calcul estimées.",
-            "build_plan": "Périmètre : API REST (FastAPI) qui encapsule `ov.Core().compile_model`. Brique réutilisée : OpenVINO runtime (S2). Travail à ajouter : wrapper Python, gestion des files d’attente, tableau de bord d’usage. Exclusions : UI frontale, facturation Stripe (à intégrer séparément). Dépendances : Docker, Python ≥ 3.11, drivers Intel. Coût estimé : 0 € (logiciel libre) + 0,10 €/heure d’instance cloud pour tests. Délai : 3‑5 semaines conditionnel selon disponibilité des ressources cloud.",
-            "limitations": "Contraintes établies : licence Apache‑2.0 (S2), besoin de matériel compatible pour meilleures performances. Inconnues : support officiel pour les nouveaux formats de modèle, stabilité sur systèmes non‑Intel. Maintenance : mise à jour du runtime requise régulièrement.",
-            "next_step": "Réaliser un test technique de conversion et d’inférence d’un modèle ResNet‑50 sur CPU, puis interroger un responsable IA d’une PME sur le besoin de latence réduite.",
-            "assessment": "Score 7 reflète la maturité du toolkit (documentation, exemples, licence permissive) et son adéquation avec le profil qui maîtrise Python et recherche des outils IA prêts à être intégrés. Fit_score 5 car aucune contrainte régionale ou de budget n’est explicitée dans les extraits.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "e00dc90c823c390e987883d5a7fe5357d0ec5ff3ed3106bdf991e3fd4003e1ac": {
-      "at": 1796170652.43917,
-      "data": {
-        "projects": [
-          {
-            "name": "cathrynlavery/diagram-design",
-            "category": "outil de génération de diagrammes (plugin/skill)",
-            "eligible": true,
-            "score": 6,
-            "fit_score": 5,
-            "summary": "Un skill d'agent qui produit un fichier HTML + SVG contenant un diagramme éditorial, utilisable dans Claude Code, Cursor, GitHub Copilot, etc. Il cible les développeurs et créateurs qui souhaitent automatiser la création de diagrammes sans passer par des éditeurs graphiques.",
-            "workflow": "Entrée : texte descriptif du diagramme fourni à l'agent → Traitement : le skill génère le SVG en suivant une grille de 4 px et applique un style éditorial → Résultat : fichier HTML autonome contenant le SVG exportable en PNG ou SVG. Limites : dépend du moteur d'agent installé, aucune édition manuelle du rendu n'est prévue. [S1]",
-            "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Documenter une architecture micro‑service dans la documentation du repo ; Résultat : Diagramme HTML + SVG intégré directement dans le README, mise à jour en réexécutant le skill\n• Utilisateur : Agence de design ; Tâche : Créer rapidement des schémas de processus client pour des présentations ; Résultat : Fichiers HTML prêts à être insérés dans des slides, avec un style brandé uniforme",
-            "products": "• Cible : PME souhaitant automatiser leurs docs techniques ; Produit : Service SaaS qui expose une API REST pour générer des diagrammes à partir de texte ; diff : Ajoute une couche multi‑tenant, facturation à l’usage et stockage des rendus, alors que le dépôt ne fournit qu’un skill local\n• Cible : Freelance créateur de contenu ; Produit : Extension VS Code qui invoque le skill et insère le diagramme directement dans le markdown ; diff : Intégration IDE et UI simplifiée, alors que le dépôt nécessite l’installation via npx et l’usage d’un agent",
-            "monetization": "Acheteur : PME ou freelance ; raison : gain de temps sur la production de diagrammes récurrents ; unité facturée : diagramme généré (pay‑per‑use) ou abonnement mensuel pour accès illimité ; fourchette hypothétique : 5 €‑15 € par mois selon volume, justifiée par le coût de développement d’une API et de l’infrastructure cloud.",
-            "build_plan": "Périmètre : API HTTP qui reçoit du texte et renvoie le HTML + SVG. Brique réutilisée : logique de génération du skill (extrait du repo). Travail à ajouter : wrapper serveur (FastAPI), authentification, facturation Stripe, stockage S3 des rendus. Exclusions : UI frontale avancée, éditeur visuel. Dépendances : @anthropic-ai/claude-code (S2), FastAPI, Docker. Coût estimé : 200 €‑300 € de dev initial, hébergement cloud à partir de 20 €/mois. Délai : 3‑4 semaines en mode MVP (conditionnel à la disponibilité du modèle Claude).",
-            "limitations": "Le skill ne fonctionne que dans les environnements supportant les Agent Skills (Claude Code, Cursor, etc.) ; licence non vérifiée ; aucune garantie de stabilité du rendu SVG ; maintenance du wrapper API à prévoir.",
-            "next_step": "Réaliser un test technique : appeler le skill via npx avec un texte simple et vérifier le SVG produit. Question à poser à un utilisateur potentiel : « Quel niveau de personnalisation du style de diagramme vous serait indispensable ? »",
-            "assessment": "Score 6 reflète la pertinence du concept pour automatiser des diagrammes, mais l'absence de licence claire et de preuves d'intégration large limite l'intérêt immédiat. Fit_score 5 par défaut, le profil recherchant des outils B2B rapides à prototyper trouve ici une base exploitable, bien que des travaux d'intégration soient nécessaires.",
-            "evidence_ids": [
-              "S1",
-              "S2"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
-    "00d02e4fd6b060517171026c4d2fe050fdfc7601b9638b21bbc4d2cb7fb8b592": {
-      "at": 1796170782.039403,
-      "data": {
-        "projects": [
-          {
-            "name": "mvanhorn/last30days-skill",
-            "category": "Agent skill / bibliothèque Python",
-            "eligible": true,
-            "score": 7,
-            "fit_score": 5,
-            "summary": "Un agent IA capable de rechercher un sujet sur Reddit, X, YouTube, Hacker News, Polymarket et le Web, puis de synthétiser un résumé structuré. Destiné aux développeurs ou market‑watchers qui ont besoin d’une veille automatisée.",
-            "workflow": "Entrée : texte du sujet recherché → Traitement : le skill lance des requêtes parallèles vers plusieurs API/web scrapers, agrège les résultats, les classe par engagement et pertinence, puis génère un markdown synthétique → Résultat : fichier JSON ou markdown contenant le résumé et les liens sources. Limites : dépend des quotas d’API publiques, aucune garantie de fraîcheur absolue et aucune validation de la véracité des contenus récupérés [S1].",
-            "use_cases": "• Analyste marketing : saisit « trend IA 2024 », obtient un rapport quotidien des discussions Reddit, tweets et vidéos YouTube, ce qui accélère la rédaction de newsletters.\n• Développeur produit : interroge « OpenClaw », récupère les dépôts GitHub, le nombre d’étoiles et les discussions pertinentes, facilitant l’évaluation rapide d’une technologie concurrente.",
-            "products": "• cible : PME souhaitant automatiser la veille concurrentielle ; produit : SaaS web qui expose le skill via une UI simple et une API REST ; différence : Ajoute une couche d’authentification, de stockage des historiques et de planification périodique, transformant le skill brut en service clé en main.\n• cible : Freelance créateur de contenu ; produit : Extension VS Code qui invoque le skill et insère directement le résumé dans le document en cours ; différence : Intégration locale, aucune dépendance serveur, utilisation du CLI Rust fourni ([S3]) pour la rapidité.",
-            "monetization": "Abonnement mensuel par utilisateur (ex. 12 €/mois) pour accéder à l’API, avec facturation à l’usage (nombre de requêtes) afin de couvrir les coûts d’hébergement cloud et de quotas API externes. Le modèle est hypothétique, basé sur la valeur perçue d’une veille automatisée.",
-            "build_plan": "Périmètre : UI web + API wrapper autour du skill Python existant. Réutiliser le code du skill ([S1]) et le CLI Rust comme worker ([S3]). Travail à ajouter : interface React, gestion des comptes (Supabase), planificateur de tâches (cron). Exclusions : création de scrapers propriétaires, gestion de licences tierces. Dépendances : FastAPI, Supabase, Docker. Coût estimé : 80 h de développement (≈ 2 semaines à 8 h/j) + 30 % de temps pour tests et documentation.",
-            "limitations": "Licence du dépôt non vérifiée, possible dépendance à des APIs tierces non garanties, aucune preuve de conformité RGPD, maintenance du code Rust et des scrapers requis. Le skill ne garantit pas l’exactitude des informations récupérées [S1].",
-            "next_step": "Réaliser un test technique : appeler le skill depuis un script Python avec un sujet simple et vérifier le format du résumé. Question à poser à un potentiel utilisateur : « Quel niveau de détail et quelles sources vous sont indispensables dans un résumé de veille ? »",
-            "assessment": "Score 7 reflète la pertinence du skill pour la veille automatisée et la disponibilité d’une implémentation multi‑langage (Python, Rust). Le fit_score reste moyen (5) car le profil ne précise pas de contrainte sectorielle stricte, mais le projet correspond aux priorités B2B SaaS et d’automatisation. Manque de preuves : aucune donnée chiffrée sur le volume d’appels API, aucune validation de licence, aucune étude de marché.",
-            "evidence_ids": [
-              "S1",
-              "S3"
-            ]
-          }
-        ]
-      },
-      "model": "openai/gpt-oss-120b"
-    },
     "0089a74372099e9f6ab2336f1bc77799626052005da932a5fc55e23f23ea6f23": {
       "at": 1796176446.4869163,
       "data": {
@@ -1379,7 +685,288 @@
         ]
       },
       "model": "openai/gpt-oss-120b"
+    },
+    "645d4afc09e6182fc97583594743d755489dfd3a32e48d6331fac44d59a963b4": {
+      "at": 1796259143.5453987,
+      "data": {
+        "projects": [
+          {
+            "name": "elementalsouls/Claude-BugHunter",
+            "category": "outil de sécurité / CLI",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Claude-BugHunter est un bundle de compétences Claude dédié au bug‑hunting et au red‑team externe, utilisable via un CLI Python. Il cible les chercheurs en sécurité qui souhaitent automatiser la collecte, le classement et la validation de vulnérabilités.",
+            "workflow": "Entrée : cible (ex. domaine) → `cbh recon <target>` effectue enumeration passive, probe et crée un manifest JSON ; Traitement : `cbh surface` classe les surfaces d’attaque, `cbh classify` applique 681 patterns de rapports pour identifier les vecteurs pertinents ; Résultat : rapports structurés, validation via le 7‑Question Gate et export possible vers HackerOne. Sources : [S1] décrit le flux 6‑phase, [S3] montre les sous‑commandes du CLI. Limites : dépend uniquement de Claude Code et d’éventuels appels HTTP optionnels, aucune intégration native à d’autres plateformes de bug‑bounty.",
+            "use_cases": "• Utilisateur : Pentester freelance ; Tâche : Automatiser la phase de reconnaissance d’un nouveau programme de bug‑bounty ; Résultat : Reconnaissance rapide avec fichiers manifestes prêts pour la phase de chasse\n• Utilisateur : Équipe de sécurité interne ; Tâche : Valider les découvertes d’un test d’intrusion via le 7‑Question Gate ; Résultat : Décisions de passage ou de déclassement automatisées, réduction du temps de revue manuelle",
+            "products": "• Cible : PME disposant d’applications web ; Produit : SaaS de reconnaissance et de triage automatisé basé sur Claude-BugHunter ; difference : Interface web multitenant, stockage cloud des manifests et tableau de bord de suivi, contrairement au CLI local\n• Cible : Agences de cybersécurité ; Produit : Extension VS Code intégrant les 85 compétences Claude pour un workflow intégré au développement ; difference : Permet d’invoquer les compétences directement depuis l’IDE, éliminant le besoin de lancer le CLI séparément",
+            "monetization": "Acheteur : agences de cybersécurité ou équipes internes ; raison : gain de productivité sur les phases de recon et de validation ; unité facturée : abonnement mensuel par utilisateur ; modèle : SaaS avec tarif de base hypothétique 30 €/mois, frais additionnels pour stockage cloud et appels API externes. Hypothèse justifiée par la valeur perçue d’une automatisation fiable et le coût d’une équipe de pentesters.",
+            "build_plan": "Périmètre limité : wrapper web autour du CLI existant, réutilisation du bundle de 85 compétences et du code `cbh` ([S3]); travail à ajouter : UI React, API FastAPI pour orchestrer les sous‑commandes, authentification OAuth, stockage PostgreSQL pour manifests; exclusions : implémentation de nouvelles compétences, support multi‑langues; dépendances : Python 3.9+, FastAPI, Docker, Vercel pour le front; coûts estimés : 2 semaine de dev front, 3 semaine de back, 1 semaine d’intégration CI/CD. Délai : 6 semaines (conditionnel à la disponibilité du développeur).",
+            "limitations": "Contraintes établies : nécessite Claude Code ou un accès API compatible, aucune garantie de couverture complète des vulnérabilités, licence MIT du projet mais licence du bundle non vérifiée ([S2]); inconnues : performances à grande échelle, conformité RGPD pour les données de reconnaissance, support de plateformes non‑Linux. Maintenance : mise à jour du bundle et des dépendances Python.",
+            "next_step": "Réaliser un test technique : déployer le CLI dans un conteneur Docker et appeler `cbh recon example.com` pour vérifier la génération du manifest; poser à un pentester potentiel : « Quel serait le critère décisif pour adopter un outil de recon automatisé ? »",
+            "assessment": "Score 7 reflète la richesse fonctionnelle (85 compétences, workflow complet) et la disponibilité d’un CLI exploitable. Fit_score 5 par défaut car le profil ne précise pas de contrainte régionale ou de délai strict. Les preuves proviennent des extraits README et code source ([S1],[S3]); aucune donnée de marché ou de validation client n’est fournie, d’où la mention « non établi dans les extraits » pour la viabilité commerciale.",
+            "evidence_ids": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "7e167a55a7fde9946a0e4844382ef6b4abb9abb3f239b0a13cf4c0e2d9a71adb": {
+      "at": 1796259208.3797934,
+      "data": {
+        "projects": [
+          {
+            "name": "obra/superpowers",
+            "category": "framework de méthodologie de développement logiciel",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Superpowers propose un cadre de travail basé sur des compétences composables pour guider des agents de codage dans la spécification, la conception et l’implémentation d’un projet. Il cible les développeurs (ou agents) qui souhaitent structurer leurs sessions de codage avec TDD et YAGNI.",
+            "workflow": "Entrée : description textuelle d’une fonctionnalité fournie à l’agent. → Traitement : l’agent interroge l’utilisateur pour clarifier le besoin, génère un spécimen découpé en morceaux lisibles, puis crée un plan d’implémentation détaillé (exemple dans le README [ S1 ]). → Résultat : code généré conforme au plan, prêt à être testé. Limites : le README ne décrit pas d’exécution automatisée ni de validation de conformité, donc la fiabilité dépend de l’interaction humaine.",
+            "use_cases": "• Utilisateur : Développeur junior en agence ; Tâche : Transformer une demande client vague en spécifications détaillées et en plan de tests ; Résultat : Livraison d’un module fonctionnel avec couverture TDD, réduisant les allers‑retours avec le client\n• Utilisateur : Équipe DevOps intégrant un nouvel outil interne ; Tâche : Standardiser la création de scripts d’automatisation via un agent codant selon le cadre Superpowers ; Résultat : Scripts uniformes, documentés et testés, facilitant la maintenance et le transfert de connaissances",
+            "products": "• Cible : PME souhaitant automatiser la création de micro‑services ; Produit : Plateforme SaaS qui expose les compétences Superpowers via une API REST, permettant aux équipes de soumettre des exigences et de recevoir du code prêt à déployer ; difference : Ajoute une couche d’orchestration, de facturation et d’hébergement cloud au cadre brut\n• Cible : Indépendants créant des prototypes rapides ; Produit : Extension VS Code qui intègre Superpowers pour guider l’écriture de code en temps réel, avec suggestions de tests et de refactorisations ; difference : Transforme le framework en outil local d’assistance, sans besoin d’infrastructure serveur",
+            "monetization": "Acheteur : équipes de développement ou freelancers. Raison de payer : gain de productivité et réduction du temps de spécification. Unité facturée : abonnement mensuel par utilisateur ou crédit d’appels d’API. Modèle : abonnement SaaS (hypothèse 30‑50 €/mois) ou licence perpétuelle pour l’extension VS Code (hypothèse 100 €).",
+            "build_plan": "Périmètre : API wrapper autour du runtime Superpowers + UI minimaliste. Brique réutilisée : le répertoire « skills » et le fichier d’extension TypeScript déjà fournis (voir package.json [ S2 ]). Travail à ajouter : serveur Node.js (FastAPI/Express), authentification JWT, facturation Stripe, documentation Swagger. Exclusions : création de nouvelles compétences, hébergement complet. Dépendances : Node.js, Docker, Stripe SDK. Coût estimé : 200‑300 h de développement (≈ 8‑10 semaines à plein temps).",
+            "limitations": "Contraintes établies : nécessite une interaction humaine pour valider les spécifications (README [ S1 ]). Inconnues : aucune preuve d’intégration CI/CD, licence non vérifiée, support limité. Licence à confirmer dans le dépôt. Maintenance : mise à jour des compétences et compatibilité avec les agents tiers.",
+            "next_step": "Réaliser un prototype d’API qui accepte une description de fonctionnalité et renvoie le plan d’implémentation généré; interroger un développeur senior sur la pertinence du format de sortie.",
+            "assessment": "Score 7 reflète la clarté du cadre et la présence d’une architecture modulaire (S2). Le fit_score reste neutre (5) car le profil ne précise pas de secteur ciblé précis, mais le produit correspond aux priorités B2B SaaS et aux wrappers d’outils complexes. Manque de preuves : aucune donnée d’usage réel, aucune validation de licence, aucune métrique de performance.",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "9cb3b39964a16b5c55f193e294601abbe365c04f527ef4a588e81c13caf2fb1f": {
+      "at": 1796259468.2832408,
+      "data": {
+        "projects": [
+          {
+            "name": "HKUDS/CLI-Anything",
+            "category": "Framework de création et d'exécution de CLI agent‑native",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "CLI-Anything propose un hub pour installer, gérer et lancer des interfaces en ligne de commande, destiné aux développeurs souhaitant exposer leurs outils aux agents IA. Il cible les ingénieurs qui veulent automatiser des tâches via des agents autonomes.",
+            "workflow": "Entrée : nom du CLI à installer via `cli-hub install <tool>` → Traitement : le hub résout les dépendances, télécharge le paquet Python et, le cas échéant, installe les applications sous‑jacentes (ex. GIMP, Blender) ; le CLI est ensuite lancé dans un sous‑processus contrôlé par l'agent → Résultat : l'agent reçoit les sorties standard et peut les analyser pour la suite du flux. Limite : nécessite que les logiciels sous‑jacents soient présents sur la machine hôte et ne fonctionne pas sur des environnements sans accès système. [S1]",
+            "use_cases": "• Développeur SaaS : utilise `cli-hub` pour intégrer rapidement un convertisseur PDF en ligne de commande dans son service de génération de documents, réduisant le temps de développement d’une fonctionnalité de conversion.\n• Agence de marketing : automatise la création de visuels en lançant le CLI de GIMP via l’agent, permettant de produire des bannières personnalisées à la volée pour chaque campagne.",
+            "products": "• cible : PME souhaitant automatiser la génération de contenus visuels ; produit : Plateforme SaaS qui orchestre les CLI de GIMP, ImageMagick et FFmpeg via un tableau de bord web ; différence : Le dépôt fournit uniquement le mécanisme d’accès aux CLI ; le produit ajoute une interface graphique, la facturation et la gestion multi‑utilisateur.\n• cible : Développeurs d’agents IA ; produit : Bibliothèque Python qui expose une API unifiée pour invoquer n’importe quel CLI enregistré dans le hub, avec des wrappers async compatibles FastAPI ; différence : Transforme le CLI‑Anything en service réseau, alors que le dépôt original reste un outil en ligne de commande.",
+            "monetization": "Acheteur : équipes produit ou agences ; raison de payer : gain de productivité en évitant le développement de wrappers CLI personnalisés ; unité facturée : abonnement mensuel par utilisateur actif ; modèle : SaaS avec tarif de base hypothétique 30 €/mois, ajustable selon le nombre de CLI utilisés.",
+            "build_plan": "Périmètre limité : créer un wrapper FastAPI autour du hub, ajouter l’authentification JWT et un tableau de bord React. Briques réutilisées : le package `cli-anything-hub` et le code du harness n8n ([S2]). Travail à ajouter : UI, gestion des licences tierces, tests d’intégration. Exclusions : packaging des applications graphiques lourdes. Dépendances : Python ≥ 3.10, Node 18, Docker pour l’isolation. Coût estimé : 150 h de développement (~3 semaines à 40 h/semaine).",
+            "limitations": "Licence du hub non vérifiée, possible conflit avec licences des CLI tiers, besoin d’accès système pour installer les applications sous‑jacentes, maintenance des dépendances système non couverte par le dépôt. [S1][S2]",
+            "next_step": "Réaliser un prototype qui invoque le CLI GIMP via l’API FastAPI et mesurer le temps de réponse ; interroger un responsable produit d’une agence de création sur la valeur d’un tel service.",
+            "assessment": "Score 7 reflète la pertinence du hub pour automatiser des tâches CLI, mais l’absence de licence claire et de tests d’intégration limite l’évaluation. Fit_score 5 par défaut, le profil indique un besoin de prototypes rapides et de capacités Python/TS, ce qui correspond au dépôt. Manque de preuves concrètes sur la viabilité commerciale et la conformité légale.",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "ed6e38a203583a276c227f7b3ad2617ca7f5f170c8d878566a3a185f2ed0ca07": {
+      "at": 1796259532.93033,
+      "data": {
+        "projects": [
+          {
+            "name": "jingyaogong/minimind",
+            "category": "bibliothèque d'entraînement de LLM",
+            "eligible": true,
+            "score": 6,
+            "fit_score": 5,
+            "summary": "MiniMind propose le code complet d'un LLM 64 M paramètre (Dense + MoE) entraînable en deux heures sur du matériel modeste. Il cible les chercheurs et développeurs IA qui souhaitent explorer le pré‑entraînement sans infrastructure massive.",
+            "workflow": "Entrée : jeu de données texte (ex. datasets) → traitement : tokenisation, pré‑entraînement dense/MoE, fine‑tuning (SFT, LoRA, RLHF) → résultat : modèle .bin prêt à être déployé via FastAPI ou Streamlit. Limites : nécessite GPU, dépendances lourdes, aucune preuve de coût réel ou de stabilité [S1][S2].",
+            "use_cases": "• Utilisateur : Data scientist indépendant ; Tâche : Entraîner un petit LLM pour prototyper un chatbot interne ; Résultat : Modèle fonctionnel en < 2 h, déployable localement\n• Utilisateur : Équipe R&D d'une PME ; Tâche : Expérimenter le fine‑tuning de modèles propriétaires avec LoRA ; Résultat : Itérations rapides sans licence coûteuse ni serveur dédié",
+            "products": "• Cible : PME souhaitant un assistant IA interne ; Produit : Plateforme SaaS « MiniMind‑Assist » qui expose le modèle via API REST ; difference : Interface prête à l’emploi, facturation à l’appel, gestion du scaling cloud\n• Cible : Freelance créateur de contenu ; Produit : Extension VS Code « MiniMind‑Writer » qui génère du texte à la volée ; difference : Intégration locale, aucune dépendance serveur, tarif mensuel fixe",
+            "monetization": "Acheteur : PME ou freelance ; raison : gain de temps sur rédaction/FAQ ; unité facturée : appel API ou abonnement mensuel; modèle : abonnement tiered (10 €/mois pour 10 k appels, 30 €/mois pour 100 k) – fourchette hypothétique basée sur coût GPU estimé.",
+            "build_plan": "Périmètre : wrapper FastAPI autour du modèle entraîné, UI Streamlit minimal, authentification JWT. Brique réutilisée : code d’entraînement existant. Travail à ajouter : gestion multi‑tenant, facturation, monitoring. Exclusions : entraînement distribué, UI avancée. Dépendances : fastapi, uvicorn, transformers, torch (non listées dans requirements). Coût : serveur GPU ≈ 30 €/mois, développement ≈ 80 h. Délai : 3‑4 semaines (prototype fonctionnel).",
+            "limitations": "Contrainte : besoin d’un GPU compatible torch (non fourni). Licence non vérifiée dans le repo (Apache 2.0 mentionnée mais non confirmée). Maintenance du modèle et des dépendances non assurée. Documentation limitée, aucune preuve de performance réelle.",
+            "next_step": "Tester l’entraînement complet sur un GPU ≈ 8 GB en suivant le script README; interroger un développeur IA sur la valeur perçue d’un LLM 64 M en abonnement.",
+            "assessment": "Score 6 reflète la pertinence technique (LLM entraînable rapidement) mais l’absence de preuves de stabilité, de licence claire et de validation marché limite l’attractivité. Fit_score 5 car le profil recherche des outils rapides à prototyper, ce dépôt répond partiellement aux critères sans garanties.",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "5b4c3ec239dc686d3d746de34f66460b5192b69b4784567688c87e12e7e49c9e": {
+      "at": 1796259598.006742,
+      "data": {
+        "projects": [
+          {
+            "name": "cursor/plugins",
+            "category": "Marketplace de plugins pour l'IDE Cursor",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Un dépôt contenant des plugins officiels pour l'IDE Cursor, destinés aux développeurs qui souhaitent enrichir leur environnement de travail avec des outils spécifiques.",
+            "workflow": "Entrée : l'utilisateur installe un plugin via le manifeste `.cursor-plugin/plugin.json` ; Traitement : le plugin s'intègre à Cursor et expose des fonctionnalités (ex. : plan d'apprentissage, mise à jour incrémentale de la mémoire) ; Résultat : l'utilisateur bénéficie d'une nouvelle capacité dans l'IDE. Sources : [S1] (description du dépôt et structure des plugins). Limites : les plugins sont limités aux capacités exposées par l'API Cursor et aucune exécution serveur n’est fournie.",
+            "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Installer le plugin \"Teaching\" pour obtenir des plans d’apprentissage personnalisés ; Résultat : Le développeur reçoit des suggestions de compétences à travailler et un suivi de progression\n• Utilisateur : Équipe de développement ; Tâche : Déployer le plugin \"cursor-team-kit\" pour automatiser les revues de code ; Résultat : Les revues sont orchestrées via des règles définies, réduisant le temps de validation",
+            "products": "• Cible : PME souhaitant standardiser leurs revues de code ; Produit : Service SaaS qui héberge et gère les plugins Cursor avec des tableaux de bord d’usage ; difference : Fournit une interface de gestion centralisée et des métriques d’adoption, alors que le dépôt brut ne propose que le code source\n• Cible : Indépendants voulant un assistant d’apprentissage ; Produit : Application web qui consomme le plugin \"Teaching\" et propose des exercices interactifs ; difference : Transforme le plugin CLI en UI web avec suivi de progression, ce qui n’est pas présent dans le dépôt original",
+            "monetization": "Acheteur : PME ou indépendant ; raison : gain de productivité et réduction du temps de formation/revue ; unité facturée : abonnement mensuel par utilisateur ; modèle : SaaS avec tarif de base hypothétique 15 €/mois, justifié par le coût d’infrastructure et de support.",
+            "build_plan": "Périmètre : wrapper web autour du plugin \"Teaching\" et tableau de bord d’usage ; brique réutilisée : code source du plugin et manifestes ; travail à ajouter : UI React, API FastAPI, authentification, hébergement Docker ; exclusions : développement de nouveaux plugins ; dépendances : Cursor SDK, PostgreSQL pour le suivi ; coûts : hébergement cloud (~30 €/mois) et licences éventuelles ; délai : 4‑6 semaines conditionnel selon disponibilité du développeur.",
+            "limitations": "Contrainte : dépendance à l’API Cursor (non vérifiée dans les extraits) ; licence MIT mentionnée mais à confirmer ; maintenance requise pour suivre les évolutions de Cursor ; aucune preuve de compatibilité avec d’autres IDE.",
+            "next_step": "Réaliser un prototype d’intégration du plugin \"Teaching\" dans une petite application Next.js et interroger un développeur sur la valeur perçue d’un tableau de bord d’apprentissage.",
+            "assessment": "Score 7 reflète la pertinence du dépôt pour créer des outils d’assistance aux développeurs, mais l’absence de preuves concrètes sur l’API Cursor et la licence limite l’évaluation. Fit_score reste neutre (5) faute de critères de profil spécifiques.",
+            "evidence_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "8205b09bef688175428cb7437a56a5aa75e0921df9d0f2d427c8a29e62e4b48b": {
+      "at": 1796259663.1671708,
+      "data": {
+        "projects": [
+          {
+            "name": "firecrawl/firecrawl",
+            "category": "outil de scraping et d'agrégation de connaissances web",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Firecrawl expose une API permettant de rechercher, extraire et interagir avec des pages web, destiné aux agents IA qui ont besoin de données structurées en temps réel. Le produit cible les développeurs d'agents autonomes et les équipes B2B souhaitant enrichir leurs flux de travail avec du contenu web fiable.",
+            "workflow": "Entrée : URL ou requête de recherche → Traitement : le serveur lance un navigateur headless, exécute le JavaScript, nettoie le HTML et génère du Markdown ou du JSON (voir S1) → Résultat : données structurées, captures d’écran et métadonnées retournées via l’API. Limites : dépendance à un moteur de rendu, quota d’appels non précisé, aucune garantie de conformité RGPD (non établi dans les extraits).",
+            "use_cases": "• Utilisateur : Développeur d’assistant juridique ; Tâche : Récupérer les derniers textes de lois depuis des sites gouvernementaux ; Résultat : Markdown nettoyé et citations précises intégrées dans le prompt de l’agent\n• Utilisateur : Agence marketing ; Tâche : Collecter les descriptions de produits sur les sites concurrents ; Résultat : Base de données JSON prête à alimenter un tableau de bord d’analyse concurrentielle",
+            "products": "• Cible : PME du secteur juridique ; Produit : SaaS de veille légale automatisée ; difference : Utilise Firecrawl pour extraire les textes officiels sans développer de crawler interne, réduisant le temps de mise en marché\n• Cible : Freelance créateur de contenu ; Produit : Extension navigateur qui génère des résumés d’articles en un clic ; difference : S’appuie sur l’API Firecrawl pour transformer la page affichée en Markdown, évitant le traitement côté client",
+            "monetization": "Acheteur : PME ou freelance qui paie pour chaque appel d’API (facturation à la requête) ou sous forme d’abonnement mensuel selon le volume d’extractions. Hypothèse de prix : 0,02 €/ appel ou 30 €/mois pour 2 000 appels, justifié par la valeur du gain de temps et les coûts d’infrastructure serveur.",
+            "build_plan": "Périmètre : wrapper API REST autour de Firecrawl, UI minimaliste et tableau de bord d’usage. Brique réutilisée : SDK JavaScript fourni (S3). Travail à ajouter : authentification, facturation Stripe, monitoring des quotas. Exclusions : hébergement du moteur de rendu (déjà géré par Firecrawl Cloud). Dépendances : Node.js, Docker, Vercel. Coût estimé : 150 € / mois d’hébergement + frais Stripe. Délai : 3‑4 semaines en mode intensif (conditionnel à la disponibilité du développeur).",
+            "limitations": "Licence non vérifiée (S1), aucune preuve de conformité RGPD, dépendance à un service externe payant, limites de taux non documentées (non établi dans les extraits).",
+            "next_step": "Réaliser un test technique d’appel à l’endpoint /search avec une URL réelle et mesurer le temps de réponse ; interroger un développeur d’agent IA sur la pertinence du format Markdown fourni.",
+            "assessment": "Score 7 reflète la pertinence technique (scraping, API, SDK) et l’adéquation avec le profil Full‑Stack orienté IA. Fit_score 5 par défaut car aucune contrainte régionale ou budgétaire précise n’est fournie. Le manque de licence claire et de données de conformité diminue la confiance.",
+            "evidence_ids": [
+              "S1",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "408dd9302a93092e3a8ab4835e2f605a4e4699e870d9cf7d66b18f7f7afcf4c3": {
+      "at": 1796259727.8853493,
+      "data": {
+        "projects": [
+          {
+            "name": "nginx/nginx",
+            "category": "serveur web / reverse proxy",
+            "eligible": true,
+            "score": 8,
+            "fit_score": 5,
+            "summary": "NGINX est un serveur web open‑source, load‑balancer et reverse proxy très performant. Il cible les administrateurs système et les développeurs qui ont besoin de servir du trafic HTTP/HTTPS à grande échelle.",
+            "workflow": "Entrée : requête HTTP d’un client → Traitement : NGINX applique la configuration (routage, TLS, mise en cache, limitation de débit) → Résultat : réponse HTTP optimisée ou redirection vers un backend. Sources : S1. Limites : la configuration repose sur des fichiers texte et nécessite des connaissances sysadmin ; aucune interface graphique native n’est fournie.",
+            "use_cases": "• Utilisateur : Agence web ; Tâche : Déployer un site e‑commerce à haute disponibilité ; Résultat : Le trafic est réparti sur plusieurs serveurs d’application, les temps de réponse restent faibles même en pic.\n• Utilisateur : Startup SaaS ; Tâche : Exposer une API REST sécurisée ; Résultat : NGINX agit comme API‑gateway, gère le TLS et le rate‑limiting, protégeant les services backend.",
+            "products": "• Cible : PME souhaitant externaliser la gestion du trafic web ; Produit : Service managé de configuration NGINX avec tableau de bord simplifié ; difference : Ajoute une UI low‑code pour éditer les blocs de configuration, réduisant le besoin d’expertise sysadmin.\n• Cible : Développeurs d’applications serverless ; Produit : Wrapper Node.js qui expose les fonctions serverless via NGINX en tant que reverse proxy ; difference : Intègre automatiquement le routage et le caching sans toucher aux fichiers de configuration NGINX.",
+            "monetization": "Facturation à l’usage (€/heure de trafic traité) pour le service managé ; abonnement mensuel pour le wrapper Node.js incluant support et mises à jour. Le prix hypothétique (ex. 30 €/mois) repose sur la valeur perçue de la simplification et les coûts d’infrastructure cloud.",
+            "build_plan": "Réutiliser le binaire NGINX (brique existante) ; développer une UI web (React + Tailwind) pour générer les fichiers de configuration ; ajouter un service de déploiement Docker automatisé. Exclusions : développement du moteur NGINX lui‑même, certificats TLS. Dépendances : Docker, GitHub Actions, base de données PostgreSQL pour stocker les configs. Coût estimé : 150 € de licences cloud mensuelles, 40 h de développement initial.",
+            "limitations": "Licence BSD‑like non vérifiée dans l’extrait (non établi dans les extraits) ; nécessite des compétences sysadmin pour le déploiement ; aucune preuve de conformité RGPD dans les sources.",
+            "next_step": "Réaliser un prototype d’UI qui génère un fichier nginx.conf simple ; interroger un administrateur système sur les besoins de personnalisation.",
+            "assessment": "Score 8 reflète la maturité et la popularité de NGINX (S1). Le fit_score reste neutre (5) car le profil ne précise pas de contrainte sectorielle précise. Les informations manquent sur la licence exacte et la conformité légale, d’où les mentions « non établi dans les extraits ».",
+            "evidence_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "4150c209d9563876f82778800ba356465406545eb5daf21857210c354caa523f": {
+      "at": 1796259793.0878131,
+      "data": {
+        "projects": [
+          {
+            "name": "openvinotoolkit/openvino",
+            "category": "Toolkit d'optimisation et de déploiement d'inférence IA",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "OpenVINO™ est une boîte à outils open‑source permettant d’optimiser et de déployer des modèles d’apprentissage profond sur divers matériels. Elle cible les développeurs IA qui souhaitent réduire le temps d’inférence et exploiter le CPU, GPU ou VPU.",
+            "workflow": "Entrée : modèle entraîné (ex. PyTorch). → Traitement : conversion via `ov.convert_model`, compilation avec `ov.Core().compile_model` pour le dispositif cible. → Résultat : modèle optimisé prêt à l’inférence avec des latences réduites. Limites : nécessite Python ≥ 3.11, dépend de numpy et de la compatibilité matériel décrite dans la documentation [S1].",
+            "use_cases": "• Utilisateur : Développeur d’application SaaS de vision industrielle ; Tâche : Optimiser un modèle YOLOv11 pour l’inspection de pièces sur CPU ; Résultat : Temps d’inférence divisé par ~3, consommation CPU réduite\n• Utilisateur : Équipe R&D d’une PME de transcription audio ; Tâche : Déployer un modèle Whisper sur serveur CPU avec OpenVINO ; Résultat : Déploiement sans GPU, coût d’infrastructure moindre",
+            "products": "• Cible : PME de fabrication ; Produit : Service web d’inspection d’images en temps réel ; difference : Utilise OpenVINO pour offrir une latence inférieure à celle des solutions génériques basées sur TensorFlow\n• Cible : Agences de contenu audio ; Produit : API de transcription optimisée pour CPU ; difference : Réduit le coût d’exécution grâce à l’optimisation OpenVINO, sans besoin de GPU",
+            "monetization": "Facturation à l’usage (par image ou minute audio) ; les clients paient pour chaque appel d’API afin de couvrir les coûts de serveur et de licence Apache‑2.0. Hypothèse de prix : 0,005 €/image ou 0,02 €/minute, à tester selon la valeur perçue.",
+            "build_plan": "Périmètre : wrapper API FastAPI autour du runtime OpenVINO (réutilise le binding Python). Travail additionnel : création d’endpoints, gestion d’authentification, monitoring. Exclusions : UI frontale, formation de modèles. Dépendances : openvino (pip), numpy, FastAPI, Docker. Coût estimé : heures de dev (≈120 h) + hébergement cloud (≈30 €/mois). Délai : 3‑4 semaines en mode intensif.",
+            "limitations": "Licence Apache‑2.0 confirmée dans pyproject.toml [S2]; licence du dépôt principal non vérifiée. Nécessite matériel compatible (CPU ≥ AVX2). Documentation limitée sur le support de certains modèles propriétaires. Maintenance du binding Python dépend de la communauté Intel.",
+            "next_step": "Réaliser un test de conversion et d’inférence d’un modèle YOLOv11 sur un serveur CPU; demander à un ingénieur vision industrielle s’il estime la latence suffisante pour son flux de travail.",
+            "assessment": "Score 7 reflète la maturité du toolkit (documentation, exemples, licence claire) et son adéquation avec le profil orienté IA et productivité. Fit_score reste neutre (5) car aucune contrainte régionale ou de prix n’est fournie. Les preuves proviennent des extraits README et pyproject.toml [S1,S2]; aucune preuve d’usage réel n’est établie dans les extraits.",
+            "evidence_ids": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "e00dc90c823c390e987883d5a7fe5357d0ec5ff3ed3106bdf991e3fd4003e1ac": {
+      "at": 1796259858.206106,
+      "data": {
+        "projects": [
+          {
+            "name": "cathrynlavery/diagram-design",
+            "category": "outil de génération de diagrammes HTML/SVG",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Diagram Design est un agent skill qui génère un fichier HTML autonome contenant du SVG éditable pour représenter 54 types de diagrammes, destiné aux développeurs utilisant des IA de code (Claude, Copilot, etc.).",
+            "workflow": "Entrée : texte descriptif du diagramme fourni à l'agent → Traitement : l'agent interprète le texte, calcule la disposition sur une grille 4 px et produit du SVG intégré dans un fichier HTML → Résultat : fichier unique exportable en SVG ou PNG. Limites : dépend de l'agent compatible, aucune édition graphique directe, les styles sont fixes. [S1]",
+            "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Créer rapidement des diagrammes d'architecture pour la documentation produit ; Résultat : Fichier HTML/SVG prêt à être intégré dans le README sans besoin de logiciel de dessin\n• Utilisateur : Équipe marketing ; Tâche : Générer des diagrammes de processus métier à la volée pour des présentations ; Résultat : Export PNG du diagramme en quelques secondes, conforme à la charte graphique",
+            "products": "• Cible : PME souhaitant automatiser la documentation technique ; Produit : Service SaaS qui expose une API REST : texte → diagramme HTML/SVG ; diff : Ajoute une couche serveur, authentification et facturation à la base open‑source\n• Cible : Freelance créateur de contenu ; Produit : Extension VS Code qui invoque le skill et insère le diagramme directement dans le markdown ; diff : Intégration IDE, aucune infrastructure serveur supplémentaire",
+            "monetization": "Acheteur : PME ou freelance qui paie pour l'accès à l'API ou à l'extension ; raison : gain de temps sur la production de diagrammes ; unité facturée : appel API ou licence IDE ; modèle : abonnement mensuel (ex. 15 €/mois) ou paiement à l’usage (ex. 0,05 €/diagramme). Hypothèse basée sur la valeur perçue de l'automatisation et les coûts d'hébergement.",
+            "build_plan": "Périmètre : API wrapper autour du skill existant, gestion des clés API, tableau de bord utilisateur. Brique réutilisée : logique de génération du skill (S1). Travail à ajouter : serveur Node/FastAPI, stockage des logs, facturation Stripe, UI minimal. Exclusions : éditeur graphique complet, hébergement multi‑régional. Dépendances : @anthropic-ai/claude-code (S2), FastAPI, Docker. Coût estimé : 200 € de services cloud mensuels. Délai : 3‑4 semaines de développement intensif.",
+            "limitations": "Contraintes établies : nécessite un agent compatible (Claude, Copilot, etc.) ; licence non vérifiée, il faut confirmer les droits de redistribution ; aucune garantie de stabilité du skill. Inconnues : performances à grande échelle, support de langues autres que l'anglais.",
+            "next_step": "Réaliser un prototype d'API qui envoie un prompt à Claude Code et récupère le HTML/SVG ; interroger un développeur SaaS sur l'intérêt d'intégrer ce service dans son pipeline CI.",
+            "assessment": "Score 7 reflète la pertinence du skill pour automatiser la création de diagrammes, aligné avec le focus B2B/outil de productivité. Fit_score 5 par défaut faute de critères de région ou de budget précis. Les preuves proviennent uniquement des extraits README (S1) et package.json (S2).",
+            "evidence_ids": [
+              "S1",
+              "S2"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
+    },
+    "c73f4f58e20a0a5acfe94c6aefdfe0df37a40121724c58dbbbf758150ab66b8e": {
+      "at": 1796259987.9901788,
+      "data": {
+        "projects": [
+          {
+            "name": "mvanhorn/last30days-skill",
+            "category": "Agentic search plugin",
+            "eligible": true,
+            "score": 7,
+            "fit_score": 5,
+            "summary": "Un agent de recherche sociale qui interroge Reddit, X, YouTube, TikTok, Hacker News et d’autres sources pour fournir des résumés d’actualité récents. Destiné aux développeurs ou marketeurs qui ont besoin d’un aperçu rapide d’un sujet d’actualité.",
+            "workflow": "Entrée : texte du sujet recherché → Traitement : le plugin lance des requêtes parallèles vers plus de quinze API publiques, agrège les résultats, les classe par engagement et pertinence → Résultat : flux JSON contenant titres, liens et scores d’engagement. Limites : dépend des quotas publics des plateformes et ne garantit pas l’exhaustivité des données [S1].",
+            "use_cases": "1. Analyste marketing : saisit « trend AI », reçoit les posts les plus engagés et les métriques d’audience pour orienter une campagne. 2. Développeur SaaS : interroge « Kubernetes security », obtient les dépôts GitHub, les discussions Reddit et les vidéos YouTube les plus récentes pour enrichir la documentation produit.",
+            "products": "1. Tableau de bord web B2B : cible les PME souhaitant suivre leurs concurrents, produit une page de veille automatisée, différenciation par visualisation temps réel des signaux d’engagement. 2. Extension navigateur pour créateurs de contenu : cible les indépendants, propose un bouton « Recherche 30 jours », livrant un résumé prêt à publier, différence par intégration directe dans l’interface de rédaction.",
+            "monetization": "Acheteur : PME ou freelance qui paie pour un accès illimité aux recherches. Raison : gain de temps dans la veille concurrentielle. Unité facturée : abonnement mensuel par utilisateur. Modèle : abonnement SaaS avec période d’essai gratuite limitée à 100 requêtes/mois, prix hypothétique 15‑30 € / mois selon le volume.",
+            "build_plan": "Périmètre : API REST wrapper autour du code existant, UI React simple, hébergement Docker sur Fly.io. Briques réutilisées : le CLI Rust et le module Go déjà fournis [S2][S3]. Travail à ajouter : interface web, gestion des quotas, facturation Stripe. Exclusions : création de nouvelles sources d’API. Dépendances : Go 1.25, Rust 1.78, Stripe SDK, PostgreSQL pour le stockage des logs. Coût estimé : 150 h de développement (≈ 3 semaines à 40 h/semaine).",
+            "limitations": "Contraintes connues : dépendance aux API publiques, aucune garantie de disponibilité, licence non vérifiée [S1]. Inconnues : conformité RGPD, coûts de scaling sous forte charge, support multilingue. Maintenance : mise à jour des points d’accès API et du parsing des réponses.",
+            "next_step": "Réaliser un test d’intégration du module Go avec l’API Reddit pour valider le format de réponse, puis interroger un product manager de PME sur la valeur perçue d’une veille automatisée.",
+            "assessment": "Score 7 reflète la solidité du code existant et la pertinence du besoin de veille, mais l’absence de licence claire et de preuves de scalabilité réduit le risque. Fit_score 5 car le profil indique un temps plein intensif et un budget cloud autonome, ce qui correspond au périmètre de construction proposé. Manque de preuves : aucune donnée chiffrée sur le volume de requêtes supporté, aucune validation de conformité légale.",
+            "evidence_ids": [
+              "S1",
+              "S2",
+              "S3"
+            ]
+          }
+        ]
+      },
+      "model": "openai/gpt-oss-120b"
     }
   },
-  "next_call_at": 1796177483.1015725
+  "next_call_at": 1796260050.755745
 }
