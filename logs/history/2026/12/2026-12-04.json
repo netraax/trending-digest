@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-04",
+  "since": "daily",
+  "mode": "email",
+  "model": "openai/gpt-oss-120b",
+  "repos": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 34587,
+      "forks": 3379,
+      "gained": "1,422 stars today",
+      "gained_n": 1422,
+      "lang_color": "#3572A5",
+      "category": "Outil de sécurité / CLI",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Un bundle de compétences Claude pour la chasse aux bugs, destiné aux pentesters qui veulent automatiser le flux recon‑>hunt‑>validation‑>rapport. [S1]",
+      "workflow": "Entrée : cible (URL ou domaine) → traitement : commande `cbh recon` effectue enum passive, probe et crée manifest.json, puis `cbh classify` applique 681 patterns pour prioriser les vecteurs d’attaque → résultat : liste classée de surfaces à exploiter et rapport prêt à soumission. Limites : dépend de l’accès réseau, aucune intégration native HackerOne obligatoire. [S1][S3]",
+      "use_cases": "1. Pentester freelance : lance `cbh recon example.com` pour obtenir un inventaire de sous‑domains et URLs, puis utilise `cbh classify` pour identifier les vecteurs critiques. 2. Équipe Red‑Team interne : intègre le CLI dans un pipeline CI, déclenchant `cbh triage` sur chaque finding pour appliquer le 7‑Question Gate avant le reporting. [S1][S3]",
+      "products": "1. Service SaaS « BugHunter AI » : interface web qui orchestre les mêmes phases via API, cible les PME qui externalisent leurs tests de vulnérabilité. 2. Extension VS Code « Claude‑BugHunter Lite » : plugin léger qui expose les 85 compétences dans l’IDE, idéal pour les développeurs souhaitant faire du triage rapide. [S1]",
+      "monetization": "Acheteur : équipes sécurité ou consultants indépendants. Raison de payer : gain de temps sur la collecte et la priorisation des vulnérabilités. Unité facturée : abonnement mensuel par utilisateur. Modèle : abonnement tiered (5 €/mois pour 10 scans, 15 €/mois pour illimité). Hypothèse basée sur la valeur perçue du gain de productivité.",
+      "build_plan": "Périmètre : UI web + API wrapper autour du CLI existant. Brique réutilisée : code `cbh` et les 85 compétences. Travail à ajouter : interface React, authentification OAuth, facturation Stripe, conteneurisation Docker. Exclusions : développement de nouvelles compétences de sécurité. Dépendances : Python 3.11, FastAPI, PostgreSQL, Docker, Stripe SDK. Coût estimé : 120 h de dev (≈ 3 semaines à 40 h/semaine).",
+      "limitations": "Contraintes établies : nécessite Python ≥ 3.9, aucune dépendance externe obligatoire, licence MIT indiquée dans pyproject.toml. Inconnues : couverture des 24 classes de vulnérabilité en pratique, support multilingue. Licence à vérifier sur le dépôt. Maintenance : mise à jour des patterns et compatibilité Claude Code.",
+      "next_step": "Réaliser un test technique : déployer le CLI dans un conteneur et exécuter `cbh recon` sur un domaine de test. Question utilisateur : « Quels critères de priorisation vous semblent les plus utiles dans votre flux de travail actuel ? »",
+      "assessment": "Score 7 reflète la présence d’un produit fonctionnel, d’une documentation claire et d’un workflow complet, mais l’absence de preuve de marché et de validation client limite l’évaluation. Le fit_score reste neutre (5) car le profil ne fournit pas de contraintes temporelles ou géographiques précises. Non établi dans les extraits : validation de la demande, conformité RGPD, tarification réelle.",
+      "evidence_ids": [
+        "S1",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "669430057aa9c3c9715242bf611b8c9df4a05364",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/669430057aa9c3c9715242bf611b8c9df4a05364/README.md",
+            "excerpt": " \n\n\n\n## Quickstart\n\n**Option A — install as a Claude Code plugin (recommended).** From inside Claude Code:\n\n```text\n/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls\n```\n\nAll 85 skills + 16 commands load namespaced under `claude-bughunter:` and update when you bump the plugin version — no files copied into `~/.claude/`.\n\n**A HackerOne account is optional.** The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command and the MCP's public tools (duplicate\n\n## How it works\n\nA 6-phase, non-linear workflow — **recon → map & rank → hunt → validate → report** — with scope enforced in code and a **7-Question Gate** before anything is submitted. Two ways to drive it:\n\n- **Plain English** — describe what you're testing and the relevant skill loads automatically.\n- **`/hunt` scaffold + `cbh` CLI** — engagement-folder structure, state, and orchestration.\n\n→ [Usage guide & worked example](USAGE.md) · [6-phase architecture & skill-to-phase map](docs/architecture.md) · [`cbh` CLI](docs/cbh-cli.md)\n\n---\n\n\n# claude-bughunter\n\n> A self-contained Claude skill bundle for bug hunting and external red-team work · **85 skills** · 16 slash commands · **681 disclosed-report patterns** "
+          },
+          {
+            "id": "S2",
+            "path": "pyproject.toml",
+            "kind": "dépendances",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/669430057aa9c3c9715242bf611b8c9df4a05364/pyproject.toml",
+            "excerpt": "[build-system]\nrequires = [\"setuptools>=61\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"claude-bughunter\"\nversion = \"2.1.0\"\ndescription = \"cbh — terminal-native recon/classify/triage/report runner for the Claude-BugHunter skill bundle\"\nreadme = \"README.md\"\nrequires-python = \">=3.9\"\nlicense = { text = \"MIT\" }\nauthors = [{ name = \"Sachin Sharma\" }]\nkeywords = [\"security\", \"bug-bounty\", \"recon\", \"claude\", \"pentest\"]\ndependencies = []\n\n[project.optional-dependencies]\n# `requests` is optional — cbh falls back to urllib when it's absent.\nhttp = [\"requests\"]\n\n[project.urls]\nHomepa"
+          },
+          {
+            "id": "S3",
+            "path": "cbh/cli.py",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/669430057aa9c3c9715242bf611b8c9df4a05364/cbh/cli.py",
+            "excerpt": "#!/usr/bin/env python3\n\"\"\"\ncbh — claude-bughunter CLI.\n\nBridges the repo's skill content into a real runner. These subcommands compose\nthe engagement loop:\n\n  cbh recon <target>           passive subdomain enum + live-host probe + URL\n                               classification. Writes recon/<target>/ including\n                               manifest.json (the recon→hunt handoff contract).\n  cbh surface <target>         read recon/<target>/manifest.json and print the\n                               ranked P1/P2/Kill attack surface. See\n                               docs/recon-manifest.md.\n  cbh classify <url>           pattern-match a single URL against hunt-* skill\n                               descriptions; print the matched skills + ranked\n                               attack candidates from docs/disclosed-reports/.\n  cbh triage <finding.md>      run the triage-validation 7-Question Gate\n                               against a finding file. Output: PASS / DOWNGRADE\n        "
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Un bundle de compétences Claude pour la chasse aux bugs, destiné aux pentesters qui veulent automatiser le flux recon‑>hunt‑>validation‑>rapport. [S1]",
+      "business_idea": "1. Service SaaS « BugHunter AI » : interface web qui orchestre les mêmes phases via API, cible les PME qui externalisent leurs tests de vulnérabilité. 2. Extension VS Code « Claude‑BugHunter Lite » : plugin léger qui expose les 85 compétences dans l’IDE, idéal pour les développeurs souhaitant faire du triage rapide. [S1]"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 332337,
+      "forks": 29740,
+      "gained": "904 stars today",
+      "gained_n": 904,
+      "lang_color": "#89e051",
+      "category": "framework de développement logiciel",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Superpowers propose une méthodologie de développement pilotée par des agents IA, destinée aux développeurs souhaitant structurer leurs spécifications et leurs tests. Il cible les équipes qui utilisent des agents de code (Claude, Copilot, etc.) et qui ont besoin d’un cadre TDD automatisé.",
+      "workflow": "Entrée : conversation avec l’agent où l’utilisateur décrit le besoin → L’agent extrait une spécification concise (extrait S1) → L’utilisateur valide la spécification → L’agent génère un plan d’implémentation détaillé et du code conforme au TDD → Le développeur exécute les tests et itère. Limites : le texte ne décrit pas d’intégration CI/CD ni de gestion d’erreurs, et la licence n’est pas confirmée (non établi dans les extraits).",
+      "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Créer rapidement un micro‑service avec tests unitaires dès la première itération ; Résultat : Produit un squelette de projet prêt à être développé, avec tests rouges/verts générés automatiquement\n• Utilisateur : Équipe produit B2B ; Tâche : Formaliser les exigences fonctionnelles d’une nouvelle fonctionnalité via un agent IA ; Résultat : Obtiens une spécification validée et un plan d’implémentation qui réduit les allers‑retours de clarification",
+      "products": "• Cible : PME souhaitant automatiser la rédaction de spécifications ; Produit : Plateforme SaaS qui intègre Superpowers comme moteur de génération de specs et de code testable ; difference : Ajoute une interface web, gestion d’utilisateurs et facturation, ce qui n’est pas fourni dans le dépôt brut\n• Cible : Indépendants qui développent des plugins pour agents IA ; Produit : Kit de démarrage (CLI + bibliothèque) permettant d’incorporer les compétences Superpowers dans leurs propres agents ; difference : Emballage simplifié, documentation ciblée et support de packaging npm, absent du dépôt original",
+      "monetization": "Acheteur : PME ou freelance qui paie pour accéder à la plateforme ou au kit. Raison : gain de temps sur la rédaction de specs et la mise en place de TDD. Unité facturée : abonnement mensuel par utilisateur ou licence perpétuelle du kit. Hypothèse de prix : 30 €/mois pour la SaaS (justifié par la valeur de réduction de cycles de développement) ou 199 € licence unique du kit, à tester.",
+      "build_plan": "Périmètre limité : interface web de gestion de projets et intégration du runtime Superpowers. Briques réutilisées : le code du dépôt (skills, extensions) et un framework Next.js. Travail à ajouter : UI, authentification (Supabase), facturation (Stripe), déploiement Docker. Exclusions : création de nouveaux skills IA. Dépendances : Node.js, Supabase, Stripe, Docker. Coût estimé : 0 € (open‑source) + dépenses cloud (≈10 €/mois). Délai : 4‑6 semaines en mode prototype (conditionnel à la disponibilité du développeur).",
+      "limitations": "Contraintes établies : dépendance à des agents IA externes, besoin d’une licence claire (non établi dans les extraits). Inconnues : conformité licence, support long terme, scalabilité du runtime. Licence à vérifier (non établi dans les extraits).",
+      "next_step": "Réaliser un test technique : intégrer Superpowers dans un petit projet Next.js et vérifier la génération de spécifications. Question utilisateur : « Quel est le principal frein aujourd’hui pour formaliser vos exigences fonctionnelles ? »",
+      "assessment": "Score 7 basé sur la présence d’une méthodologie claire et d’un runtime réutilisable (S1, S2). Le fit_score reste neutre (5) car le profil ne précise pas de secteur ciblé spécifique, mais le produit correspond aux priorités B2B SaaS et aux wrappers IA. Manque de preuves sur la licence et la viabilité commerciale, d’où la prudence.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
+            "excerpt": "\n\n## How it works\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it *doesn't* just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. \n\nOnce it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. \n\nAfter you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren'\n\n## Installation\n\nInstallation differs by harness. If you use more than one, install Superpowers separately for each one.\n\n\n\n# Superpowers\n\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n\n\n## Table of Contents\n\n- [How it works](#how-it-works)\n- [Commercial Services](#commercial-services)\n- [Getting Started](#installation)\n  - [Claude Code](#claude-code)\n  - [Antigravity](#antigravity)\n  - [Codex App](#codex-app)\n  - [Codex CLI](#codex-cli)\n  - [Cursor](#cursor)\n  - [Devin CLI](#devin-cli)\n  - [Factory Droid](#factory-droid)\n  - [Gemini CLI](#gemini-cli)\n  - [GitHub Copilot CLI](#github-copilot-cli)\n  - [Grok Build CLI](#grok-build-cli)\n  - [Kimi Code](#kimi-code)\n  - [OpenCode](#opencode)\n  - [Pi](#pi)\n  - [Qwen Code](#qwen-code)\n  - [Hermes Agent](#hermes-agent)\n  - [Muse](#muse)\n- [The Basic Workflow](#the-basic-workflow)\n- [\n\n## Commercial Services\n\nIf you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hesitate to drop us a line at sales@primeradiant.com.\n\n\n\n### Claude Code\n\nSuperpowers is available via the [official Claude plugin marketplace](https://claude.com/plugins/superpowers)\n\n\n\n#### Official Marketplace\n\n- Install the plugin from Anthropic's official marketplace:\n\n  ```bash\n  /plugin install superpowers@claude-plugins-official\n  ```\n\n\n\n#### Superpowers Marketplace\n\nThe Superpowers ma"
+          },
+          {
+            "id": "S2",
+            "path": "package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/package.json",
+            "excerpt": "{\n  \"name\": \"superpowers\",\n  \"version\": \"7.0.2\",\n  \"description\": \"Superpowers skills and runtime bootstrap for coding agents\",\n  \"type\": \"module\",\n  \"main\": \".opencode/plugins/superpowers.js\",\n  \"keywords\": [\n    \"pi-package\",\n    \"skills\",\n    \"tdd\",\n    \"debugging\",\n    \"collaboration\",\n    \"workflow\"\n  ],\n  \"pi\": {\n    \"extensions\": [\n      \"./.pi/extensions/superpowers.ts\"\n    ],\n    \"skills\": [\n      \"./skills\"\n    ]\n  }\n}\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Superpowers propose une méthodologie de développement pilotée par des agents IA, destinée aux développeurs souhaitant structurer leurs spécifications et leurs tests. Il cible les équipes qui utilisent des agents de code (Claude, Copilot, etc.) et qui ont besoin d’un cadre TDD automatisé.",
+      "business_idea": "• Cible : PME souhaitant automatiser la rédaction de spécifications ; Produit : Plateforme SaaS qui intègre Superpowers comme moteur de génération de specs et de code testable ; difference : Ajoute une interface web, gestion d’utilisateurs et facturation, ce qui n’est pas fourni dans le dépôt brut\n• Cible : Indépendants qui développent des plugins pour agents IA ; Produit : Kit de démarrage (CLI + bibliothèque) permettant d’incorporer les compétences Superpowers dans leurs propres agents ; difference : Emballage simplifié, documentation ciblée et support de packaging npm, absent du dépôt original"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 70624,
+      "forks": 6619,
+      "gained": "585 stars today",
+      "gained_n": 585,
+      "lang_color": "#3572A5",
+      "category": "Framework de ligne de commande / Wrapper SaaS",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "CLI-Anything propose un hub permettant d’installer, de lancer et de gérer des CLI existants ou de créer des harnesses d’agents IA. Le produit cible les développeurs et les agents automatisés qui ont besoin d’interfacer des outils CLI classiques via une API agent‑native.",
+      "workflow": "Entrée : nom d’un CLI (ex. gimp) via `cli-hub install`. Traitement : le gestionnaire télécharge le paquet, résout les dépendances système et génère un harness compatible agent (7 phases décrites dans le README). Résultat : le CLI est disponible pour être invoqué par un agent IA ou un script automatisé. Limites : nécessite les logiciels sous‑jacents (ex. GIMP, Blender) et dépend d’un environnement capable d’exécuter des binaires natifs. [S1]",
+      "use_cases": "• Utilisateur : Développeur d’assistants IA ; Tâche : Intégrer rapidement un outil de conversion d’image (ex. ImageMagick) dans un flux d’automatisation. ; Résultat : L’assistant invoque le CLI via le harness généré, sans écrire de code d’interfaçage manuel.\n• Utilisateur : Agence de marketing ; Tâche : Automatiser la génération de rapports PDF à partir de données CSV en utilisant un CLI de traitement texte. ; Résultat : Le workflow n8n déclenche le CLI via le module `cli-anything-n8n`, produisant le PDF en sortie.",
+      "products": "• cible : PME souhaitant automatiser des tâches bureautiques ; produit : Plateforme SaaS qui expose les CLI du hub via une API REST simple. ; différence : Supprime l’étape locale d’installation du CLI, centralise la facturation et le monitoring.\n• cible : Développeurs d’agents IA ; produit : Bibliothèque Python qui génère automatiquement des wrappers agents pour tout CLI enregistré. ; différence : Permet de créer des compétences d’agents sans écrire de code d’intégration, uniquement en déclarant le CLI.",
+      "monetization": "Acheteur : PME ou agence. Raison de payer : gain de temps sur l’intégration d’outils existants. Unité facturée : appel d’API ou abonnement mensuel par nombre de CLI exposés. Modèle : abonnement tiered (ex. 10 €/mois pour ≤5 CLI, 30 €/mois pour ≤20 CLI). Hypothèse de prix justifiée par la valeur de réduction de développement et les coûts d’infrastructure cloud (serveurs d’exécution, stockage des binaires).",
+      "build_plan": "Périmètre : créer une couche API REST autour du hub existant. Brique réutilisée : le package `cli-anything-hub` et le module `cli-anything-n8n` (S2). Travail à ajouter : authentification OAuth, gestion multi‑tenant, tableau de bord UI. Exclusions : packaging des dépendances système lourdes (ex. GIMP). Dépendances : Python 3.10+, Docker, service d’exécution de conteneurs. Coût estimé : 150 € / mois pour serveur cloud (hypothèse). Délai : 4‑6 semaines de développement initial, conditionnel à la disponibilité d’un développeur full‑stack.",
+      "limitations": "Contraintes établies : nécessite les binaires natifs des outils ciblés, licence du hub non vérifiée (non établi dans les extraits). Inconnues : conformité RGPD des données traitées par les CLI, support Windows/macOS. Licence à vérifier auprès de l’auteur. Maintenance : mise à jour des dépendances système et du hub.",
+      "next_step": "Réaliser un test technique : déployer un conteneur Docker exécutant `cli-hub install gimp` puis appeler le CLI via l’API générée. Question à poser à un utilisateur potentiel : « Quel est le principal frein aujourd’hui pour intégrer des outils CLI dans vos flux d’automatisation ? »",
+      "assessment": "Score 7 basé sur la présence d’une architecture exploitable (hub, harness, module n8n) et la pertinence pour les secteurs ciblés (automatisation, IA). Fit_score 5 car le profil ne fournit pas de contraintes de région ou de budget spécifiques. Les preuves proviennent des extraits S1 et S2 ; le reste repose sur des hypothèses raisonnables.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/README.md",
+            "excerpt": "  &nbsp; CLI-Anything: Making ALL Software Agent-Native \n\n \n       &#32;   &#32;       \n \n\n \n   Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. \nCLI-Anything: Bridging the Gap Between AI Agents and the World's Software  \n \n\n**🌐 [CLI-Hub](https://hkuds.github.io/CLI-Anything/)**: `pip install cli-anything-hub` then `cli-hub install  ` — browse, install, and manage all community-built CLIs. Want to add your own?\n\n## 🚀 Quick Start\n\nCLI-Anything has two equally useful starting points:\n\n| Goal | Start Here |\n|------|------------|\n| **Use the existing CLI ecosystem now** | Install `cli-anything-hub`, browse the registry, and install ready-made CLIs. |\n| **Build a new agent-native CLI** | Install the CLI-Anything plugin/skill for your agent, then run the 7-phase harness generator. |\n\n \n  Phase 1: Empower yourself — your CLI toolkit  \n\nInstall the CLI-Hub package manager first. It lets you browse, search, inspect, install, update, uninstall, and launch CLI-Anything harnesses plus public third-party CLIs from one command.\n\n**PIP**\n\n```bash\npip install c\n\n# Install and try a CLI immediately\ncli-hub install gimp\ncli-hub info gimp\ncli-hub launch gimp\n```\n\n> Some CLIs wrap real desktop or backend software. If a selected CLI needs GIMP, Blender, LibreOffice, or another upstream tool, install that upstream application too.\n\n \n\n \n  Phase 1.5: Empower y"
+          },
+          {
+            "id": "S2",
+            "path": "n8n/agent-harness/pyproject.toml",
+            "kind": "dépendances",
+            "url": "https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/n8n/agent-harness/pyproject.toml",
+            "excerpt": "[build-system]\nrequires = [\"setuptools>=68.0,<76.0\", \"wheel\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"cli-anything-n8n\"\nversion = \"2.4.7\"\ndescription = \"CLI harness for n8n workflow automation — CLI-Anything pattern (n8n API v1.1.1)\"\nreadme = \"cli_anything/n8n/README.md\"\nlicense = {text = \"MIT\"}\nrequires-python = \">=3.10\"\nauthors = [\n    {name = \"Juan Jose Sanchez Bernal\", email = \"info@webcomunica.solutions\"},\n]\nmaintainers = [\n    {name = \"Webcomunica Soluciones Informaticas\", email = \"info@webcomunica.solutions\"},\n]\nkeywords = [\"n8n\", \"cli\", \"workflow\", \"automation\", \"c"
+          },
+          {
+            "id": "S3",
+            "path": "macrocli/agent-harness/DEMO.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/macrocli/agent-harness/DEMO.md",
+            "excerpt": "\n\n# 等价于: pip install mss Pillow numpy pynput\n```\n\n---\n\n\n\n# MacroCLI Demo — gedit 完整测试方案\n\n本文档记录 MacroCLI 在 **Linux 无头服务器 + Xvfb + noVNC** 环境下的完整测试过程，\n包括虚拟桌面搭建、VNC 远程查看、宏执行和录制回放的全链路验证。\n\n---\n\n\n\n## 环境架构\n\n```\n本地浏览器\n    │  SSH 隧道 (16080 → 16080)\n    ▼\n远程 Linux 服务器\n    │\n    ├─ Xvfb :99         虚拟显示器 1920x1080\n    ├─ openbox          窗口管理器\n    ├─ x11vnc           VNC 服务 (只监听 localhost:5900)\n    ├─ websockify       WebSocket → VNC 代理 (16080)\n    └─ gedit            被操控的 GUI 应用\n```\n\n---\n\n\n\n## 第一步：安装依赖\n\n```bash\n\n\n# 虚拟显示器和 VNC\nsudo apt install xvfb x11vnc openbox xdotool wmctrl\n\n\n\n# GUI 应用（demo 目标）\nsudo apt install gedit\n\n\n\n# noVNC（浏览器查看桌面）\nsudo apt install novnc websockify\n\n\n\n# AT-SPI 语义控制（可选，GTK "
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "CLI-Anything propose un hub permettant d’installer, de lancer et de gérer des CLI existants ou de créer des harnesses d’agents IA. Le produit cible les développeurs et les agents automatisés qui ont besoin d’interfacer des outils CLI classiques via une API agent‑native.",
+      "business_idea": "• cible : PME souhaitant automatiser des tâches bureautiques ; produit : Plateforme SaaS qui expose les CLI du hub via une API REST simple. ; différence : Supprime l’étape locale d’installation du CLI, centralise la facturation et le monitoring.\n• cible : Développeurs d’agents IA ; produit : Bibliothèque Python qui génère automatiquement des wrappers agents pour tout CLI enregistré. ; différence : Permet de créer des compétences d’agents sans écrire de code d’intégration, uniquement en déclarant le CLI."
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 75357,
+      "forks": 9980,
+      "gained": "513 stars today",
+      "gained_n": 513,
+      "lang_color": "#3572A5",
+      "category": "bibliothèque d'entraînement de LLM",
+      "eligible": true,
+      "score": 6,
+      "fit_score": 5,
+      "summary": "MiniMind est un code open‑source permettant d’entraîner un LLM de 64 M paramètres depuis zéro. Il cible les chercheurs ou développeurs souhaitant expérimenter le pré‑entraînement complet sur du matériel limité.",
+      "workflow": "Entrée : jeu de données texte brut (ex. datasets, jsonlines) → Traitement : tokenisation via sentencepiece, pré‑entraînement dense+MoE avec PyTorch (non fourni explicitement) → Résultat : modèle .bin de 64 M paramètres prêt à être fine‑tuned. Sources : S1 décrit l’objectif d’entraînement en 2 h et le besoin python≥3.10 ; S2 liste les dépendances nécessaires dont transformers, datasets, fastapi, streamlit. Limites : aucune preuve d’entraînement réel, GPU requis non spécifié, licence non vérifiée.",
+      "use_cases": "• Utilisateur : Développeur IA indépendant ; Tâche : Créer un petit LLM spécialisé sur des FAQ internes ; Résultat : Modèle de 64 M paramètres déployable sur un serveur modestes, pouvant répondre aux questions sans appel à API externes\n• Utilisateur : Équipe R&D d’une PME ; Tâche : Prototyper un agent conversationnel propriétaire sans dépendre de services cloud ; Résultat : Pre‑trained modèle local, réduction des coûts d’API et conformité aux exigences de souveraineté des données",
+      "products": "• Cible : PME souhaitant un assistant interne ; Produit : MiniMind‑SaaS : interface web (Streamlit) qui orchestre l’entraînement et le fine‑tuning en un clic ; difference : Ajoute une couche UI et un service API (FastAPI) au dépôt brut, simplifiant le déploiement pour des non‑développeurs\n• Cible : Freelance en automatisation de texte ; Produit : MiniMind‑CLI : outil en ligne de commande pour générer rapidement des modèles de classification personnalisés ; difference : Expose uniquement le pipeline d’entraînement via un script, éliminant les composants serveur inutiles",
+      "monetization": "Acheteur : PME ou freelance cherchant à internaliser un LLM ; reason to pay : Éviter les coûts récurrents d’API tierces et garantir la confidentialité des données ; unit : abonnement mensuel par instance déployée ; model : tarif fixe + supplément pour heures GPU supplémentaires (hypothèse à tester) ; price range : 30 €–80 €/mois selon le volume d’entraînement et le support",
+      "build_plan": "scope : Mise en place d’une UI Streamlit + API FastAPI autour du code existant ; reused bricks : Code d’entraînement, tokenisation, dépendances listées (S2) ; additional work : Développement d’une interface utilisateur, gestion des jobs d’entraînement, documentation d’installation Docker ; exclusions : Optimisation GPU avancée, support multi‑node, licences commerciales ; dependencies : Docker, CUDA, HuggingFace Transformers, PostgreSQL pour la persistance des modèles ; Coûts estimés : Serveur GPU basique (~$0.5/h) + stockage S3, estimation 150 h de dev ; timeline : 4 à 6 semaines (développement 120 h, tests 30 h) conditionnel à la disponibilité d’un GPU",
+      "limitations": "established : Licence non vérifiée, dépendances lourdes, besoin de GPU non précisé (S2) ; unknown : Performance réelle du modèle, stabilité du code, conformité RGPD ; license check : À confirmer (Apache 2.0 mentionnée mais non visible dans le dépôt) ; maintenance : Mise à jour des dépendances Python fréquente, support GPU requis",
+      "next_step": "technical test : Lancer un entraînement de 1 epoch sur un petit corpus avec le script fourni pour valider le pipeline ; user question : Quel type de données textuelles souhaitez‑vous que le modèle comprenne en priorité ?",
+      "assessment": "Score 6 reflète la présence d’un code complet et d’une stack compatible avec les compétences du profil (Python, FastAPI, Streamlit). Le fit_score reste neutre (5) car aucune contrainte régionale ou de délai n’est explicitement satisfaite. Le projet offre une base technique solide mais manque de preuves d’entraînement effectif et de licence claire, ce qui limite l’évaluation de la viabilité commerciale.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/README.md",
+            "excerpt": " \n\n \n\n \n\n \n\n \n[ ](https://github.com/jingyaogong/minimind/stargazers)\n[ ](LICENSE)\n[ ](https://github.com/jingyaogong/minimind/commits/master)\n[ ](https://github.com/jingyaogong/minimind/pulls)\n[ ](https://huggingface.co/collections/jingyaogong/minimind-66caf8d999f5c7fa64f399e5)\n\n \n\n \n\n \n\n \n\n \n   \"大道至简\" \n \n\n \n\n中文 | [English](./README_en.md)\n\n \n\n* 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间\n\n# 可能需要`python>=3.10`，安装 `pip install streamlit`\n\n\n## ❤️ 赞助\n\n \n\n \n   \n     \n       \n         \n       \n     \n     \n       MiniMind ×  Infistar.cc  ：Claude、GPT、Gemini、DeepSeek等200+模型一个Key搞定，低至官方0.1折（省99%），100%官方纯血可验真，千条线路自动切换。通过  专属链接  注册即送¥5。\n     \n   \n \n\n \n\n \n 关于赞助与合作 \n \n\nMiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。\n\n赞助方式包括按月占位，或直接赞助 GPU 服务器（算力可能用于项目相\n\n# 📌 项目介绍\n\n大语言模型（Large Language Model, LLM）的出现，引发了全球范围内对 AI 的空前关注。无论是 ChatGPT、DeepSeek 还是 Qwen，都以惊艳的效果让人真切感受到这场技术浪潮的冲击力。然而，动辄数百亿参数的模型规模，使得它们对个人设备而言不仅难以训练，甚至连部署都显得遥不可及。打开大模型的“黑盒子”，真正去理解其内部运作机制，本应是一件令人心潮澎湃的事。遗憾的是，绝大多数探索最终都止步于使用 LoRA 等技术对现有大模型做少量微调，学习一些新指令或特定任务\n\n#### 🎉 本项目包含以下内容\n\n- 提供完整的 MiniMind-LLM 结构代码（Dense + MoE），当前主线结构对齐 `Qwen3 / Qwen3-MoE` 生态。\n- 提供 Tokenizer 与分词器训练代码，支持 ` `、` `、` ` 等模板标记。\n- 覆盖 Pretrain、SFT、LoRA、RLHF-DPO、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等完整"
+          },
+          {
+            "id": "S2",
+            "path": "requirements.txt",
+            "kind": "dépendances",
+            "url": "https://github.com/jingyaogong/minimind/blob/96de8920ad12d888fb5c1c8ab4a42065f4c2ed98/requirements.txt",
+            "excerpt": "datasets==3.6.0\ndatasketch==1.6.4\nFlask==3.0.3\nFlask_Cors==4.0.0\njieba==0.42.1\njsonlines==4.0.0\nmarshmallow==3.22.0\nngrok==1.4.0\nnltk==3.8\nnumpy==1.26.4\npyarrow>=15.0.0,<26\nopenai==1.59.6\npsutil==5.9.8\nprotobuf==6.33.5\npydantic==2.11.5\nrich==13.7.1\nscikit_learn==1.5.1\nsentence_transformers==2.3.1\nsentencepiece==0.2.0\nsimhash==2.1.2\ntiktoken==0.10.0\ntransformers==4.57.6\njinja2==3.1.2\njsonlines==4.0.0\ntrl==0.13.0\nujson==5.1.0\nwandb==0.22.3\nstreamlit==1.50.0\neinops==0.8.1\nswanlab==0.9.8\nmodelscope==1.37.0\nfastapi==0.120.1\nuvicorn==0.38.0\n# torch==2.6.0\n# torchvision==0.21.0\n# peft==0.7.1\n# matplo"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "MiniMind est un code open‑source permettant d’entraîner un LLM de 64 M paramètres depuis zéro. Il cible les chercheurs ou développeurs souhaitant expérimenter le pré‑entraînement complet sur du matériel limité.",
+      "business_idea": "• Cible : PME souhaitant un assistant interne ; Produit : MiniMind‑SaaS : interface web (Streamlit) qui orchestre l’entraînement et le fine‑tuning en un clic ; difference : Ajoute une couche UI et un service API (FastAPI) au dépôt brut, simplifiant le déploiement pour des non‑développeurs\n• Cible : Freelance en automatisation de texte ; Produit : MiniMind‑CLI : outil en ligne de commande pour générer rapidement des modèles de classification personnalisés ; difference : Expose uniquement le pipeline d’entraînement via un script, éliminant les composants serveur inutiles"
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21411,
+      "forks": 2535,
+      "gained": "290 stars today",
+      "gained_n": 290,
+      "lang_color": "#3178c6",
+      "category": "Marketplace de plugins pour l'IDE Cursor",
+      "eligible": true,
+      "score": 6,
+      "fit_score": 5,
+      "summary": "Un dépôt contenant des plugins TypeScript destinés à enrichir l'IDE Cursor, ciblant les développeurs qui souhaitent automatiser des tâches récurrentes.",
+      "workflow": "Entrée : fichier de configuration `.cursor-plugin/plugin.json` fourni par le développeur → Traitement : le moteur de Cursor charge le manifest, installe les dépendances et expose les actions définies → Résultat : l'utilisateur peut déclencher le plugin depuis l'IDE (ex. génération de plans d’apprentissage) ; limité aux plugins déjà listés dans le manifest et à l’écosystème Cursor (source : S1).",
+      "use_cases": "• Utilisateur : Développeur full‑stack ; Tâche : Intégrer le plugin \"Teaching\" pour générer automatiquement des plans d’apprentissage à partir du code écrit ; Résultat : Gain de temps sur la documentation interne et amélioration de la montée en compétence\n• Utilisateur : Équipe produit ; Tâche : Déployer le plugin \"cursor-team-kit\" pour automatiser le flux CI/CD depuis l’IDE ; Résultat : Réduction des étapes manuelles de déploiement et meilleure traçabilité",
+      "products": "• Cible : PME développeuses d’applications web ; Produit : Plateforme SaaS qui expose les plugins Cursor via une API REST, permettant l’intégration dans des pipelines CI externes ; difference : Déplacement du runtime du plugin du poste local vers le cloud, offrant scalabilité et centralisation\n• Cible : Indépendants créant des outils de formation ; Produit : Extension navigateur qui consomme les manifests des plugins et propose des suggestions contextuelles sans installer Cursor ; difference : Supprime la dépendance à l’IDE tout en conservant la logique métier des plugins",
+      "monetization": "Acheteur : PME ou freelance ; raison : automatisation de tâches de développement et formation ; unité facturée : abonnement mensuel par utilisateur actif ; modèle : SaaS avec tarif hypothétique 15‑30 €/mois selon le nombre de plugins activés, justifié par la valeur de gain de productivité et les coûts d’infrastructure cloud.",
+      "build_plan": "Périmètre : API wrapper autour du manifest et exécution sandbox des plugins (réutilise le code du dépôt) → Travail à ajouter : serveur Node.js, authentification OAuth, UI de gestion des plugins → Exclusions : UI native de Cursor, support des plugins non‑TypeScript → Dépendances : FastAPI pour le backend, Docker pour l’isolation, Vercel ou Fly.io pour le déploiement → Coût estimé : 200‑300 $ de services cloud mensuels, 40 h de développement initial.",
+      "limitations": "Licence MIT confirmée dans le README (source : S1) mais la licence du dépôt principal reste « non vérifiée » ; aucune preuve de compatibilité avec des environnements non‑Node ; maintenance dépendante de la mise à jour des plugins tiers.",
+      "next_step": "Réaliser un prototype d’API qui charge un plugin simple (ex. \"Teaching\") et mesurer le temps d’exécution en sandbox ; interroger un développeur senior sur l’intérêt d’une intégration CI/CD via API.",
+      "assessment": "Score 6 reflète la disponibilité d’un catalogue structuré et d’une licence permissive, mais l’absence de preuves d’usage réel limite l’évaluation ; le fit_score reste neutre (5) car le profil ne précise pas de contraintes sectorielles spécifiques.",
+      "evidence_ids": [
+        "S1"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/README.md",
+            "excerpt": "\n\n# Cursor plugins\n\nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.\n\n\n\n## Plugins\n\n| `name` | Plugin | Author | Category | `description` (from marketplace) |\n|:-------|:-------|:-------|:---------|:-------------------------------------|\n| `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |\n| `continual-learning` | [Continual Learning](continual-learning/) | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. |\n| `cursor-team-kit` | [Cursor Team Kit](cursor-team-kit/) | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local\n\n## Repository structure\n\nThis is a multi-plugin marketplace repository. The root `.cursor-plugin/marketplace.json` lists all plugins, and each plugin has its own manifest:\n\n```\nplugins/\n├── .cursor-plugin/\n│   └── marketplace.json       # Marketplace manifest (lists all plugins)\n├── plugin-name/\n│   ├── .cursor-plugin/\n│   │   └── plugin.json        # Per-plugin manifest\n│   ├── skills/                # Agent skills (SKILL.md with frontmatter)\n│   ├── rules/                 # Cursor rules (.mdc files)\n│   ├── mcp.json               # MCP server definitions\n│   ├── README.md\n\n## License\n\nMIT\n"
+          },
+          {
+            "id": "S2",
+            "path": "pstack/skills/statechart/scripts/package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/statechart/scripts/package.json",
+            "excerpt": "{\n  \"name\": \"@cursor-skill/statechart\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"scripts\": {\n    \"test\": \"node --disable-warning=ExperimentalWarning --test test/*.test.ts\"\n  },\n  \"devDependencies\": {\n    \"fast-check\": \"4.5.3\"\n  }\n}\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Un dépôt contenant des plugins TypeScript destinés à enrichir l'IDE Cursor, ciblant les développeurs qui souhaitent automatiser des tâches récurrentes.",
+      "business_idea": "• Cible : PME développeuses d’applications web ; Produit : Plateforme SaaS qui expose les plugins Cursor via une API REST, permettant l’intégration dans des pipelines CI externes ; difference : Déplacement du runtime du plugin du poste local vers le cloud, offrant scalabilité et centralisation\n• Cible : Indépendants créant des outils de formation ; Produit : Extension navigateur qui consomme les manifests des plugins et propose des suggestions contextuelles sans installer Cursor ; difference : Supprime la dépendance à l’IDE tout en conservant la logique métier des plugins"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 216353,
+      "forks": 11542,
+      "gained": "966 stars today",
+      "gained_n": 966,
+      "lang_color": "#3178c6",
+      "category": "outil de scraping et d'agrégation de connaissances web",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Firecrawl fournit une API pour rechercher, extraire et interagir avec des pages web, destinée aux agents IA qui ont besoin de données structurées en temps réel [S1].",
+      "workflow": "Entrée : URL ou requête de recherche → Traitement : le serveur lance un navigateur headless, exécute le JavaScript, nettoie le contenu en Markdown ou JSON, génère éventuellement des captures d’écran → Résultat : données prêtes à être consommées par un agent IA. Limites : dépendance à un serveur auto‑hébergé ou à Firecrawl Cloud, aucune garantie de couverture totale des sites dynamiques [S1].",
+      "use_cases": "1. Analyste marketing : récupérer les spécifications produit de concurrents pour alimenter un tableau comparatif. 2. Développeur d’assistant IA : fournir à un chatbot les réponses issues de documents juridiques publics via la fonction Search. Chaque cas implique un acteur, une tâche de collecte et un résultat exploitable par le système en aval.",
+      "products": "1. Service SaaS d’enrichissement de bases clients : cible les PME qui souhaitent automatiser la mise à jour de leurs fiches CRM avec des données publiques, différencié par la capacité à fournir du Markdown propre et des captures d’écran. 2. Extension de navigateur pour freelances : cible les créateurs de contenu qui veulent extraire rapidement du texte formaté depuis des blogs, différenciée par une interface UI légère et un tarif à l’usage.",
+      "monetization": "Acheteur : PME ou freelance. Raison de payer : réduire le temps de recherche manuelle et le coût des tokens IA. Unité facturée : appels API (par 1 000 requêtes). Modèle : abonnement mensuel avec quota de base + tarif à l’usage pour dépassement. Hypothèse de prix : 30 €/mois pour 10 k requêtes, 0,003 €/requête supplémentaire, justifié par la valeur du gain de productivité et les coûts d’infrastructure serveur.",
+      "build_plan": "Périmètre : API de recherche et de scraping déjà fournie, réutiliser le SDK JavaScript. Travail à ajouter : interface web personnalisée, facturation Stripe, tableau de bord admin. Exclusions : moteur de recherche interne, hébergement de données persistantes. Dépendances : Node.js, Docker, PostgreSQL pour le suivi des quotas. Coût estimé : 150 h de développement (≈ 3 semaines à 40 h/semaine) + 200 $ de services cloud mensuels. Délai : 3‑4 semaines conditionnel à la disponibilité d’un développeur full‑stack.",
+      "limitations": "Licence non vérifiée dans le dépôt, il faut confirmer la conformité ; le serveur nécessite une VM ou un conteneur, ce qui implique des coûts d’opération. Les performances sur sites très lourds ne sont pas garanties (non établi dans les extraits).",
+      "next_step": "Réaliser un test technique d’appel API sur une page dynamique et mesurer le temps de réponse ; interroger un product manager d’une PME sur le besoin d’un tel flux de données.",
+      "assessment": "Score 7 reflète la maturité du code (SDK, exemples) et la pertinence pour les secteurs ciblés (B2B SaaS, IA appliquée). Le fit_score reste neutre (5) faute de critères de région ou de budget spécifiques. Les preuves proviennent du README et d’un extrait d’exemple SDK [S1],[S3].",
+      "evidence_ids": [
+        "S1",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "dcff96984f9784971f61b99c3e39064e890ed80a",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/firecrawl/firecrawl/blob/dcff96984f9784971f61b99c3e39064e890ed80a/README.md",
+            "excerpt": " \n    \n   \n \n\n \n   \n     \n   \n   \n     \n   \n   \n     \n   \n   \n     \n   \n \n\n \n   \n     \n       \n     \n     \n       \n     \n     \n       \n     \n   \n \n\n---\n\n\n\n## Features\n- Search: Find information across the web\n- Scrape: Clean data from any page\n- Interact: Click, navigate, and operate pages\n- Agent: Autonomous data gathering\n```\n\n\n\n# **🔥 Firecrawl**\n\n**Knowledge infrastructure to make your agents smarter.**\n\nFirecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.\n\nYou can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.\n\n- **[Firecrawl Local](#firecrawl-local).**\n\n## Firecrawl Cloud\n\nFirecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, [Alexandria](#alexandria), Interact and Agent, all through a single API.\n\n- **Works on the real web.** Handles JavaScript-heavy pages and dynamic apps.\n- **Fast.** Built for real-time AI agents.\n- **From the source.** With [Alexandria](#alexandria), your agent calls data providers for company filings, court records, research papers and more.\n- **Clean Markdown or structured data.** Plus screenshots and more, so your AI agents spend fewer tokens.\n\n[Firecrawl Keyless](https://www.firecrawl\n\n### Search\n\nSearch the web and get full content from results.\n\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\nsearch_result = app.search(\"firecrawl\", limit=5)\n```\n\n \n  Node.js / cURL / CLI  \n\n**Node.js**\n```javascript\nimport { Firecrawl } from 'firecrawl';\n\nconst app = new Firecrawl({apiKey: \"fc-YOUR_API_KEY\"});\n\napp.sear"
+          },
+          {
+            "id": "S2",
+            "path": "apps/go-sdk/go.mod",
+            "kind": "dépendances",
+            "url": "https://github.com/firecrawl/firecrawl/blob/dcff96984f9784971f61b99c3e39064e890ed80a/apps/go-sdk/go.mod",
+            "excerpt": "module github.com/firecrawl/firecrawl/apps/go-sdk\n\ngo 1.23\n"
+          },
+          {
+            "id": "S3",
+            "path": "apps/js-sdk/example.js",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/firecrawl/firecrawl/blob/dcff96984f9784971f61b99c3e39064e890ed80a/apps/js-sdk/example.js",
+            "excerpt": "// Placeholder v2 example (JavaScript)\n// Minimal usage of new FirecrawlClient. Replace with your API key before running.\n\nimport { FirecrawlClient } from './firecrawl/src/v2/client.js';\n\nasync function run() {\n  const apiKey = (globalThis.process && globalThis.process.env && globalThis.process.env.FIRECRAWL_API_KEY) || 'fc-YOUR_API_KEY';\n  const client = new FirecrawlClient({ apiKey });\n\n  const doc = await client.scrape('https://docs.firecrawl.dev', { formats: ['markdown'] });\n  console.log('scrape:', !!doc.markdown);\n\n  const crawl = await client.crawl('https://docs.firecrawl.dev', { limit: 3, pollInterval: 1, timeout: 120 });\n  console.log('crawl:', crawl.status, crawl.completed, '/', crawl.total);\n\n  const batch = await client.batchScrape([\n    'https://docs.firecrawl.dev',\n    'https://firecrawl.dev',\n  ], { options: { formats: ['markdown'] }, pollInterval: 1, timeout: 120 });\n  console.log('batch:', batch.status, batch.completed, '/', batch.total);\n\n  const search = await client"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Firecrawl fournit une API pour rechercher, extraire et interagir avec des pages web, destinée aux agents IA qui ont besoin de données structurées en temps réel [S1].",
+      "business_idea": "1. Service SaaS d’enrichissement de bases clients : cible les PME qui souhaitent automatiser la mise à jour de leurs fiches CRM avec des données publiques, différencié par la capacité à fournir du Markdown propre et des captures d’écran. 2. Extension de navigateur pour freelances : cible les créateurs de contenu qui veulent extraire rapidement du texte formaté depuis des blogs, différenciée par une interface UI légère et un tarif à l’usage."
+    },
+    {
+      "name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "stars": 34368,
+      "forks": 8695,
+      "gained": "119 stars today",
+      "gained_n": 119,
+      "lang_color": "#555555",
+      "category": "Serveur web / Reverse proxy",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "NGINX est un serveur web open‑source, load‑balancer et reverse proxy très performant. Il sert les sites web, les APIs et les contenus statiques. Son problème principal est de fournir une couche d’accès rapide, sécurisée et scalable.",
+      "workflow": "Entrée : requête HTTP d’un client → Traitement : NGINX reçoit la requête, applique la configuration (routing, TLS, rate‑limiting) et transmet éventuellement à un backend → Résultat : réponse HTTP renvoyée au client. Sources : [S1] décrit le rôle de NGINX et le processus d’installation. Limites : le README ne détaille pas les performances réelles ni les exigences de configuration avancée.",
+      "use_cases": "• Utilisateur : Développeur d’une SaaS B2B ; Tâche : Exposer une API REST derrière un reverse proxy avec TLS ; Résultat : Trafic sécurisé, équilibrage de charge et mise en cache des réponses\n• Utilisateur : Agence web ; Tâche : Servir des sites statiques à haute disponibilité ; Résultat : Temps de réponse réduit grâce au cache intégré",
+      "products": "• Cible : PME souhaitant externaliser la gestion du trafic web ; Produit : Service d’hébergement NGINX managé avec tableau de bord simplifié ; difference : Supprime la complexité d’installation et de mise à jour, ajoute monitoring SaaS\n• Cible : Développeurs d’applications IA ; Produit : Wrapper API qui transforme les appels NGINX en fonctions serverless (ex. via Vercel) ; difference : Permet d’utiliser NGINX comme point d’entrée sans gérer d’infrastructure serveur",
+      "monetization": "Acheteur : PME ou agence ; raison : réduire la charge opérationnelle et garantir la disponibilité ; unité facturée : abonnement mensuel par instance ; modèle : SaaS avec tarif de base + option de support premium. Hypothèse de prix : 30‑80 €/mois selon le nombre de domaines et le niveau de SLA, justifiée par le coût d’infrastructure cloud et le support technique.",
+      "build_plan": "Périmètre : déploiement d’une instance NGINX Dockerisée, tableau de bord minimal, webhook de reload. Brique réutilisée : image officielle NGINX. Travail à ajouter : UI React, API de gestion, système de facturation. Exclusions : modules tiers (ngx_pagespeed, Lua). Dépendances : Docker, PostgreSQL pour le tableau de bord, provider cloud (Vercel/Fly.io). Coût estimé : 0 € (Docker) + 5‑10 €/mois cloud. Délai : 2‑3 semaines pour MVP, conditionnel à la disponibilité du développeur.",
+      "limitations": "Licence : BSD‑like (à vérifier dans le dépôt). Connaissances requises pour tuning avancé non couvert dans le README. Maintenance : mise à jour de sécurité à appliquer régulièrement. Non établi dans les extraits : performances chiffrées, compatibilité exacte avec tous les OS.",
+      "next_step": "Tester le déploiement d’une instance NGINX Docker avec configuration TLS automatisée ; demander à un responsable technique d’une PME s’il préfère un service managé ou l’auto‑hébergement.",
+      "assessment": "Score 7 reflète la maturité et la popularité du projet ; fit_score 5 car le profil ne précise pas de secteur ciblé précis. Le projet offre une base solide pour des produits SaaS de gestion de trafic, mais les preuves de valeur commerciale sont absentes du dépôt.",
+      "evidence_ids": [
+        "S1"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "e76b6746c92d8b1167f361977032d123f8f92393",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/nginx/nginx/blob/e76b6746c92d8b1167f361977032d123f8f92393/README.md",
+            "excerpt": " \n   \n   \n   \n \n\n[ ](https://www.repostatus.org/#active)\n[ ](https://community.nginx.org)\n[ ](/LICENSE)\n[ ](/CODE_OF_CONDUCT.md)\n\nNGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\n\nNGINX is free and open source software, distributed under the terms of a simplified [2-clause BSD-like license](LICENSE).\n\nEnterprise distributions, commer\n\n# How it works\nNGINX is installed software with binary packages available for all major operating systems and Linux distributions. See [Tested OS and Platforms](https://nginx.org/en/#tested_os_and_platforms) for a full list of compatible systems.\n\n> [!IMPORTANT]\n> While nearly all popular Linux-based operating systems are distributed with a community version of nginx, we highly advise installation and usage of official [packages](https://nginx.org/en/linux_packages.html) or sources from this repository. Doing so ensures that you're using the most recent release or source code, including the latest feature-set, fixes and security patches.\n\n\n\n# Downloading and installing\nFollow these steps to download and install precompiled NGINX binaries. You may also choose to [build NGINX locally from source code](#building-from-source).\n\n\n\n## Linux binary installation process\nThe NGINX binary installation process takes advantage of package managers native to specific Linux distributions. For this reason, first-time installations involve adding the official NGINX package repository to your system's package manager. Follow [these steps](https://nginx.org/en/linux_packages.html) to download, verify, and install NGINX binaries using the package manager appropriate for your Linux distribution.\n\n\n\n## FreeBSD installation process\nFor more information on installing NGINX on FreeBSD system, visit https://nginx.org/en/docs/install.html\n\n\n\n## Installing SSL certificates and enabling TLS encryption\nSee [Configuring HTTPS servers](https://nginx.org/en/docs/http/configuring_https_servers.html) for a quick guide on how to enable secure traffic to your NGINX installation.\n\n\n\n## Rate limiting\nSee our [Rate Limiting with NGINX](https://blog.nginx.org"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "NGINX est un serveur web open‑source, load‑balancer et reverse proxy très performant. Il sert les sites web, les APIs et les contenus statiques. Son problème principal est de fournir une couche d’accès rapide, sécurisée et scalable.",
+      "business_idea": "• Cible : PME souhaitant externaliser la gestion du trafic web ; Produit : Service d’hébergement NGINX managé avec tableau de bord simplifié ; difference : Supprime la complexité d’installation et de mise à jour, ajoute monitoring SaaS\n• Cible : Développeurs d’applications IA ; Produit : Wrapper API qui transforme les appels NGINX en fonctions serverless (ex. via Vercel) ; difference : Permet d’utiliser NGINX comme point d’entrée sans gérer d’infrastructure serveur"
+    },
+    {
+      "name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars": 13761,
+      "forks": 4051,
+      "gained": "126 stars today",
+      "gained_n": 126,
+      "lang_color": "#f34b7d",
+      "category": "Toolkit d'optimisation et de déploiement d'inférence IA",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "OpenVINO™ est une boîte à outils open‑source permettant d’optimiser des modèles de deep learning et de les exécuter sur divers matériels. Elle cible les développeurs IA qui souhaitent réduire le temps d’inférence et le coût matériel.",
+      "workflow": "Entrée : modèle entraîné (ex. PyTorch) → Traitement : conversion via ov.convert_model puis compilation avec ov.Core() pour le dispositif cible (CPU, GPU, VPU) [S1] → Résultat : modèle optimisé prêt à l’inférence, avec métriques de latence disponibles dans la documentation. Limites : nécessite Python ≥ 3.11, dépend de numpy et de drivers matériels spécifiques ; aucune preuve d’intégration SaaS directe.",
+      "use_cases": "1. Développeur d’application web IA : charge un modèle PyTorch, le convertit en OpenVINO et l’intègre dans un service FastAPI pour servir des prédictions en temps réel. 2. Entreprise de vision industrielle : optimise un modèle YOLOv11 avec OpenVINO, le déploie sur un edge device VPU pour inspection de pièces, réduisant la latence de plusieurs dizaines de millisecondes (chiffres non cités).",
+      "products": "1. Service d’optimisation IA en ligne : cible les PME qui souhaitent héberger leurs modèles sans expertise hardware, produit = interface web qui accepte un fichier modèle, renvoie un package OpenVINO prêt à déployer. Différence : ajoute une couche SaaS d’automatisation au toolkit brut. 2. Extension VS Code pour le déploiement OpenVINO : cible les développeurs individuels, produit = plugin qui génère le code de conversion et compile le modèle directement depuis l’IDE, simplifiant le workflow décrit dans le README [S1].",
+      "monetization": "Acheteur : PME ou freelance IA. Raison de payer : gain de productivité et réduction des coûts d’infrastructure. Unité facturée : abonnement mensuel par instance de conversion ou paiement à l’usage (nombre de modèles convertis). Hypothèse de prix : 30 €/mois pour 10 conversions, justifié par le temps économisé sur l’optimisation manuelle et les licences hardware.",
+      "build_plan": "Périmètre limité : créer une API FastAPI qui encapsule la conversion et la compilation OpenVINO. Brique réutilisée : bibliothèque Python openvino (installable via pip) [S1]. Travail à ajouter : interface REST, gestion des jobs, UI basique, authentification. Exclusions : support multi‑device avancé, UI de visualisation des performances. Dépendances : Python 3.11+, numpy, FastAPI, Docker. Coût estimé : 150 h de développement (≈ 3 semaines à 40 h/semaine).",
+      "limitations": "Contraintes établies : nécessite Python ≥ 3.11, dépend de drivers matériels, licence Apache‑2.0 confirmée dans pyproject.toml [S2]. Inconnues : performances exactes sur chaque dispositif, support complet de modèles non‑PyTorch. Maintenance : mise à jour du binding Python et des drivers matériels, coût non chiffré.",
+      "next_step": "Réaliser un test technique : convertir un petit modèle PyTorch en OpenVINO via l’API proposée et mesurer le temps d’inférence. Question à poser à un utilisateur potentiel : « Quel est le principal frein à l’adoption d’un outil d’optimisation IA dans votre pipeline actuel ? »",
+      "assessment": "Score 7 reflète la maturité du toolkit (documentation, exemples, licence claire) et son adéquation avec le profil (expert Python, besoin d’outils IA rapides). Fit_score 5 par défaut faute d’indications de région ou de contrainte budgétaire. Les preuves proviennent des extraits README et pyproject.toml [S1][S2]; le reste reste non établi dans les extraits.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "1db89610296cbf829f12fb44da2d974f351ecc4c",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/1db89610296cbf829f12fb44da2d974f351ecc4c/README.md",
+            "excerpt": " \n \n\n \nOpen-source software toolkit for optimizing and deploying deep learning models.\n \n\n \n   Documentation   •   Blog   •   Key Features   •   Tutorials   •   Integrations   •   Benchmarks   •   Generative AI  \n \n\n[ ](https://badge.fury.io/py/openvino)\n[ ](https://www.npmjs.com/package/openvino-node)\n[ ](https://anaconda.org/conda-forge/openvino)\n[ ](https://formulae.brew.sh/formula/openvino)\n\n[ ](https://pepy.tech/project/openvino)\n\n## Installation\n\n[Get your preferred distribution of OpenVINO](https://docs.openvino.ai/2026/get-started/install-openvino.html) or use this command for quick installation:\n\n```sh\npip install -U openvino\n```\n\n\n\n### Verify Installation\n\nAfter installation, you can verify OpenVINO is installed correctly by running:\n\n```python\nimport openvino as ov\nprint(ov.__version__)\n```\n\nCheck [system requirements](https://docs.openvino.ai/2026/about-openvino/release-notes-openvino/system-requirements.html) and [supported devices](https://docs.openvino.ai/2026/documentation/compatibility-and-support/supported-devices.html) for detailed information.\n\n\n\n## Tutorials and Examples\n\n[OpenVINO Quickstart example](https://docs.openvino.ai/2026/get-started.html) will walk you through the basics of deploying your first model.\n\nLearn how to optimize and deploy popular models with the [OpenVINO Notebooks](https://github.com/openvinotoolkit/openvino_notebooks) 📚:\n- [Create an LLM-powered Chatbot using OpenVINO](https://github.com/openvinotoolkit/openvino_notebooks/blob/latest/notebooks/llm-chatbot/llm-chatbot-generate-api.ipynb)\n- [YOLOv11 Optimization](https://github.com/openvinotoolkit/openvino_notebooks/blob/latest/notebooks/yolov11-optimization/yolov11-object-detection.ipynb)\n- [Text-to-Image G\n\n# load PyTorch model into memory\nmodel = torch.hub.load(\"pytorch/vision\", \"shufflenet_v2_x1_0\", weights=\"DEFAULT\")\n\n\n\n# convert the model into OpenVINO model\nexample = torch.randn(1, 3, 224, 224)\nov_model = ov.convert_model(model, example_input=(example,))\n\n\n\n# compile the model for CPU device\ncore = ov.Core()\ncompiled_model = core.compile_model(ov_model, 'CPU')\n\n\n\n# infer the model on random data\noutput = compiled_model({0: example.numpy()})\n```\n\n*"
+          },
+          {
+            "id": "S2",
+            "path": "pyproject.toml",
+            "kind": "dépendances",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/1db89610296cbf829f12fb44da2d974f351ecc4c/pyproject.toml",
+            "excerpt": "[project]\nname = \"openvino\"\ndynamic = [\"version\", \"entry-points\", \"scripts\"]\ndescription = \"OpenVINO(TM) Runtime\"\nreadme = {file = \"README.md\", content-type=\"text/markdown\"}\nlicense = \"Apache-2.0\"\nauthors = [\n    { name = \"OpenVINO Developers\", email = \"openvino@intel.com\" },\n]\nclassifiers = [\n    \"Programming Language :: Python :: 3.11\",\n    \"Programming Language :: Python :: 3.12\",\n    \"Programming Language :: Python :: 3.13\",\n    \"Programming Language :: Python :: 3.14\",\n    \"Programming Language :: Python :: 3.15\",\n]\nrequires-python = \">=3.11\"\n\ndependencies = [\n    \"numpy>=1.16.6,<2.6.0\",\n"
+          },
+          {
+            "id": "S3",
+            "path": "src/bindings/python/docs/examples/openvino/__init__.py",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/1db89610296cbf829f12fb44da2d974f351ecc4c/src/bindings/python/docs/examples/openvino/__init__.py",
+            "excerpt": "# -*- coding: utf-8 -*-\n# Copyright (C) 2018-2026 Intel Corporation\n# SPDX-License-Identifier: Apache-2.0\n\n__path__ = __import__(\"pkgutil\").extend_path(__path__, __name__)  # type: ignore # mypy issue #1422\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "OpenVINO™ est une boîte à outils open‑source permettant d’optimiser des modèles de deep learning et de les exécuter sur divers matériels. Elle cible les développeurs IA qui souhaitent réduire le temps d’inférence et le coût matériel.",
+      "business_idea": "1. Service d’optimisation IA en ligne : cible les PME qui souhaitent héberger leurs modèles sans expertise hardware, produit = interface web qui accepte un fichier modèle, renvoie un package OpenVINO prêt à déployer. Différence : ajoute une couche SaaS d’automatisation au toolkit brut. 2. Extension VS Code pour le déploiement OpenVINO : cible les développeurs individuels, produit = plugin qui génère le code de conversion et compile le modèle directement depuis l’IDE, simplifiant le workflow décrit dans le README [S1]."
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 78656,
+      "forks": 5469,
+      "gained": "759 stars today",
+      "gained_n": 759,
+      "lang_color": "#e34c26",
+      "category": "outil de génération de diagrammes (plugin/agent skill)",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Diagram‑Design génère un fichier HTML + SVG contenant un diagramme éditorial à partir d’une description textuelle. Il cible les développeurs qui utilisent des agents de code (Claude, Copilot, Cursor…) et résout le besoin de créer rapidement des schémas sans éditeur graphique.",
+      "workflow": "Entrée : texte décrivant le diagramme → traitement : l’agent skill interprète le texte, calcule la disposition sur une grille 4 px et produit du SVG → résultat : fichier HTML autonome contenant le SVG exportable (voir comparaison avec Mermaid/PlantUML dans [S1]). Limite : le style est fixe et l’édition post‑génération nécessite de modifier le SVG manuellement (non établi dans les extraits).",
+      "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Documenter l’architecture d’un micro‑service en une page de README ; Résultat : Diagramme HTML + SVG intégré au README, généré en quelques secondes via la commande npx\n• Utilisateur : Agence de design produit ; Tâche : Fournir à un client un diagramme de flux brandé sans recourir à un éditeur visuel ; Résultat : Livraison d’un fichier HTML unique respectant la charte graphique, modifiable uniquement via le texte d’origine",
+      "products": "• Cible : PME souhaitant automatiser leurs documentations techniques ; Produit : Service SaaS qui expose Diagram‑Design via une API REST (upload texte, download HTML) ; difference : Supprime la dépendance à l’environnement d’exécution d’un agent et propose un tarif à l’usage\n• Cible : Freelance créateur de contenus éducatifs ; Produit : Extension VS Code qui intègre le skill et génère le diagramme directement dans l’éditeur ; difference : Offre une expérience inline, sans besoin de ligne de commande ni de CI",
+      "monetization": "Acheteur : PME ou freelance qui intègre le diagramme dans leurs livrables ; raison : gain de temps et cohérence visuelle ; unité facturée : diagramme généré (pay‑per‑use) ou abonnement mensuel pour accès API ; fourchette de prix hypothétique : 0 € – 5 € par diagramme ou 15 €–30 € /mois selon volume, justifiée par le coût de développement d’une API et l’hébergement statique.",
+      "build_plan": "Périmètre : wrapper API autour du skill existant, stockage S3 des fichiers HTML, authentification JWT. Brique réutilisée : logique de génération du skill (source [S1]). Travail à ajouter : endpoint HTTP, gestion des quotas, UI simple. Exclusions : création d’un éditeur graphique complet. Dépendances : @anthropic-ai/claude-code (voir [S2]), serveur Node.js, SDK cloud. Coût estimé : 10 h de développement + 5 h de tests, hébergement < 10 €/mois. Délai : 2‑3 semaines (conditionnel à la disponibilité d’une clé d’API Claude).",
+      "limitations": "Contraintes établies : style unique, besoin d’une clé d’API Claude, licence non vérifiée (non établi dans les extraits). Inconnues : compatibilité avec d’autres agents, support multilingue, coûts de licence éventuels.",
+      "next_step": "Réaliser un prototype d’API qui accepte un texte et renvoie le HTML, puis interroger un développeur SaaS sur la valeur perçue d’un tel service.",
+      "assessment": "Score 7 reflète la disponibilité d’un skill fonctionnel et d’une architecture simple, mais l’absence de licence claire et de données de marché réduit la certitude. Le fit_score reste neutre (5) car le profil ne précise pas de contrainte sectorielle stricte. Les preuves proviennent de S1 et S2 ; le reste repose sur des hypothèses raisonnables.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/README.md",
+            "excerpt": " \n\n \n   \n     \n     \n   \n \n\n**An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop.**\n\n[ ](https://github.com/cathrynlavery/diagram-design/stargazers)\n[ ](https://skills.sh/cathrynlavery/diagram-design/diagram-design)\n[ ](https://github.com/cathrynlavery/diagram-design/actions/workflows/ci.yml)\n[ ](CHANGELOG.md)\n[ ](LICENSE)\n\n   \n\n**[Website](https://diagramdesign.d\n\n## Install\n\nWorks with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:\n\n```bash\nnpx skills add cathrynlavery/diagram-design\n```\n\nIn Claude Code, the plugin marketplace gets you updates and the slash commands:\n\n```text\n/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design\n```\n\nOfficial builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. [PRIVACY.md](PRIVACY.md) lists what the skill sends over the n\n\n## How it compares\n\n| | Mermaid / PlantUML | draw.io / Excalidraw | Diagram Design |\n|---|---|---|---|\n| You make it by | Writing text | Dragging shapes by hand | Describing it to your agent |\n| Layout | Automatic | Manual | Placed by the agent on a 4px grid, with CI checks for overlaps and clipping |\n| Look | The renderer's theme | Whatever you draw | One opinionated editorial style, matched to your brand |\n| Output | Text that renders on GitHub | An editable `.drawio` or `.excalidraw` file | One HTML file with inline SVG, exportable to SVG or PNG |\n| Change it later | Edit the text | Edit the canvas | Ask the agent again, or edit the SVG |\n\n\n## Quickstart\n\n```bash\n\n\n## Architecture\n\nProgressive disclosure. `SKILL.md` routes behavior first when needed, then layout. Semantic, type, and animation references load only when relevant.\n\n```\ndiagram-design/\n├── .agents/plugins/marketplace.json  # Codex marketplace catalog\n├── .claude-plugin/                   # Claude marketplace + plugin manifest\n├── .codex-plugin/                    # Codex plugin manifest\n├──"
+          },
+          {
+            "id": "S2",
+            "path": ".github/ci/node/package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/.github/ci/node/package.json",
+            "excerpt": "{\n  \"name\": \"diagram-design-ci\",\n  \"private\": true,\n  \"devDependencies\": {\n    \"@anthropic-ai/claude-code\": \"2.1.229\"\n  }\n}\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Diagram‑Design génère un fichier HTML + SVG contenant un diagramme éditorial à partir d’une description textuelle. Il cible les développeurs qui utilisent des agents de code (Claude, Copilot, Cursor…) et résout le besoin de créer rapidement des schémas sans éditeur graphique.",
+      "business_idea": "• Cible : PME souhaitant automatiser leurs documentations techniques ; Produit : Service SaaS qui expose Diagram‑Design via une API REST (upload texte, download HTML) ; difference : Supprime la dépendance à l’environnement d’exécution d’un agent et propose un tarif à l’usage\n• Cible : Freelance créateur de contenus éducatifs ; Produit : Extension VS Code qui intègre le skill et génère le diagramme directement dans l’éditeur ; difference : Offre une expérience inline, sans besoin de ligne de commande ni de CI"
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 80307,
+      "forks": 7399,
+      "gained": "689 stars today",
+      "gained_n": 689,
+      "lang_color": "#3572A5",
+      "category": "Agentic search tool / bibliothèque Python",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Un agent de recherche sociale qui interroge Reddit, X, YouTube, TikTok, Hacker News et d’autres sources en quelques secondes. Destiné aux développeurs ou marketeurs qui ont besoin d’un aperçu rapide d’un sujet ou d’une veille concurrentielle.",
+      "workflow": "Entrée : texte de requête (ex. « Kanye West ») → Le plugin lance des requêtes parallèles vers les API publiques ou scrapes les pages des sources listées → Les résultats sont agrégés, pondérés par engagement et pertinence, puis renvoyés sous forme JSON. Limite : dépend des quotas d’API publiques et de la disponibilité des sites, aucune garantie de fraîcheur absolue. [S1]",
+      "use_cases": "1. Analyste marketing : saisit le nom d’un concurrent, reçoit les mentions récentes, les hashtags et les scores d’engagement pour préparer un rapport de veille. 2. Développeur SaaS : intègre le skill dans un chatbot interne afin de fournir aux équipes produit des résumés quotidiens des tendances du secteur.",
+      "products": "1. Tableau de bord SaaS de veille : cible les PME et agences, propose une UI où chaque requête crée un widget visualisant les scores d’engagement. Différence : ajoute visualisation graphique et stockage historique. 2. Extension VS Code : cible les développeurs, expose une commande qui insère directement les résultats JSON dans le code ou la documentation. Différence : fonction hors‑ligne partielle grâce au CLI Rust fourni.",
+      "monetization": "Acheteur : PME ou agence qui paie pour un abonnement mensuel afin d’obtenir un quota de requêtes illimitées et un tableau de bord dédié. Raison de payer : gain de temps sur la veille et accès à des scores d’engagement normalisés. Unité facturée : abonnement mensuel par équipe (5 à 20 utilisateurs). Hypothèse de prix : 30 € / mois (coût serveur estimé à 5 € / mois, marge de 25 €).",
+      "build_plan": "Périmètre limité : UI tableau de bord + API de facturation. Brique réutilisée : le skill Python existant et le CLI Rust comme worker ([S3]). Travail à ajouter : interface React, gestion des comptes (Supabase), facturation Stripe. Exclusions : création de nouvelles sources de données. Dépendances : FastAPI, Supabase, Stripe, Docker. Coût estimé : 120 h de développement (≈ 3 semaines à 40 h/semaine).",
+      "limitations": "Sources publiques limitées par leurs propres politiques d’accès ; aucune garantie de conformité RGPD car les données sont récupérées sans consentement explicite ([S1] indique uniquement la méthode de recherche). Licence du dépôt non vérifiée, il faut confirmer avant toute redistribution. Maintenance requise pour suivre les changements d’API des plateformes.",
+      "next_step": "Réaliser un test technique : appeler le skill avec une requête simple (ex. « OpenAI ») et mesurer le temps de réponse et la structure du JSON. Question à poser à un potentiel utilisateur : « Quel niveau de détail et quels indicateurs (engagement, fraîcheur) vous sont indispensables pour votre veille ? »",
+      "assessment": "Score 7 reflète la pertinence du concept pour la veille B2B et la disponibilité d’un code fonctionnel. Fit_score 5 par défaut car le profil ne précise pas de secteur cible précis au-delà des priorités générales. Le manque de preuve de licence et de conformité RGPD diminue la viabilité commerciale.",
+      "evidence_ids": [
+        "S1",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/README.md",
+            "excerpt": "\n\n## Install\n\n| Surface | Install | Updates |\n|---------|---------|---------|\n| **Claude Code** (recommended) | `/plugin marketplace add mvanhorn/last30days-skill` | Auto via marketplace, or `claude plugin update last30days@last30days-skill` |\n| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` then `grok plugin install last30days` | `grok plugin update last30days` |\n| **Grok Bot** | [Add it from the Grok Bot marketplace](https://x.ai/bot/marketplace/bots/last30days) | Managed by the marketplace |\n| **Codex, Cursor, Copilot, Gemini CLI, or any of 50+ [Agent Skills](https://agentskills.io) hosts** | `npx skills a\n\n## Showcase: community research feeds\n\nPublished a recurring AI update, market watch, or wonderfully narrow obsession with last30days? Share the public library URL—or the Atom URL after hosting `feed.xml` on a static host—in [the community showcase thread](https://github.com/mvanhorn/last30days-skill/issues/532). Community feeds will be linked here as their owners submit them; the thread is the collection point in the meantime.\n\n\n\n## How it works\n\n1. **You type a topic.** Person, company, product, technology, \"X vs Y.\" Anything.\n2. **The agent resolves who matters.** Finds X handles (including founders), GitHub repos, subreddits, TikTok hashtags, YouTube channels. For \"Kanye West\" it knows r/hiphopheads, @kanyewest, and \"bully review\" on YouTube. For \"OpenClaw\" it resolves openclaw/openclaw on GitHub and fetches live star counts.\n3. **All sources searched in parallel.** Multi-query expansion. Results scored by engagement, releva"
+          },
+          {
+            "id": "S2",
+            "path": "mcp/go.mod",
+            "kind": "dépendances",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/mcp/go.mod",
+            "excerpt": "module github.com/mvanhorn/last30days-skill/mcp\n\ngo 1.25.5\n\nrequire (\n\tgithub.com/mark3labs/mcp-go v1.6.0\n\tgopkg.in/yaml.v3 v3.0.1\n)\n\nrequire (\n\tgithub.com/google/jsonschema-go v0.4.2 // indirect\n\tgithub.com/google/uuid v1.6.0 // indirect\n\tgithub.com/santhosh-tekuri/jsonschema/v6 v6.0.2 // indirect\n\tgithub.com/spf13/cast v1.7.1 // indirect\n\tgithub.com/yosida95/uritemplate/v3 v3.0.2 // indirect\n\tgolang.org/x/text v0.39.0 // indirect\n)\n"
+          },
+          {
+            "id": "S3",
+            "path": "rust/crates/last30days-cli/src/main.rs",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/rust/crates/last30days-cli/src/main.rs",
+            "excerpt": "//! Standalone native accelerator CLI and JSON-RPC stdio worker for `last30days-skill`.\n\nuse std::env;\nuse std::io::{self, BufRead, BufWriter, Write};\n\nuse anyhow::{Context, Result};\nuse last30days_core::cluster::{ClusterCandidate, ClusterOutput, ClusterPlan, cluster_candidates};\nuse last30days_core::dedupe::{DedupeEntry, dedupe_kept_indices, hybrid_similarity};\nuse last30days_core::entity::{entity_overlap, extract_text_entities};\nuse last30days_core::markdown::{\n    MarkdownBatchItem, MarkdownBatchResult, MarkdownFileRequest, MarkdownScanOutcome,\n    has_private_corpus, is_unbounded_private_brief, public_markdown, sanitize_markdown_batch,\n    scan_markdown_files_batch,\n};\nuse last30days_core::relevance::{PreparedQuery, token_overlap_relevance};\nuse last30days_core::signals::{AnnotatedSignal, FreshnessMode, SignalItem, annotate_stream};\nuse serde::{Deserialize, Serialize};\n\nconst PROTOCOL_VERSION: u32 = 1;\n\n#[derive(Debug, Deserialize)]\n#[serde(tag = \"op\", rename_all = \"snake_case\")]\ne"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Un agent de recherche sociale qui interroge Reddit, X, YouTube, TikTok, Hacker News et d’autres sources en quelques secondes. Destiné aux développeurs ou marketeurs qui ont besoin d’un aperçu rapide d’un sujet ou d’une veille concurrentielle.",
+      "business_idea": "1. Tableau de bord SaaS de veille : cible les PME et agences, propose une UI où chaque requête crée un widget visualisant les scores d’engagement. Différence : ajoute visualisation graphique et stockage historique. 2. Extension VS Code : cible les développeurs, expose une commande qui insère directement les résultats JSON dans le code ou la documentation. Différence : fonction hors‑ligne partielle grâce au CLI Rust fourni."
+    }
+  ]
+}
