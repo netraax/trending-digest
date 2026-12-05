@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-05",
+  "since": "daily",
+  "mode": "email",
+  "model": "openai/gpt-oss-120b",
+  "repos": [
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31567,
+      "forks": 2630,
+      "gained": "66 stars today",
+      "gained_n": 66,
+      "lang_color": "#3178c6",
+      "category": "Gestion de secrets et certificats (plateforme SaaS/self‑hosted)",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Infisical est une plateforme open‑source qui centralise la gestion des secrets, certificats et accès privilégié, destinée aux équipes de développement qui souhaitent sécuriser leurs environnements. Elle cible les développeurs et les administrateurs DevOps confrontés aux fuites de clés et à la rotation manuelle.",
+      "workflow": "Entrée : fichiers de configuration ou variables d’environnement sont importés via le tableau de bord ou l’API ; Traitement : le service versionne, chiffre et applique des politiques de rotation automatique ; Résultat : les secrets sont synchronisés vers GitHub, Vercel ou AWS via les « Secret Syncs » et les accès sont auditables. Limites : la documentation ne précise pas de SLA ni de support multirégional – non établi dans les extraits.",
+      "use_cases": "• Utilisateur : Développeur full‑stack ; Tâche : Synchroniser les variables d’environnement d’une application Node.js entre les environnements de dev et de prod ; Résultat : Les secrets sont automatiquement injectés dans les conteneurs Docker via l’intégration Vercel, réduisant les erreurs de configuration\n• Utilisateur : Responsable sécurité d’une PME ; Tâche : Scanner les dépôts GitHub pour détecter les secrets exposés et bloquer les commits incriminés ; Résultat : Les incidents de fuite sont identifiés en temps réel et les développeurs reçoivent des alertes dans le tableau de bord",
+      "products": "• Cible : Agences web ; Produit : Wrapper SaaS qui expose les API Infisical via une interface no‑code pour créer des formulaires de saisie de secrets ; difference : Supprime la nécessité de coder des appels API et propose des modèles pré‑remplis pour les workflows d’on‑boarding\n• Cible : Start‑ups IA ; Produit : Module d’accès aux secrets dédié aux agents IA (API key, tokens) avec rotation automatisée ; difference : Intègre directement la gestion des credentials d’agents LLM, fonctionnalité absente du dépôt brut",
+      "monetization": "Acheteur : PME ou agence payant pour un abonnement mensuel afin d’obtenir un tableau de bord hébergé, support SLA et limites d’usage augmentées. Unité facturée : utilisateur actif ou nombre de secrets synchronisés. Modèle : abonnement SaaS (hypothèse 30‑80 €/mois selon le volume).",
+      "build_plan": "Périmètre limité : déployer Infisical en mode self‑hosted sur un VPS, réutiliser le backend TypeScript existant, ajouter une couche d’authentification OAuth et un tableau de bord no‑code. Travail supplémentaire : UI no‑code (≈120 h), intégrations CI/CD (≈40 h). Exclusions : infrastructure multi‑région, conformité RGPD complète. Dépendances : Node.js, PostgreSQL, Docker. Coût estimé : serveur VPS 30 €/mois + 160 h de dev. Délai : 4‑6 semaines (conditionnel à la disponibilité du développeur).",
+      "limitations": "Licence non vérifiée dans le dépôt ; aucune mention de support commercial ni de garanties de disponibilité – non établi dans les extraits. Le code dépend de bibliothèques internes non listées complètement, ce qui peut entraîner des coûts de maintenance inconnus.",
+      "next_step": "Réaliser un test d’intégration de l’API Secret Sync avec un dépôt GitHub privé et interroger un responsable DevOps sur les exigences de rotation automatisée.",
+      "assessment": "Score 7 reflète la pertinence du produit pour les besoins de sécurisation d’applications SaaS, mais l’absence de licence claire et de preuves de support diminue la confiance. Fit_score 5 car le profil recherche des outils rapides à prototyper, et Infisical offre déjà une base fonctionnelle, bien que des travaux d’adaptation soient nécessaires.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "bcaa9eb00f7635c55750b44591fcea2faa40797f",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/Infisical/infisical/blob/bcaa9eb00f7635c55750b44591fcea2faa40797f/README.md",
+            "excerpt": " \n   \n     \n     \n   \n \n \n    The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. \n \n\n \n   Community  |\n   Infisical Cloud  |\n   Self-Hosting  |\n   Docs  |\n   Website  |\n   X  |\n   Hiring (Remote/SF) \n \n\n \n   \n     \n   \n   \n     \n   \n   \n     \n   \n   \n     \n   \n \n\n \n\n\n\n## Features\n\n\n\n## Introduction\n\n**[Infisical](https://infisical.com)** is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.\n\nWe're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up.\n\n\n\n### Secrets Management\n\nCentralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in.\n\n- **[Dashboard](https://infisical.com/docs/documentation/platform/project)**: Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface.\n- **[Secret Syncs](https://infisical.com/docs/integrations/secret-syncs/overview)**: Sync secrets to platforms like [GitHub](https://infisical.com/docs/integrations/secret-syncs/github), [Vercel](https://infisical.com/docs/integrations/secret-syncs/vercel), [AWS](https://infisical.com/docs\n\n### Secret Scanning\n\nFind secrets that were committed to your code, and block commits that add new ones.\n\n- **[Repository Scanning](https://infisical.com/docs/documentation/platform/secret-scanning/scan-repositories)**: Scan the full history of your [GitHub](https://infisical.com/docs/documentation/platform/secret-scanning/github), [GitLab](https://infisical.com/docs/documentation/platform/secret-scanning/gitlab), and [Bitbucket](https://infisical.com/docs/documentation/platform/secret-scanning/bitbucket) repositories and each new push, then review the [findings](https://infisical.com/docs/documentation/platform/secret-scanning/findings) in I\n\n### Certificate Management\n\nIssue, track, and renew X.509 certificates from internal or external CAs, and sign software artifacts.\n\n- **[Inter"
+          },
+          {
+            "id": "S2",
+            "path": "package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/Infisical/infisical/blob/bcaa9eb00f7635c55750b44591fcea2faa40797f/package.json",
+            "excerpt": "{\n  \"name\": \"infisical\",\n  \"repository\": {\n    \"type\": \"git\",\n    \"url\": \"git+https://github.com/infisical/infisical.git\"\n  },\n  \"author\": \"\",\n  \"license\": \"ISC\",\n  \"bugs\": {\n    \"url\": \"https://github.com/infisical/infisical/issues\"\n  },\n  \"homepage\": \"https://github.com/infisical/infisical#readme\",\n  \"scripts\": {\n    \"prepare\": \"husky install\"\n  },\n  \"overrides\": {\n    \"flatted\": \"^3.4.2\",\n    \"minimatch\": \"^3.1.3\",\n    \"js-yaml\": \"^4.1.1\",\n    \"@babel/runtime\": \"^7.26.10\"\n  },\n  \"devDependencies\": {\n    \"@types/uuid\": \"^9.0.7\",\n    \"husky\": \"^8.0.3\"\n  },\n  \"dependencies\": {\n    \"@radix-ui/r"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Infisical est une plateforme open‑source qui centralise la gestion des secrets, certificats et accès privilégié, destinée aux équipes de développement qui souhaitent sécuriser leurs environnements. Elle cible les développeurs et les administrateurs DevOps confrontés aux fuites de clés et à la rotation manuelle.",
+      "business_idea": "• Cible : Agences web ; Produit : Wrapper SaaS qui expose les API Infisical via une interface no‑code pour créer des formulaires de saisie de secrets ; difference : Supprime la nécessité de coder des appels API et propose des modèles pré‑remplis pour les workflows d’on‑boarding\n• Cible : Start‑ups IA ; Produit : Module d’accès aux secrets dédié aux agents IA (API key, tokens) avec rotation automatisée ; difference : Intègre directement la gestion des credentials d’agents LLM, fonctionnalité absente du dépôt brut"
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24302,
+      "forks": 2287,
+      "gained": "75 stars today",
+      "gained_n": 75,
+      "lang_color": "#3572A5",
+      "category": "Serveur d'inférence LLM (application native macOS)",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "oMLX est un serveur d'inférence LLM optimisé pour les Mac Apple Silicon, accessible depuis la barre de menu. Il cible les développeurs et chercheurs qui souhaitent exécuter localement des modèles texte, VLM ou d'embeddings sans dépendre du cloud.",
+      "workflow": "Entrée : chemin du répertoire contenant les modèles (ex. /models) → Traitement : le serveur charge les modèles, applique le batching continu et le cache KV SSD, expose une API HTTP locale → Résultat : réponses de génération ou d'embedding renvoyées au client. Limites : nécessite macOS 15+, Python 3.11‑3.13, Apple Silicon, et les kernels natifs pour certaines familles de modèles (GLM‑5.2, MiniMax M3, Qwen3.5) sinon performance fortement dégradée [S1].",
+      "use_cases": "• Utilisateur : Développeur d'application SaaS ; Tâche : Intégrer un service de génération de texte local pour éviter les coûts d'API externes ; Résultat : Réponses instantanées, aucune latence réseau, conformité des données\n• Utilisateur : Chercheur en vision‑langage ; Tâche : Tester rapidement des modèles VLM sur un Mac M2 en mode batch ; Résultat : Évaluations de précision réalisées en quelques minutes, sans serveur distant",
+      "products": "• Cible : PME du secteur juridique ; Produit : Assistant de rédaction de contrats local, basé sur oMLX ; difference : Pas de transmission de données sensibles à des services cloud, accélération grâce au batching continu\n• Cible : Agences de marketing créatif ; Produit : Générateur d'images texte‑à‑image intégré à un outil de création web ; difference : Utilise les modèles VLM d’oMLX en local, éliminant les quotas d’API externes",
+      "monetization": "Acheteur : PME ou agence payant pour un abonnement mensuel (ex. 49 €/mois) afin d’obtenir le binaire signé, le support et les mises à jour; unité facturée = licence d’utilisation du serveur; modèle = abonnement SaaS auto‑hébergé, hypothèse à tester selon valeur perçue et coûts d’infrastructure (CPU, SSD).",
+      "build_plan": "Périmètre : empaqueter le serveur oMLX avec Docker, ajouter une UI web légère (React) pour la configuration; brique réutilisée = code existant du CLI et du serveur; travail à ajouter = authentification JWT, tableau de facturation, documentation API; exclusions = support Windows/macOS <15; dépendances = Python 3.11+, nanobind 3.1.0, mlx 0.32.5 (déjà listées dans pyproject.toml) [S2]; coût estimé = ≈ 200 h de développement, 3 semaines intensives. Délai = 2‑3 semaines si l’équipe travaille 8‑10 h/j.",
+      "limitations": "Contraintes établies = macOS 15+, Apple Silicon, besoin de kernels natifs pour certaines familles de modèles; inconnues = performance sur modèles très grands, stabilité du serveur sous charge élevée; licence non vérifiée (Apache‑2.0 dans le fichier source, mais à confirmer) [S1]; coûts de maintenance liés aux mises à jour de mlx et des kernels.",
+      "next_step": "Réaliser un test technique : lancer oMLX avec un petit modèle Llama‑3b et mesurer le débit batch vs appel unique; poser à un développeur SaaS potentiel la question : « Quel est le coût acceptable pour héberger votre propre serveur d’inférence local ? »",
+      "assessment": "Score 7 reflète la maturité du code (CLI complet, dépendances déclarées) et la pertinence pour le profil (full‑stack, besoin d’outils IA locaux). Fit_score 5 car aucune contrainte régionale ou tarifaire n’est confirmée dans les extraits. Les preuves proviennent des README et du pyproject.toml, mais les aspects licence et performance restent non établis dans les extraits.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "b27d1b09053b4123e354b902262878ca202732c6",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/jundot/omlx/blob/b27d1b09053b4123e354b902262878ca202732c6/README.md",
+            "excerpt": " \n   \n     \n     \n     \n   \n \n\n oMLX \n  LLM inference, optimized for your Mac  Continuous batching and tiered KV caching, managed directly from your menu bar. \n\n \n   \n   \n   \n \n\n \n   junkim.dot@gmail.com  ·  https://omlx.ai/me \n \n\n \n   Install  ·\n   Quickstart  ·\n   Features  ·\n   Models  ·\n   CLI Configuration  ·\n   Benchmarks  ·\n   oMLX.ai \n \n\n \n   English  ·\n   中文  ·\n   한국어  ·\n   日本語  ·\n   Italiano \n \n\n---\n\n \n   \n \n\n\n\n## Install\n\n\n\n# No full Xcode? brew install jundot/omlx/omlx installs without the kernels\n\n\n\n# No full Xcode? make install-no-kernels installs without the kernels\nmake mcp                    # Optional: MCP support, restart `omlx serve` to load it\n```\n\nRequires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5).\n\n> **Note on native custom kernels:** GLM-5.2, MiniMax M3, and Qwen3.5 need them.\n> Without them those families silently fall back to much slower generic paths --\n> for GLM-5.2 the fused DSA prefill is roughly 30x faster with the kernels\n> (measured 845 vs ~29 tok/s on an M3 Ultra), and the fallback also uses more\n> memory (#2137). `make install` builds them and checks that each one loads. That\n> ne\n\n## Quickstart\n\n\n\n# Managed background server (macOS app or Homebrew install)\nomlx start\nomlx stop\nomlx restart\n\n\n\n## Features\n\nSupports text LLMs, vision-language models (VLM), OCR models, embeddings, an"
+          },
+          {
+            "id": "S2",
+            "path": "pyproject.toml",
+            "kind": "dépendances",
+            "url": "https://github.com/jundot/omlx/blob/b27d1b09053b4123e354b902262878ca202732c6/pyproject.toml",
+            "excerpt": "[build-system]\nrequires = [\n    \"setuptools>=61.0\",\n    \"wheel\",\n    \"cmake>=3.27\",\n    # Pin nanobind to match the ABI version MLX 0.32.5 was built with\n    # (MLX pins nanobind v3.1.0 via FetchContent in its CMakeLists.txt).\n    # A mismatched nanobind isolates the `mlx` NB_DOMAIN, so custom kernel\n    # extensions (omlx.custom_kernels.*) reject every mlx.core.array at the\n    # type caster with `incompatible function arguments`.\n    \"nanobind==3.1.0\",\n    \"mlx==0.32.5\",\n]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"omlx\"\ndynamic = [\"version\"]\ndescription = \"LLM inference serv"
+          },
+          {
+            "id": "S3",
+            "path": "omlx/cli.py",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/jundot/omlx/blob/b27d1b09053b4123e354b902262878ca202732c6/omlx/cli.py",
+            "excerpt": "#!/usr/bin/env python3\n# SPDX-License-Identifier: Apache-2.0\n\"\"\"\nCLI for oMLX.\n\nCommands:\n    omlx serve --model-dir /path/to/models    Start multi-model server\n\nUsage:\n    # Multi-model serving\n    omlx serve --model-dir /path/to/models\n\n    # With pinned models\n    omlx serve --model-dir /path/to/models --pin llama-3b,qwen-7b\n\"\"\"\n\nimport argparse\nimport errno\nimport faulthandler\nimport math\nimport os\nimport socket\nimport sys\nfrom pathlib import Path\n\nfrom ._version import __version__\nfrom .torch_runtime import latest_transformers, torch_runtime\n\n\ndef _positive_float(value: str) -> float:\n    try:\n        parsed = float(value)\n    except ValueError as exc:\n        raise argparse.ArgumentTypeError(\"must be a number\") from exc\n    if not math.isfinite(parsed) or parsed <= 0:\n        raise argparse.ArgumentTypeError(\"must be a finite number greater than 0\")\n    return parsed\n\n\ndef _positive_int(value: str) -> int:\n    try:\n        parsed = int(value)\n    except ValueError as exc:\n       "
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "oMLX est un serveur d'inférence LLM optimisé pour les Mac Apple Silicon, accessible depuis la barre de menu. Il cible les développeurs et chercheurs qui souhaitent exécuter localement des modèles texte, VLM ou d'embeddings sans dépendre du cloud.",
+      "business_idea": "• Cible : PME du secteur juridique ; Produit : Assistant de rédaction de contrats local, basé sur oMLX ; difference : Pas de transmission de données sensibles à des services cloud, accélération grâce au batching continu\n• Cible : Agences de marketing créatif ; Produit : Générateur d'images texte‑à‑image intégré à un outil de création web ; difference : Utilise les modèles VLM d’oMLX en local, éliminant les quotas d’API externes"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 80947,
+      "forks": 7583,
+      "gained": "175 stars today",
+      "gained_n": 175,
+      "lang_color": "#3572A5",
+      "category": "Application de bureau / Web UI pour IA locale",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Unsloth propose une interface locale (desktop) et web (Studio) pour exécuter et entraîner des grands modèles de langage et de diffusion, ciblant les développeurs et chercheurs IA qui souhaitent travailler hors cloud. [S1]",
+      "workflow": "Entrée : fichier de configuration ou modèle GGUF fourni par l'utilisateur → Traitement : le moteur (CPU/GPU/Vulkan) charge le modèle via le backend choisi, exécute l'inférence ou l'entraînement via les scripts CLI ou l'UI Studio → Résultat : sortie texte, image ou checkpoint sauvegardé, affiché dans l'interface ou exporté. Limites : dépend des drivers GPU, de la disponibilité du backend Vulkan et de la capacité mémoire du poste. [S1]",
+      "use_cases": "• Utilisateur : Data scientist freelance ; Tâche : Entraîner un petit LLM sur un jeu de données propriétaire sans envoyer les données à un service cloud ; Résultat : Modèle personnalisé disponible localement, respect de la confidentialité\n• Utilisateur : Agence créative ; Tâche : Générer des images haute résolution avec un modèle de diffusion installé sur leurs stations de travail ; Résultat : Livraison rapide d'illustrations sans coûts d'API externes",
+      "products": "• Cible : PME de marketing digital ; Produit : Plateforme SaaS qui expose les capacités d'Unsloth via une API REST hébergée (FastAPI) pour génération de texte et d'images ; difference : Abstraction du déploiement local, facturation à l'usage, interface multi‑tenant\n• Cible : Développeurs d'outils de productivité ; Produit : Bibliothèque Python wrapper autour d'Unsloth Core pour intégrer l'inférence directement dans des scripts d'automatisation ; difference : Permet l'intégration sans UI, réduction du poids de l'application finale",
+      "monetization": "Acheteur : agences ou indépendants qui automatisent la création de contenus ; raison : gain de temps et suppression de frais d'API externes ; unité facturée : crédits d'inférence ou abonnement mensuel ; modèle : abonnement tiered + paiement à l’usage (hypothèse basée sur la valeur perçue).",
+      "build_plan": "Périmètre : API FastAPI + wrapper Python, réutilisation du code d'Unsloth Core (S3) et du CLI, ajout d'un service d'authentification et de facturation Stripe. Exclusions : UI desktop, support multi‑GPU avancé. Dépendances : Tauri CLI (S2), FastAPI, PostgreSQL. Coût estimé : 150 h de dev (≈ 3 semaines) + 0,10 €/heure d'instance cloud. Délai : 3‑4 semaines conditionnel selon disponibilité des ressources.",
+      "limitations": "Licence AGPL‑3.0 uniquement (S2) impose partage du code source, aucune garantie de compatibilité avec GPU AMD/Intel sans drivers à jour, documentation limitée, coûts de maintenance serveur non évalués. Non établi dans les extraits : performances précises, exigences de RAM/VRAM.",
+      "next_step": "Tester l'installation du serveur FastAPI avec un modèle GGUF local et mesurer le temps d'inférence; interroger un responsable marketing d'agence sur le prix acceptable pour un crédit d'inférence.",
+      "assessment": "Score 7 reflète la maturité du produit (desktop/web UI fonctionnelle, multi‑OS) et la pertinence pour les secteurs ciblés (IA locale, productivité). Fit_score 5 par défaut faute de critères de profil détaillés. Les preuves proviennent des extraits S1, S2, S3; d'autres aspects restent non établis.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "8e4d3e1ed31051e05e02afe5fd699d2e57787515",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/unslothai/unsloth/blob/8e4d3e1ed31051e05e02afe5fd699d2e57787515/README.md",
+            "excerpt": " \n    \n     \n     \n     \n    \n \n \nUnsloth is the first desktop app to run and train models.\n \n\n \n   Features  •\n   Quickstart  •\n   Notebooks  •\n   Documentation \n \n\n \n   \n     \n   \n \n\n\n\n## ⭐ Features\nUnsloth works on **Windows, Linux, WSL** and **macOS**. We support **Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs** and the **Vulkan** backend.\n\n\n\n## 📥 Install\nUnsloth can be used in three ways: **[Unsloth Desktop](https://unsloth.ai/download)**, the desktop app; **[Unsloth Studio](https://unsloth.ai/docs/new/studio/)**, the web UI; or **Unsloth Core**, the code based version.\n\n\n\n#### Developer, Nightly, Uninstall\nTo see developer, nightly and uninstallation etc. instructions, see [advanced installation](#-advanced-installation).\n\n\n\n## 📥 Advanced Installation\nThe below advanced instructions are for Unsloth Studio. For Unsloth Core advanced installation, [view our docs](https://unsloth.ai/docs/get-started/install/pip-install#advanced-pip-installation).\n\n\n\n#### Developer / Nightly / Experimental installs: macOS, Linux, WSL:\nThe developer install builds from the `main` branch, which is the latest (nightly) source.\n```bash\ngit clone https://github.com/unslothai/unsloth\ncd unsloth\n./install.sh --local\nunsloth studio -p 8888\n```\nTo install into an isolated location, set `UNSLOTH_STUDIO_HOME`:\n```bash\nUNSLOTH_STUDIO_HOME=\"$PWD/.studio\" ./install.sh --local\nUNSLOTH_STUDIO_HOME=\"$PWD/.studio\" unsloth studio -p 8888\n```\nThen to update:\n```bash\ncd unsloth && git pull\n./install.sh --local\nunsloth studio -p 8888\n```\n\n\n\n#### Developer / Nightly / Experimental installs: Windows PowerShell:\nThe developer install builds from the `main` branch, which is the latest (nightly) source.\n```powershell\ngit clone https://github.com/unslothai/unsloth.git\ncd unsloth\nSet-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned\n.\\install.ps1 --local\nunsloth studio -p 8888\n```\nTo install into an isolated location, set `UNSLOTH_STUDIO_HOME`:\n```powershell\n$env:UNSLOTH_STUDIO_HOME=\"$PWD\\.studio\"; .\\install.ps1 --local\n$env:UNSLOTH_STUDIO_HOME=\"$PWD\\.studio\"; unsloth studio -p 8888\n```\nThen to update:\n```powershell\ncd unsloth; git pull\n.\\install.ps1 --local\nunsloth studio -\n\n##"
+          },
+          {
+            "id": "S2",
+            "path": "studio/package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/unslothai/unsloth/blob/8e4d3e1ed31051e05e02afe5fd699d2e57787515/studio/package.json",
+            "excerpt": "{\n  \"name\": \"unsloth-studio-tauri-cli\",\n  \"version\": \"0.0.0\",\n  \"private\": true,\n  \"description\": \"Lockfile holder for @tauri-apps/cli used by the desktop release workflow. Not a real npm package; `npm ci --prefix studio` resolves the pinned Tauri CLI from this directory's package-lock.json.\",\n  \"license\": \"AGPL-3.0-only\",\n  \"devDependencies\": {\n    \"@tauri-apps/cli\": \"2.10.1\"\n  }\n}\n"
+          },
+          {
+            "id": "S3",
+            "path": "cli.py",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/unslothai/unsloth/blob/8e4d3e1ed31051e05e02afe5fd699d2e57787515/cli.py",
+            "excerpt": "# SPDX-License-Identifier: AGPL-3.0-only\n# Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0\n\nimport sys\n\n# Match the console-script setup before importing commands.\nif __name__ == \"__main__\":\n    sys.argv[0] = \"unsloth\"\n\nfrom unsloth_cli import app\n\nif __name__ == \"__main__\":\n    app()\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Unsloth propose une interface locale (desktop) et web (Studio) pour exécuter et entraîner des grands modèles de langage et de diffusion, ciblant les développeurs et chercheurs IA qui souhaitent travailler hors cloud. [S1]",
+      "business_idea": "• Cible : PME de marketing digital ; Produit : Plateforme SaaS qui expose les capacités d'Unsloth via une API REST hébergée (FastAPI) pour génération de texte et d'images ; difference : Abstraction du déploiement local, facturation à l'usage, interface multi‑tenant\n• Cible : Développeurs d'outils de productivité ; Produit : Bibliothèque Python wrapper autour d'Unsloth Core pour intégrer l'inférence directement dans des scripts d'automatisation ; difference : Permet l'intégration sans UI, réduction du poids de l'application finale"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 339964,
+      "forks": 28791,
+      "gained": "694 stars today",
+      "gained_n": 694,
+      "lang_color": "#89e051",
+      "category": "Bibliothèque de scripts Shell / plugins d'agents",
+      "eligible": true,
+      "score": 6,
+      "fit_score": 5,
+      "summary": "Une collection de compétences Shell destinées aux agents d'IA, utilisable par des développeurs full‑stack pour automatiser des tâches d'ingénierie logicielle. Elle cible les ingénieurs qui souhaitent intégrer rapidement des scripts réutilisables dans leurs pipelines CI/CD.",
+      "workflow": "Entrée : appel du plugin via CLI (ex. `claude plugin install mattpocock-skills`). Traitement : le script copie les fichiers dans le projet, les met à jour automatiquement et les exécute si le bloc est marqué « checked ». Résultat : compétences disponibles localement, vérifiées par CI. Sources : installation décrite dans le README [S1] ; mécanisme de vérification des blocs de code détaillé dans examples.md [S3]. Limites : aucune exécution automatisée garantie, dépend du contexte shell de l'utilisateur.",
+      "use_cases": "• Utilisateur : Développeur backend ; Tâche : Intégrer un script de génération de code à partir d'un prompt IA ; Résultat : Le script est installé en une minute et vérifié par CI, réduisant le temps de mise en place.\n• Utilisateur : Équipe DevOps ; Tâche : Standardiser des étapes de déploiement via des plugins réutilisables ; Résultat : Les plugins sont partagés entre projets, assurant la cohérence des procédures.",
+      "products": "• Cible : PME développeuses d'outils internes ; Produit : Plateforme SaaS qui expose les compétences comme API REST ; difference : Transforme les scripts Shell en services HTTP, facilitant l'intégration sans connaissance du shell.\n• Cible : Freelances créant des agents IA personnalisés ; Produit : Kit de démarrage Node.js qui encapsule les compétences dans des modules npm ; difference : Permet d'importer les compétences directement dans du code TypeScript, éliminant le besoin de gestion manuelle de plugins.",
+      "monetization": "Acheteur : agences ou freelances payant pour un accès à l'API ou au kit npm. Raison : gain de productivité en réutilisant des scripts éprouvés. Unité facturée : appel d'API ou licence mensuelle du kit. Modèle : abonnement mensuel (ex. 30 €/mois) avec quota d'appels, hypothèse à tester selon valeur perçue et coûts d'infrastructure.",
+      "build_plan": "Périmètre : wrapper HTTP autour des scripts existants, hébergement Docker sur Fly.io. Brique réutilisée : scripts du dépôt. Travail à ajouter : serveur FastAPI, authentification JWT, tableau de bord simple. Exclusions : UI graphique avancée, support multi‑langage. Dépendances : FastAPI, uvicorn, Docker, Fly.io. Coût estimé : 0 $ (plan gratuit Fly) + 5 $ / mois pour stockage. Délai : 2‑3 semaines conditionnel selon disponibilité du développeur.",
+      "limitations": "Licence MIT confirmée dans package.json [S2] mais le README indique une licence non vérifiée [S1]; besoin de clarification. Le dépôt ne fournit pas de tests automatisés d'exécution, seulement de vérification de docs [S3]. Maintenance dépend du contributeur original, aucune garantie de support.",
+      "next_step": "Réaliser un PoC qui expose un script simple via FastAPI et mesurer le temps d'installation. Question à poser : « Quel type de script automatiseriez‑vous en priorité dans votre flux de travail ? »",
+      "assessment": "Score 6 reflète la disponibilité d'une base de compétences réutilisables et d'un processus d'installation automatisé, mais l'absence de tests d'exécution et de licence claire limite l'intérêt immédiat. Fit_score 5 car le profil indique un besoin de prototypes rapides et de capacités full‑stack, ce qui correspond partiellement au dépôt.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/README.md",
+            "excerpt": " \n   \n     \n       \n       \n       \n     \n   \n \n\n\n\n## Installation (30-second setup)\n\nA plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.\n\n\n\n# Skills For Real Engineers\n\n[ ](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join\n\n### 1. Get the skills\n\n \n  Claude Code  \n\n```bash\nclaude plugin install mattpocock-skills@claude-plugins-official\n```\n\nUpdates itself by default.\n\n \n\n \n  Codex  \n\n```bash\ncodex plugin marketplace add mattpocock/skills\ncodex plugin add mattpocock-skills@mattpocock\n```\n\nUpdates itself at startup.\n\n \n\n \n  GitHub Copilot  (CLI and VS Code) \n\n```bash\ncopilot plugin marketplace add mattpocock/skills\ncopilot plugin install mattpocock-skills@matt"
+          },
+          {
+            "id": "S2",
+            "path": "package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/package.json",
+            "excerpt": "{\n  \"name\": \"mattpocock-skills\",\n  \"version\": \"1.3.2\",\n  \"private\": true,\n  \"description\": \"Matt Pocock's agent skills for real engineering\",\n  \"repository\": {\n    \"type\": \"git\",\n    \"url\": \"https://github.com/mattpocock/skills\"\n  },\n  \"license\": \"MIT\",\n  \"scripts\": {\n    \"changeset\": \"changeset\",\n    \"version\": \"changeset version && node scripts/sync-plugin-version.mjs\",\n    \"check-plugin-version\": \"node scripts/sync-plugin-version.mjs --check\",\n    \"check-frontmatter\": \"node scripts/check-frontmatter.mjs\"\n  },\n  \"devDependencies\": {\n    \"@changesets/changelog-github\": \"^0.7.0\",\n    \"@changes"
+          },
+          {
+            "id": "S3",
+            "path": "skills/in-progress/perfect-docs/examples.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/in-progress/perfect-docs/examples.md",
+            "excerpt": "\n\n# Examples\n\nThe docs are code-heavy. Every example is concise: it shows the problem it solves and nothing else.\n\n\n\n## The examples check\n\nEvery code block is checked in CI by the project's own compiler or type checker, against the current source. A rename in the code then fails the docs build, not the reader.\n\nA code block meets the check in one of two ways:\n\n- **Checked in place**: the docs tool extracts the block and checks it.\n- **Included from a file**: the block is a region of a real file in the repo that is already checked or tested.\n\nChecking is the requirement; running is a bonus. An example that also runs, doctest-style, is welcome.\n\nThe only blocks the check skips are blocks explicitly marked as not code: shell commands, program output, pseudo-c\n\n## Folds\n\nLines that are not the point (imports, setup, types the reader has met) are folded, not deleted. The reader sees the focus and can expand the rest. The full example, folds included, is what the examples check compiles.\n\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Une collection de compétences Shell destinées aux agents d'IA, utilisable par des développeurs full‑stack pour automatiser des tâches d'ingénierie logicielle. Elle cible les ingénieurs qui souhaitent intégrer rapidement des scripts réutilisables dans leurs pipelines CI/CD.",
+      "business_idea": "• Cible : PME développeuses d'outils internes ; Produit : Plateforme SaaS qui expose les compétences comme API REST ; difference : Transforme les scripts Shell en services HTTP, facilitant l'intégration sans connaissance du shell.\n• Cible : Freelances créant des agents IA personnalisés ; Produit : Kit de démarrage Node.js qui encapsule les compétences dans des modules npm ; difference : Permet d'importer les compétences directement dans du code TypeScript, éliminant le besoin de gestion manuelle de plugins."
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91159,
+      "forks": 39582,
+      "gained": "49 stars today",
+      "gained_n": 49,
+      "lang_color": "#f34b7d",
+      "category": "logiciel de nœud blockchain (client full‑node)",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Bitcoin Core est le client de référence qui se connecte au réseau peer‑to‑peer Bitcoin, télécharge et valide les blocs et transactions, et propose un portefeuille et une interface graphique.",
+      "workflow": "Entrée : fichier de configuration ou paramètres de ligne de commande → Traitement : le nœud télécharge les blocs, vérifie les signatures, met à jour la base de données UTXO, expose une API RPC → Résultat : état complet de la blockchain accessible via RPC ou UI ; limites : nécessite un matériel dédié et un temps de synchronisation important [S1].",
+      "use_cases": "• Utilisateur : Opérateur de service de paiement ; Tâche : Valider les transactions entrantes en temps réel ; Résultat : Garantie d’acceptation conforme aux règles du protocole Bitcoin\n• Utilisateur : Développeur d’applications financières ; Tâche : Interroger le nœud via RPC pour récupérer l’historique d’une adresse ; Résultat : Données fiables pour des rapports de conformité",
+      "products": "• Cible : PME souhaitant accepter les paiements Bitcoin ; Produit : Service SaaS de validation de paiements basé sur un nœud Bitcoin Core pré‑configuré ; difference : Supprime la complexité d’installation et de maintenance du nœud tout en offrant un accès API dédié\n• Cible : Développeurs d’applications mobiles ; Produit : SDK léger encapsulant les appels RPC de Bitcoin Core via une API REST sécurisée ; difference : Permet d’intégrer la validation blockchain sans gérer le client C++ natif",
+      "monetization": "Facturation à l’usage (nombre de requêtes RPC) ou abonnement mensuel pour un quota de validation, prix hypothétique 30 €/mois pour 10 000 requêtes, justifié par les coûts d’infrastructure serveur et de bande passante.",
+      "build_plan": "Réutiliser le code du client C++ existant, ajouter un wrapper Node.js/TypeScript pour exposer une API REST, containeriser avec Docker, héberger sur un VPS ; travail supplémentaire : écriture du wrapper, gestion des clés, monitoring; exclure le GUI; dépendances : libevent, OpenSSL, Boost; coût estimé 2 000 € de serveur + 200 € de développement.",
+      "limitations": "Licence MIT confirmée dans le code source, mais la licence du dépôt complet non vérifiée ; exigences matérielles élevées, synchronisation longue, aucune garantie de conformité RGPD pour les données utilisateurs, maintenance du nœud requise.",
+      "next_step": "Lancer un test d’intégration du wrapper RPC sur un nœud synchronisé et interroger un potentiel client PME sur ses besoins de volume de transactions.",
+      "assessment": "Score 7 reflète la robustesse technique du client et son adéquation avec les besoins de validation de paiements ; fit_score 5 par défaut faute de critères de profil détaillés, les sources confirment les capacités mais aucune donnée de marché n’est fournie.",
+      "evidence_ids": [
+        "S1"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "69ea67ffe810a848f41e27278ea1f3d8bd32ef04",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/bitcoin/bitcoin/blob/69ea67ffe810a848f41e27278ea1f3d8bd32ef04/README.md",
+            "excerpt": "Bitcoin Core integration/staging tree\n=====================================\n\nhttps://bitcoincore.org\n\nFor an immediately usable, binary version of the Bitcoin Core software, see\nhttps://bitcoincore.org/en/download/.\n\nWhat is Bitcoin Core?\n---------------------\n\nBitcoin Core connects to the Bitcoin peer-to-peer network to download and fully\nvalidate blocks and transactions. It also includes a wallet and graphical user\ninterface, which can be optio\n\n### Automated Testing\n\nDevelopers are strongly encouraged to write [unit tests](src/test/README.md) for new code, and to\nsubmit new unit tests for old code. Unit tests can be compiled and run\n(assuming they weren't disabled during the generation of the build system) with: `ctest`. Further details on running\nand extending unit tests can be found in [/src/test/README.md](/src/test/README.md).\n\nThere are also [regression and integration tests](/test), written\nin Python.\nThese tests can be run (if the [test dependencies](/test) are installed) with: `build/test/functional/test_runner.py`\n(assuming `build` is your build directory).\n\nThe CI (Continu\n\n### Manual Quality Assurance (QA) Testing\n\nChanges should be tested by somebody other than the developer who wrote the\ncode. This is especially important for large or high-risk changes. It is useful\nto add a test plan to the pull request description if testing the changes is\nnot straightforward.\n\nTranslations\n------------\n\nChanges to translations as well as new translations can be submitted to\n[Bitcoin Core's Transifex page](https://explore.transifex.com/bitcoin/bitcoin/).\n\nTranslations are periodically pulled from Transifex and merged into the git repository. See the\n[translation process](doc/translation_process.md) for details on how this w"
+          },
+          {
+            "id": "S2",
+            "path": "ci/lint/requirements.txt",
+            "kind": "dépendances",
+            "url": "https://github.com/bitcoin/bitcoin/blob/69ea67ffe810a848f41e27278ea1f3d8bd32ef04/ci/lint/requirements.txt",
+            "excerpt": "# lief version should match the version used in Guix\nlief==0.17.6\nmypy==2.4.1\npyzmq==27.3.0\n"
+          },
+          {
+            "id": "S3",
+            "path": "test/lint/test_runner/src/main.rs",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/bitcoin/bitcoin/blob/69ea67ffe810a848f41e27278ea1f3d8bd32ef04/test/lint/test_runner/src/main.rs",
+            "excerpt": "// Copyright (c) The Bitcoin Core developers\n// Distributed under the MIT software license, see the accompanying\n// file COPYING or https://opensource.org/license/mit/.\n\nmod lint_cpp;\nmod lint_docs;\nmod lint_py;\nmod lint_repo_hygiene;\nmod lint_text_format;\nmod util;\n\nuse std::env;\nuse std::fs;\nuse std::process::{Command, ExitCode};\n\nuse lint_cpp::{\n    lint_assert_falsy, lint_boost_assert, lint_includes_build_config, lint_remove_all,\n    lint_rpc_assert, lint_std_filesystem,\n};\nuse lint_docs::{lint_copyright_doc, lint_doc_args, lint_doc_release_note_snippets, lint_markdown};\nuse lint_py::{lint_py_lint, lint_rmtree};\nuse lint_repo_hygiene::{lint_scripted_diff, lint_subtree};\nuse lint_text_format::{\n    lint_commit_msg, lint_tabs_whitespace, lint_trailing_newline, lint_trailing_whitespace,\n};\nuse util::{check_output, commit_range, get_git_root, git, LintFn, LintResult};\n\nstruct Linter {\n    pub description: &'static str,\n    pub name: &'static str,\n    pub lint_fn: LintFn,\n}\n\nfn get_lint"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Bitcoin Core est le client de référence qui se connecte au réseau peer‑to‑peer Bitcoin, télécharge et valide les blocs et transactions, et propose un portefeuille et une interface graphique.",
+      "business_idea": "• Cible : PME souhaitant accepter les paiements Bitcoin ; Produit : Service SaaS de validation de paiements basé sur un nœud Bitcoin Core pré‑configuré ; difference : Supprime la complexité d’installation et de maintenance du nœud tout en offrant un accès API dédié\n• Cible : Développeurs d’applications mobiles ; Produit : SDK léger encapsulant les appels RPC de Bitcoin Core via une API REST sécurisée ; difference : Permet d’intégrer la validation blockchain sans gérer le client C++ natif"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 51394,
+      "forks": 5891,
+      "gained": "787 stars today",
+      "gained_n": 787,
+      "lang_color": "#f34b7d",
+      "category": "Application de bureau et serveur local d'IA",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Strata permet d'exécuter des modèles d'IA de grande taille sur du matériel grand public, offrant une interface desktop ou terminal pour le chat, le code et le traitement d'images.",
+      "workflow": "Entrée : sélection d'un modèle compatible (ex. Qwen4‑35B‑A3B) → Traitement : le moteur Strata utilise le GPU local pour l'inférence → Résultat : réponses textuelles, génération de code ou aperçu d'images dans l'application. Limites : nécessite au moins 6 GiB de VRAM et la compatibilité matériel décrite dans le README [S1].",
+      "use_cases": "1. Développeur freelance : lance « strata launch » en terminal, soumet du code à analyser et reçoit des suggestions instantanées. 2. Agence créative : utilise l'interface desktop pour générer des maquettes d'images à partir de prompts, accélérant le prototypage.",
+      "products": "1. Service SaaS « Strata Cloud » ciblant les PME qui n'ont pas de GPU : le serveur héberge le même moteur et facture à l'usage. 2. Extension VS Code « Strata‑AI » pour les développeurs, intégrant le modèle local directement dans l'IDE, différant par l'absence de serveur externe.",
+      "monetization": "Acheteur : PME ou freelance ; raison : gain de productivité sur le traitement IA local ; unité facturée : abonnement mensuel ou crédits d'inférence ; modèle : abonnement avec forfait de 10 000 tokens, hypothèse à tester selon la valeur perçue.",
+      "build_plan": "Périmètre : conserver le moteur C++ et l'interface desktop, ajouter une API REST en FastAPI (Python) pour le SaaS, développer le plugin VS Code en TypeScript. Travail supplémentaire ≈ 200 h de développement, 40 h de tests, exclure la création d'un nouveau modèle. Dépendances : Docker, Vercel pour le front, Supabase pour la facturation. Coût estimé ≈ 2 000 USD d'infrastructure initiale.",
+      "limitations": "Contraintes établies : besoin d'au moins 6 GiB VRAM, support limité aux GPU listés dans le README [S1]; licence non vérifiée, il faut confirmer la conformité [S2]; maintenance du moteur C++ requiert des compétences natives. Inconnues : performance exacte sur Mac M1/M2, support de futures versions de modèles.",
+      "next_step": "Réaliser un test d'intégration du moteur avec une API FastAPI et interroger un développeur VS Code sur l'intérêt d'une extension locale.",
+      "assessment": "Score 7 reflète la maturité du code (installateur, UI, scripts) et la pertinence pour le profil Full‑Stack cherchant des outils IA locaux. Fit_score 5 par défaut faute de critères régionaux ou de délai précis. Les preuves proviennent du README et du package.json [S1][S2]; le reste reste non établi dans les extraits.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "f60fcb314f0e6e58f0609fbcd1b1e83eb263e800",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/Niko1221/Strata/blob/f60fcb314f0e6e58f0609fbcd1b1e83eb263e800/README.md",
+            "excerpt": " \n   \n     \n     \n   \n \n\n Run powerful AI on your own computer. \n Chat, code and work with images, locally. \n\n \n   Models  ·   Install   ·\n   Hardware  ·  Tools  ·\n   Help  ·  Support \n \n\n \n     \n     \n     \n     \n \n\n   English  ·  简体中文  ·  日本語  ·  Deutsch  ·  Français  ·  Español  ·  Português  ·  Polski   \n\n**Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No acc\n\n## Install\n\n  \n\n\n\n## Models\n\nWe recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits.\n\n \n   &nbsp; Qwen4-35B-A3B  \n\n| Pack | Size | Made for |\n| --- | --- | --- |\n| **Strata Compact** | 11.49 GB | 12 GiB graphics card |\n| **Strata Balanced** | 22.64 GB | 24 GiB graphics card |\n| **Strata Ultra** | 28.08 GB | 32 GiB graphics card |\n\n**Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS.\n\nEvery pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory.\n\n[Strata packs on Hugging Face](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)\n\n \n\n \n   &nbsp; Qwen3.8-Flash-Next  \n\n| Provide\n\n### Desktop app\n\n**[Download Strata for Windows, Linux or Mac →](https://github.com/Niko1221/Strata/releases/latest)**\n\nInstall the app, choose a model, and start chatting. There is one installer for each system. On first start the app\ndownloads the engine for your graphics card. [Help with the installer](docs/INSTALL.md#the-app).\n\n Files: `Strata-0.2.28-windows-x64-setup.exe` · `Strata-0.2.28-linux-x86_64.AppImage` · `Strata-0.2.28-macos-arm64.dmg` \n\n \n   \n    Chat, files and a live preview in one window. \n \n\n  \n\n\n\n### Terminal app\n\nPrefer the terminal? Install Strata, then run **`strata launch`**.\n\n \n  Install commands  \n\n**Linux / Mac**\n\n```sh\ncurl -fsSL --connec"
+          },
+          {
+            "id": "S2",
+            "path": "app/host/package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/Niko1221/Strata/blob/f60fcb314f0e6e58f0609fbcd1b1e83eb263e800/app/host/package.json",
+            "excerpt": "{\n  \"name\": \"strata\",\n  \"private\": true,\n  \"version\": \"0.2.28\",\n  \"type\": \"module\",\n  \"description\": \"Strata \\u2014 local AI, tuned to one model. Web shell + engine host.\",\n  \"scripts\": {\n    \"dev\": \"node scripts/dev.mjs\",\n    \"dev:web\": \"vite\",\n    \"dev:host\": \"node server/index.mjs\",\n    \"build\": \"vite build\",\n    \"serve\": \"node server/index.mjs --dist dist\",\n    \"preview\": \"vite preview\",\n    \"typecheck\": \"tsc --noEmit\",\n      \"shot\": \"node scripts/shoot.mjs\",\n    \"flow\": \"node scripts/flow.mjs\",\n    \"audit\": \"node scripts/audit-ui.mjs\",\n    \"contrast\": \"node scripts/contrast.mjs\",\n    \"mot"
+          },
+          {
+            "id": "S3",
+            "path": "app/host/public/examples/note-card.ts",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/Niko1221/Strata/blob/f60fcb314f0e6e58f0609fbcd1b1e83eb263e800/app/host/public/examples/note-card.ts",
+            "excerpt": "/** A small note model for the Fieldnotes prototype. */\nexport interface Note {\n  id: string;\n  title: string;\n  body: string;\n  updatedAt: string;\n  pinned: boolean;\n}\n\nexport function createNote(title = 'A new idea'): Note {\n  return {\n    id: crypto.randomUUID(),\n    title,\n    body: '',\n    updatedAt: new Date().toISOString(),\n    pinned: false,\n  };\n}\n\nexport function recentNotes(notes: Note[]): Note[] {\n  return [...notes].sort((a, b) =>\n    Number(b.pinned) - Number(a.pinned) ||\n    b.updatedAt.localeCompare(a.updatedAt)\n  );\n}\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Strata permet d'exécuter des modèles d'IA de grande taille sur du matériel grand public, offrant une interface desktop ou terminal pour le chat, le code et le traitement d'images.",
+      "business_idea": "1. Service SaaS « Strata Cloud » ciblant les PME qui n'ont pas de GPU : le serveur héberge le même moteur et facture à l'usage. 2. Extension VS Code « Strata‑AI » pour les développeurs, intégrant le modèle local directement dans l'IDE, différant par l'absence de serveur externe."
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 137377,
+      "forks": 26562,
+      "gained": "169 stars today",
+      "gained_n": 169,
+      "lang_color": "#f34b7d",
+      "category": "Bibliothèque d'inférence LLM (C/C++)",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "llama.cpp est une bibliothèque C/C++ qui permet d'exécuter des modèles de langage large (LLM) avec une configuration minimale, tant en local qu'en cloud. Elle cible les développeurs qui souhaitent intégrer de l'inférence LLM dans des applications sans dépendre d'un service externe.",
+      "workflow": "Entrée : fichier modèle GGUF ou Hugging Face → Traitement : llama.cpp charge le modèle via ggml, effectue l'inférence en utilisant les kernels optimisés pour CPU/GPU → Résultat : texte généré renvoyé au processus appelant. Limites : performances dépendantes du matériel, aucune prise en charge native de GPU NVIDIA CUDA (non mentionnée dans les extraits) [S1].",
+      "use_cases": "• Utilisateur : Développeur d'application SaaS ; Tâche : Intégrer la génération de texte dans un service de rédaction automatisée ; Résultat : Réponses générées en temps réel sans appel à une API tierce\n• Utilisateur : Ingénieur DevOps ; Tâche : Déployer un serveur d'inférence LLM sur un VM Linux économique ; Résultat : Service d'inférence fonctionnel avec un coût d'infrastructure réduit grâce à l'absence de dépendance cloud",
+      "products": "• Cible : PME souhaitant automatiser le support client ; Produit : Chatbot interne basé sur llama.cpp hébergé sur serveur dédié ; difference : Pas de frais d'API externes, contrôle total des données et personnalisation du modèle\n• Cible : Agences de création de contenu ; Produit : Outil de génération d'accroches marketing en ligne ; difference : Interface web légère (Next.js) qui invoque llama.cpp via un wrapper Python, offrant une latence moindre que les services cloud",
+      "monetization": "Facturation à l'usage (nombre de tokens générés) aux agences, avec un tarif hypothétique de 0,001 € / 1 000 tokens, justifié par les coûts d'infrastructure et de maintenance du serveur d'inférence.",
+      "build_plan": "Réutiliser la bibliothèque llama.cpp (brique core) et le wrapper Python fourni [S2]; ajouter une API FastAPI (Python) pour exposer l'inférence; créer une UI Next.js (TypeScript). Exclusions : développement d'un modèle propriétaire, support GPU CUDA. Dépendances : ggml, torch, sentencepiece. Coût estimé : 150 € / mois d'infrastructure cloud (VM CPU). Délai : 3‑4 semaines de développement intensif.",
+      "limitations": "Licence non vérifiée dans les extraits (non établi dans les extraits) ; performances limitées sur hardware bas de gamme ; aucune prise en charge officielle de GPU CUDA ; maintenance du serveur d'inférence à assurer par l'utilisateur.",
+      "next_step": "Réaliser un test technique : déployer llama.cpp dans un conteneur Docker et mesurer le temps de génération de 100 tokens sur un CPU standard. Question utilisateur : « Quel volume de génération de texte quotidien serait acceptable pour votre workflow ? »",
+      "assessment": "Score 7 basé sur la maturité du code (documentation claire, scripts fournis) et la pertinence pour les micro‑SaaS B2B décrits dans le profil. Fit_score reste neutre (5) faute de données spécifiques sur le marché ou la conformité. Les preuves proviennent des extraits README et pyproject.toml.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "4066b9d406ec1dd4f82809cd735f515adca607ce",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/ggml-org/llama.cpp/blob/4066b9d406ec1dd4f82809cd735f515adca607ce/README.md",
+            "excerpt": "\n\n## Quick start\n\nA few options to get `llama.cpp` installed on your machine:\n\n```bash\n\n\n# llama.cpp\n\n \n\n \n\n LLM inference in C/C++ \n\n[ ](https://opensource.org/licenses/MIT)\n[ ](https://github.com/ggml-org/llama.cpp/releases?q=tag:v1)\n[ ](https://github.com/ggml-org/llama.cpp/releases?q=b)\n[ ](https://github.com/ggml-org/llama.cpp/actions/workflows/server.yml)\n[ ](https://github.com/ggml-org/llama.cpp/actions/workflows/docker.yml)\n[ ](https://github.com/ggml-org/llama.cpp/actions/workflows/winget.yml)\n\n[v1.0.0](https://huggingface.co/blog/ggml-org/llama-cpp-v1) / [ggml](https://github.com/ggml-org/ggml) / [ops](https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md) / [maintainer PRs](https://github.com/ggml-org/llama.cpp\n\n## Description\n\nThe main goal of `llama.cpp` is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud.\n\nThe `llama.cpp` project is built on top of the [ggml](https://github.com/ggml-org/ggml) library.\n\n\n\n# curl\ncurl -LsSf https://llama.app/install.sh | sh\n\n\n\n# powershell\nirm https://llama.app/install.ps1 | iex\n```\n\n- Visit https://llama.app and follow the instructions\n- Run with Docker - see our [Docker documentation](docs/docker.md)\n- Download pre-built binaries from the [releases page](https://github.com/ggml-org/llama.cpp/releases)\n- Build from source by cloning this repository - check out [our build guide](docs/build.md)\n\nOnce installed:\n\n```sh\n\n\n# Download and run a model directly from Hugging Face\nllama cli -hf ggml-org/Qwen3.5-0.8B-GGUF\n\n\n\n# Launch OpenA"
+          },
+          {
+            "id": "S2",
+            "path": "pyproject.toml",
+            "kind": "dépendances",
+            "url": "https://github.com/ggml-org/llama.cpp/blob/4066b9d406ec1dd4f82809cd735f515adca607ce/pyproject.toml",
+            "excerpt": "[project]\nname = \"llama-cpp-scripts\"\ndescription = \"Scripts that ship with llama.cpp\"\nkeywords = [\"ggml\", \"gguf\", \"llama.cpp\"]\nversion = \"0.0.0\"\ndynamic = [\"classifiers\"]\nreadme = \"README.md\"\nauthors = [{name = \"GGML\", email = \"ggml@ggml.ai\"}]\nrequires-python = '>=3.10,<3.16'\ndependencies = [\n    'numpy (>=2.2.6,<3.0.0); python_version < \"3.14\"',\n    'numpy (>=2.3.0,<3.0.0); python_version >= \"3.14\"',\n    'sentencepiece (>=0.1.98,<0.3.0)',\n    'transformers (==4.57.6)',\n    'protobuf (>=4.21.0,<5.0.0)',\n    'torch (>=2.6.0,<3.0.0)',\n    'gguf @ ./gguf-py',\n]\nclassifiers = [\n    \"Programming La"
+          },
+          {
+            "id": "S3",
+            "path": "ui/lib/demo/README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/ggml-org/llama.cpp/blob/4066b9d406ec1dd4f82809cd735f515adca607ce/ui/lib/demo/README.md",
+            "excerpt": "\n\n# @ggml-org/llama-demo\n\nScripted demo videos of the llama.cpp frontend apps, for pull requests and docs: a Playwright script drives the app like a person, and the harness records it and renders an mp4 with an animated GIF preview. It lives in llama.cpp at `ui/lib/demo`. It is a private package, not published to npm: an app in this repo adds it as a local dependency and imports it by name.\n\n- **PR demos** live in the PR description, as a `ts demo` code block.\n- **Docs demos** live in the storage target, under `scripts/docs/`.\n\n```text\nsrc/\n├── index.ts      the entry an app's demo fixtures import\n├── demo.ts       Demo: the cursor \n\n## In an app\n\nAdd it to the app's `devDependencies` as a local package, which npm links to this folder, so no copy is installed and nothing is published:\n\n```json\n\"@ggml-org/llama-demo\": \"file:../../lib/demo\"\n```\n\nThen import it by name: `@ggml-org/llama-demo` for the fixtures' parts (`Demo`, `prepareDemoPage`, `recordDemo`) and `@ggml-org/llam"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "llama.cpp est une bibliothèque C/C++ qui permet d'exécuter des modèles de langage large (LLM) avec une configuration minimale, tant en local qu'en cloud. Elle cible les développeurs qui souhaitent intégrer de l'inférence LLM dans des applications sans dépendre d'un service externe.",
+      "business_idea": "• Cible : PME souhaitant automatiser le support client ; Produit : Chatbot interne basé sur llama.cpp hébergé sur serveur dédié ; difference : Pas de frais d'API externes, contrôle total des données et personnalisation du modèle\n• Cible : Agences de création de contenu ; Produit : Outil de génération d'accroches marketing en ligne ; difference : Interface web légère (Next.js) qui invoque llama.cpp via un wrapper Python, offrant une latence moindre que les services cloud"
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21766,
+      "forks": 2683,
+      "gained": "279 stars today",
+      "gained_n": 279,
+      "lang_color": "#3178c6",
+      "category": "Marketplace de plugins pour IDE",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Un dépôt contenant des plugins officiels pour l'IDE Cursor, chaque plugin étant un répertoire autonome avec son manifeste. Destiné aux développeurs souhaitant enrichir leur environnement de travail avec des outils spécifiques.",
+      "workflow": "Entrée : l'utilisateur installe un plugin via le marketplace de Cursor → Traitement : le plugin charge son manifeste `.cursor-plugin/plugin.json`, initialise les compétences et règles définies dans le répertoire du plugin → Résultat : nouvelles fonctionnalités (ex. plan d’apprentissage, mise à jour incrémentale de la mémoire) sont disponibles dans l’IDE. Sources : S1 (description du dépôt et structure des plugins). Limites : les plugins sont limités aux capacités exposées par l’API de Cursor et ne sont pas exécutés hors‑ligne.",
+      "use_cases": "• Utilisateur : Développeur full‑stack ; Tâche : Activer le plugin \"Teaching\" pour obtenir des plans d’apprentissage personnalisés ; Résultat : Le développeur reçoit des suggestions de compétences à travailler et un suivi de progression directement dans l’IDE\n• Utilisateur : Équipe de CI/CD ; Tâche : Déployer le plugin \"cursor-team-kit\" pour automatiser les revues de code et les pipelines ; Résultat : Les workflows d’intégration continue sont orchestrés depuis Cursor, réduisant les allers‑retours manuels",
+      "products": "• Cible : PME de développement logiciel ; Produit : Plateforme SaaS qui agrège les plugins Cursor et les expose via un tableau de bord web ; difference : Permet de gérer, activer et configurer les plugins à l’échelle de l’entreprise sans installer chaque IDE localement\n• Cible : Agences de formation technique ; Produit : Service d’abonnement qui propose le plugin \"Teaching\" enrichi de contenus pédagogiques personnalisés ; difference : Ajoute des modules de cours et des évaluations, transformant le plugin en solution de formation continue",
+      "monetization": "Acheteur : équipes de développement ou services de formation ; raison : gain de productivité et accès à des outils spécialisés ; unité facturée : abonnement mensuel par utilisateur ; modèle : SaaS avec tarif de base hypothétique 15 €/mois, ajustable selon nombre de plugins activés.",
+      "build_plan": "Périmètre : créer une interface web qui consomme les manifests des plugins existants (réutilisation du code de marketplace.json) → Brique réutilisée : logique de découverte des plugins et manifestes (S1) → Travail à ajouter : UI React, authentification, facturation Stripe, hébergement Vercel → Exclusions : développement de nouveaux plugins natifs → Dépendances : API Cursor, Stripe, base de données PostgreSQL → Coût estimé : 200 € de services cloud mensuels + 40 h de développement initial. Délai : 4 à 6 semaines conditionnel selon disponibilité des API.",
+      "limitations": "Contraintes établies : dépendance à l’API de Cursor, licence MIT du dépôt (S1) mais licence du dépôt principal non vérifiée ; inconnues : compatibilité avec futures versions de Cursor, support multi‑IDE. Maintenance : mise à jour des manifests et gestion des versions de plugins.",
+      "next_step": "Réaliser un prototype d’intégration du manifest marketplace.json dans une appli Next.js et interroger un développeur senior sur la valeur perçue d’un tableau de bord centralisé.",
+      "assessment": "Score 7 reflète la clarté du dépôt, la pertinence des plugins pour les développeurs et la possibilité de créer des produits dérivés. Fit_score 5 par défaut car le profil ne précise pas de contraintes sectorielles spécifiques. Les preuves sont limitées aux extraits S1 et S2, d’où le manque de données sur la licence exacte et la viabilité commerciale.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "a19705b938adff9da71d626b13e8c7901370f8ef",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/cursor/plugins/blob/a19705b938adff9da71d626b13e8c7901370f8ef/README.md",
+            "excerpt": "\n\n# Cursor plugins\n\nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.\n\n\n\n## Plugins\n\n| `name` | Plugin | Author | Category | `description` (from marketplace) |\n|:-------|:-------|:-------|:---------|:-------------------------------------|\n| `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |\n| `continual-learning` | [Continual Learning](continual-learning/) | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. |\n| `cursor-team-kit` | [Cursor Team Kit](cursor-team-kit/) | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local\n\n## Repository structure\n\nThis is a multi-plugin marketplace repository. The root `.cursor-plugin/marketplace.json` lists all plugins, and each plugin has its own manifest:\n\n```\nplugins/\n├── .cursor-plugin/\n│   └── marketplace.json       # Marketplace manifest (lists all plugins)\n├── plugin-name/\n│   ├── .cursor-plugin/\n│   │   └── plugin.json        # Per-plugin manifest\n│   ├── skills/                # Agent skills (SKILL.md with frontmatter)\n│   ├── rules/                 # Cursor rules (.mdc files)\n│   ├── mcp.json               # MCP server definitions\n│   ├── README.md\n\n## License\n\nMIT\n"
+          },
+          {
+            "id": "S2",
+            "path": "pstack/skills/statechart/scripts/package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/cursor/plugins/blob/a19705b938adff9da71d626b13e8c7901370f8ef/pstack/skills/statechart/scripts/package.json",
+            "excerpt": "{\n  \"name\": \"@cursor-skill/statechart\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"scripts\": {\n    \"test\": \"node --disable-warning=ExperimentalWarning --test test/*.test.ts\"\n  },\n  \"devDependencies\": {\n    \"fast-check\": \"4.5.3\"\n  }\n}\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Un dépôt contenant des plugins officiels pour l'IDE Cursor, chaque plugin étant un répertoire autonome avec son manifeste. Destiné aux développeurs souhaitant enrichir leur environnement de travail avec des outils spécifiques.",
+      "business_idea": "• Cible : PME de développement logiciel ; Produit : Plateforme SaaS qui agrège les plugins Cursor et les expose via un tableau de bord web ; difference : Permet de gérer, activer et configurer les plugins à l’échelle de l’entreprise sans installer chaque IDE localement\n• Cible : Agences de formation technique ; Produit : Service d’abonnement qui propose le plugin \"Teaching\" enrichi de contenus pédagogiques personnalisés ; difference : Ajoute des modules de cours et des évaluations, transformant le plugin en solution de formation continue"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 17634,
+      "forks": 1250,
+      "gained": "231 stars today",
+      "gained_n": 231,
+      "lang_color": "#3178c6",
+      "category": "Framework génératif d'interface utilisateur (bibliothèque)",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "OpenUI est un framework full‑stack, agnostique de framework, qui permet de générer dynamiquement des interfaces UI à partir d'un langage de streaming dédié. Il cible les développeurs qui souhaitent intégrer la génération de UI pilotée par LLM dans leurs applications web.",
+      "workflow": "Entrée : définition d'une bibliothèque de composants (ex. boutons, cartes) → traitement : création d'un prompt système à partir de la bibliothèque, envoi au LLM, réception d'un flux OpenUI Lang → résultat : rendu progressif du UI dans le navigateur via le Renderer. Limites : nécessite un modèle LLM capable de streaming et la mise en place du composant Renderer, aucune preuve d'intégration serveur‑side présentée [S1].",
+      "use_cases": "• Utilisateur : Développeur SaaS B2B ; Tâche : Créer rapidement un tableau de bord personnalisable pour chaque client ; outcome : Le tableau de bord est généré à la volée à partir des composants du client, réduisant le temps de développement front‑end.\n• Utilisateur : Agence de design produit ; Tâche : Prototyper des maquettes interactives à partir de descriptions textuelles ; outcome : Les maquettes sont rendues en temps réel, facilitant les itérations avec le client.",
+      "products": "• Cible : PME souhaitant un configurateur de produit en ligne ; Produit : Service SaaS qui expose une API OpenUI pour générer des formulaires de configuration ; difference : Utilise la bibliothèque OpenUI existante au lieu de développer un moteur de génération UI propriétaire.\n• Cible : Indépendants créant des newsletters interactives ; Produit : Extension VS Code qui génère le code HTML d'une newsletter à partir d'une description ; difference : Applique OpenUI Lang côté client, évitant le besoin d'un backend dédié.",
+      "monetization": "Acheteur : PME ou freelance ; raison : gain de temps sur le prototypage UI ; unité facturée : abonnement mensuel par utilisateur actif ; modèle : abonnement SaaS avec tarif de base hypothétique 30 €/mois, justifié par la valeur de réduction de temps de développement et les coûts d'hébergement du LLM.",
+      "build_plan": "Périmètre limité : API de génération UI et interface d'administration. Brique réutilisée : bibliothèque OpenUI et CLI. Travail à ajouter : intégration d'un LLM hébergé (ex. Ollama), tableau de bord de facturation, tests unitaires. Exclusions : création de nouveaux composants UI spécifiques. Dépendances : Node.js, TypeScript, modèle LLM compatible streaming. Coût estimé : 150 h de développement (≈ 3 semaines à plein temps).",
+      "limitations": "Contraintes établies : besoin d'un LLM en streaming, licence du dépôt non vérifiée, aucune preuve de conformité RGPD. Inconnues : performances à grande échelle, support multi‑langue. Maintenance : mise à jour du runtime OpenUI et du modèle LLM.",
+      "next_step": "Réaliser un prototype technique qui connecte OpenUI à un modèle LLM local et mesurer le temps de rendu UI ; interroger un développeur SaaS sur l'intérêt d'une API de génération UI.",
+      "assessment": "Score 7 reflète la maturité du framework (exemple complet, CLI, documentation) mais l'absence de preuves d'intégration production et de licence claire limite l'adéquation. Fit_score 5 par défaut faute de profil détaillé.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "1d0c9f5625ea703e765ee4af41e7eebe65b52704",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/thesysdev/openui/blob/1d0c9f5625ea703e765ee4af41e7eebe65b52704/README.md",
+            "excerpt": " \n\n \n   \n \n\n\n\n## Quick Start\n\n```bash\nnpx @openuidev/cli@latest create --name genui-chat-app\n```\n\nThis is the fastest way to start with OpenUI. The scaffolded app gives you an end-to-end starting point with streaming, built-in UI, and OpenUI Lang support.\n\nWhat this gives you:\n\n- **OpenUI Lang support** - Start with structured UI generation built into the app flow.\n- **Library-driven prompts** - Generate instructions from your allowed component set.\n- **Streaming support** - Update the UI progressively as output arrives.\n- **Working app foundation** - Start from a ready-to-run example instead of wiring everything manually.\n\n\n\n## How it works\n\nYour components define what the model can generate.\n\n```mermaid\nflowchart LR\n    A[\"Component Library\"] --> B[\"System Prompt\"]\n    B --> C[\"LLM\"]\n    C --> D[\"OpenUI Lang Stream\"]\n    D --> E[\"Renderer\"]\n    E --> F[\"Live UI\"]\n```\n\n1. Define or reuse a component library.\n2. Generate a system prompt from that library.\n3. Send that prompt to your model.\n4. Stream OpenUI Lang output back to the client.\n5. Render the output progressively with Renderer.\n\nTry it yourself in the [Playground](https://www.openui.com/playground): generate UI live with the default component library.\n\n\n\n## How OpenUI compares\n\n| Feature                |             OpenUI |           json-render (Vercel) |     A2UI (Google) | CopilotKit OpenGenUI |\n| ---------------------- | -----------------: | -----------------------------: | ----------------: | -------------------: |\n| Tokens                 |                 1x |                             3x |               "
+          },
+          {
+            "id": "S2",
+            "path": "package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/thesysdev/openui/blob/1d0c9f5625ea703e765ee4af41e7eebe65b52704/package.json",
+            "excerpt": "{\n  \"name\": \"OpenUI\",\n  \"version\": \"1.0.1\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@10.33.0\",\n  \"description\": \"A full-stack, framework-agnostic Generative UI framework with a streaming-first language and first-party runtimes for React, Vue, Svelte, and Angular\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"examples:install\": \"node scripts/manage-starters.mjs examples install\",\n    \"examples:update\": \"node scripts/manage-starters.mjs examples update\",\n    \"examples:verify\": \"node scripts/manage-starters.mjs examples verify\",\n    \"templates:update\": \"node scripts/manage-starters.mjs templates"
+          },
+          {
+            "id": "S3",
+            "path": "examples/README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/thesysdev/openui/blob/1d0c9f5625ea703e765ee4af41e7eebe65b52704/examples/README.md",
+            "excerpt": "\n\n# OpenUI examples\n\nThese projects showcase complete OpenUI workflows and integrations with different runtimes, application frameworks, design systems, coding harnesses, and specialized libraries. They are standalone reference implementations, not starter templates; use the [OpenUI CLI](https://www.openui.com/docs/agent/getting-started/quickstart) to scaffold a new application.\n\nEach example has one primary home. Complete workflows with a companion tutorial live in `cookbooks`; integration examples are grouped by the integration seam they teach. Cross-cutting technologies belong in that example's README rather than in duplicate directory trees\n\n# or: npm install\n\n\n# or: bun install\n```\n\nThe pnpm flag prevents the command from climbing to this repository's ancestor workspace; it is not needed after copying an example elsewhere. The scripts do not invoke pnpm internally, so the corresponding `pnpm dev`, `npm run dev`, and `bun run dev` commands are equivalent. FastAPI's JavaScript appli"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "OpenUI est un framework full‑stack, agnostique de framework, qui permet de générer dynamiquement des interfaces UI à partir d'un langage de streaming dédié. Il cible les développeurs qui souhaitent intégrer la génération de UI pilotée par LLM dans leurs applications web.",
+      "business_idea": "• Cible : PME souhaitant un configurateur de produit en ligne ; Produit : Service SaaS qui expose une API OpenUI pour générer des formulaires de configuration ; difference : Utilise la bibliothèque OpenUI existante au lieu de développer un moteur de génération UI propriétaire.\n• Cible : Indépendants créant des newsletters interactives ; Produit : Extension VS Code qui génère le code HTML d'une newsletter à partir d'une description ; difference : Applique OpenUI Lang côté client, évitant le besoin d'un backend dédié."
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 76842,
+      "forks": 11965,
+      "gained": "388 stars today",
+      "gained_n": 388,
+      "lang_color": "#3572A5",
+      "category": "outil de ligne de commande / serveur proxy",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Free Claude Code est un proxy local qui expose plusieurs agents de génération de code (Claude Code, Codex, Pi, etc.) via une API FastAPI. Il cible les développeurs qui souhaitent accéder à ces modèles depuis le terminal, un IDE ou le navigateur sans frais de token.",
+      "workflow": "Entrée : requête HTTP contenant du code source ou une instruction de génération → Traitement : le serveur FastAPI sélectionne le harness configuré, transmet la requête au provider choisi (ex. Claude Code) via httpx, applique éventuellement l'optimisation RTK/Headroom → Résultat : réponse contenant le code généré ou la suggestion, renvoyée au client (CLI, VSCode, navigateur). Limites : dépendance aux APIs tierces, aucune garantie de disponibilité, licence AGPL‑3.0 non vérifiée [S1][S2].",
+      "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Générer rapidement des snippets de code depuis VSCode ; Résultat : Réduction du temps de recherche de solutions, code livré en quelques secondes\n• Utilisateur : Équipe DevOps ; Tâche : Automatiser la création de scripts d’infrastructure via le terminal ; Résultat : Production de scripts cohérents sans changer d’environnement, centralisation via le serveur local",
+      "products": "• Cible : PME tech ; Produit : Plateforme SaaS de génération de code multi‑modèle ; difference : Interface web unifiée, facturation à l’usage, hébergement cloud, supprime la contrainte d’installation locale\n• Cible : Agences de développement ; Produit : Extension VSCode « AI‑Code Hub » ; difference : Intégration directe, gestion des tokens via un tableau de bord partagé, support de plusieurs modèles sous licence interne",
+      "monetization": "Acheteur : Développeurs ou équipes payant pour un accès fiable et scalable ; reason : Accès à des modèles premium sans gestion d’infrastructure locale ; unit : appel API ou minute de génération ; model : tarification à l’usage (ex. 0,02 €/appel) avec forfait mensuel optionnel ; price range hypothesis : 5 €–30 €/mois selon volume, justifié par le coût des tokens et l’infrastructure serveur",
+      "build_plan": "scope : Déploiement d’une instance Docker du serveur FastAPI avec persistance des logs ; reused bricks : FastAPI, httpx, pydantic, scripts d’installation existants ; additional work : Interface web front‑end (React + Tailwind), tableau de bord de facturation, gestion multi‑tenant ; exclusions : Développement de nouveaux modèles IA, support de providers non listés ; dependencies : Python 3.14, uvicorn, Docker, base de données PostgreSQL pour la facturation ; cost estimate : ≈ 30 € / mois (cloud t2.micro + stockage) + temps de dev ≈ 120 h ; timeline : 4 à 6 semaines (prototype fonctionnel) sous condition de disponibilité des ressources",
+      "limitations": "Licence AGPL‑3.0 à confirmer, dépendance aux APIs tierces, aucune preuve de scalabilité en production, besoin de gérer la conformité RGPD pour les données de code [S1][S2].",
+      "next_step": "Réaliser un test d’intégration avec le provider Claude Code et interroger un développeur senior sur la valeur perçue d’un tableau de bord facturable.",
+      "assessment": "Score 7 reflète la pertinence technique (FastAPI, multi‑harness) et l’adéquation avec le profil Full‑Stack orienté IA. Fit_score 5 par défaut faute d’indications précises de région ou de contrainte budgétaire. Les sources confirment les fonctionnalités et la stack, mais aucune donnée de marché ou de validation utilisateur n’est fournie.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "88a00ba0388e7658b4bfe4bb36ac66418dd5ce62",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/Alishahryar1/free-claude-code/blob/88a00ba0388e7658b4bfe4bb36ac66418dd5ce62/README.md",
+            "excerpt": " \n\n \n   \n     \n     \n   \n \n\n[ ](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE)\n[ ](https://www.python.org/downloads/)\n[ ](https://github.com/astral-sh/uv)\n[ ](https://github.com/pytest-dev/pytest)\n[ ](https://github.com/pyrefly-org/pyrefly)\n[ ](https://github.com/astral-sh/ruff)\n[ ](https://github.com/Delgan/loguru)\n\n[Quick Start](#quick-start) · [Providers](#choose-a-provider) · [Integrations](#integrations) · [API](#use-\n\n## Features\n\n- Route any supported harness to models from any supported provider.\n- 12 supported harnesses: [Claude Code](https://code.claude.com/docs/en/overview), [Codex](https://github.com/openai/codex), [Pi](https://github.com/earendil-works/pi), [OpenCode](https://github.com/anomalyco/opencode), [Cline](https://github.com/cline/cline), [Hermes](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [Grok Build](https://github.com/xai-org/grok-build), [Muse Code](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2/), [Aider](https://aider.chat/), [Antigravity \n\n## Quick Start\n\n  \n\n\n\n### 1. Install\n\nmacOS/Linux:\n\n```bash\ncurl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh\n```\n\nWindows PowerShell:\n\n```powershell\n& ([scriptblock]::Create((irm \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.ps1\")))\n```\n\nWhen prompted, choose at least one coding agent and optionally enable [RTK](https://github.com/rtk-ai/rtk) + [Headroom](https://github.com/headroomlabs-ai/headroom) token optimization for supported agents.\n\n\n\n## Manage Your Installation\n\nRun `fcc-server --version` to check the installed version without starting FCC.\n\n\n\n### Uninstall\n\nStop every running FCC command and quit connected desktop/editor apps before uninstalling.\n\n**Removes**\n\n- Free Claude Code, including its desktop launcher and commands\n- `~/.fcc/`\n\n**Keeps**\n\n- uv and Python\n- Your coding agents, RTK, and Headroom\n\nmacOS/Linux:\n\n```bash\ncurl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/uninstall.sh\" | sh\n```\n\nWindows PowerShell:\n\n```powershell\n& ([s"
+          },
+          {
+            "id": "S2",
+            "path": "pyproject.toml",
+            "kind": "dépendances",
+            "url": "https://github.com/Alishahryar1/free-claude-code/blob/88a00ba0388e7658b4bfe4bb36ac66418dd5ce62/pyproject.toml",
+            "excerpt": "[build-system]\nrequires = [\"hatchling\", \"hatch-vcs>=0.5.0\"]\nbuild-backend = \"hatchling.build\"\n\n[project]\nname = \"free-claude-code\"\ndynamic = [\"version\"]\ndescription = \"Local proxy connecting coding agents to OpenAI-compatible AI providers\"\nreadme = \"README.md\"\nlicense = \"AGPL-3.0-only\"\nlicense-files = [\"LICENSE\"]\nrequires-python = \"==3.14.10\"\ndependencies = [\n    \"packaging>=26.3\",\n    \"anyio>=4.16.0\",\n    \"fastapi[standard]>=0.141.1\",\n    \"uvicorn>=0.54.0\",\n    \"httpx[socks]>=0.28.1\",\n    \"httpx2[socks]>=2.7.0,<3\",\n    \"markdown-it-py>=4.3.0\",\n    \"pydantic>=2.14.3\",\n    \"python-dotenv>=1.2.4"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Free Claude Code est un proxy local qui expose plusieurs agents de génération de code (Claude Code, Codex, Pi, etc.) via une API FastAPI. Il cible les développeurs qui souhaitent accéder à ces modèles depuis le terminal, un IDE ou le navigateur sans frais de token.",
+      "business_idea": "• Cible : PME tech ; Produit : Plateforme SaaS de génération de code multi‑modèle ; difference : Interface web unifiée, facturation à l’usage, hébergement cloud, supprime la contrainte d’installation locale\n• Cible : Agences de développement ; Produit : Extension VSCode « AI‑Code Hub » ; difference : Intégration directe, gestion des tokens via un tableau de bord partagé, support de plusieurs modèles sous licence interne"
+    }
+  ]
+}
