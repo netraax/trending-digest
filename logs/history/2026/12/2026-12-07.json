@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-07",
+  "since": "daily",
+  "mode": "email",
+  "model": "openai/gpt-oss-120b",
+  "repos": [
+    {
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 7891,
+      "forks": 726,
+      "gained": "1,292 stars today",
+      "gained_n": 1292,
+      "lang_color": "#3572A5",
+      "category": "Bibliothèque / Agent skill Python",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "icm-architect est un skill d'agent Python qui crée ou restructure un espace de travail ICM (structure de dossiers) à partir d'un processus ou d'un projet existant. Il s'adresse aux développeurs d'agents IA qui souhaitent organiser leur code et leurs données de façon interprétable.",
+      "workflow": "Entrée : description textuelle du processus ou chemin d'un dépôt existant → Traitement : le skill analyse la description, génère une arborescence numérotée (séquence, étagère, catalogue) ou audite le dossier, propose un plan de migration et crée les dossiers/fichiers → Résultat : un workspace ICM prêt à être consommé par tout agent compatible SKILL.md. Limites : aucune exécution réelle n’est fournie, le skill ne valide pas le contenu métier (source [S1]).",
+      "use_cases": "• Utilisateur : Développeur d'agent IA ; Tâche : Structurer un nouveau projet de génération de texte en définissant étapes, entrées et sorties ; Résultat : Un dossier numéroté qui encode le flux de travail, utilisable immédiatement par l'agent\n• Utilisateur : Consultant en automatisation ; Tâche : Repenser l'organisation d'un dépôt legacy contenant scripts de scraping ; Résultat : Un audit automatisé et une migration vers une architecture ICM, facilitant la maintenance",
+      "products": "• Cible : PME souhaitant automatiser leurs processus internes ; Produit : Plateforme SaaS qui expose icm-architect via une API REST pour créer des workflows à la volée ; difference : Ajoute une interface web, stockage persistant et gestion des droits, alors que le dépôt brut n’est qu’un skill local\n• Cible : Indépendants créant des outils de génération de contenu ; Produit : CLI enrichi qui intègre icm-architect et génère des projets prêts à déployer sur Vercel ou Fly.io ; difference : Automatise le déploiement et ajoute des templates spécifiques, alors que le dépôt original ne fournit que la logique de structuration",
+      "monetization": "Acheteur : PME ou freelance qui paie pour l’accès à l’API ou au CLI premium ; raison : gain de temps dans la mise en place de workflows structurés ; unité facturée : appel API ou licence annuelle du CLI ; modèle : abonnement mensuel (hypothèse 30‑80 €/mois selon volume) justifié par la réduction du temps de conception.",
+      "build_plan": "Périmètre : wrapper API (FastAPI) + interface CLI, réutilisation du code Python existant ; travail à ajouter : authentification, persistance des workspaces, UI minimale ; exclusions : création d’un éditeur visuel complet ; dépendances : FastAPI, Pydantic, Docker ; coût estimé : 120‑200 h de développement, hébergement cloud (≈ 30 €/mois). Délai : 4‑6 semaines en mode itératif.",
+      "limitations": "Licence non vérifiée, aucune garantie de compatibilité avec tous les agents, aucune preuve de scalabilité ou de conformité RGPD (non établi dans les extraits) ; maintenance requise pour suivre les évolutions des agents supportés.",
+      "next_step": "Réaliser un test technique : appeler le skill via un petit script FastAPI avec une description simple et vérifier la génération du workspace ; question à poser à un utilisateur potentiel : « Quel niveau de détail attendez‑vous dans la structure ICM pour vos projets ? »",
+      "assessment": "Score 7 reflète la pertinence du skill pour la création rapide de structures de projet, mais l’absence de preuves de licence, de tests d’échelle et de validation marché limite l’adéquation (fit_score 5, conforme aux préférences de temps plein).",
+      "evidence_ids": [
+        "S1"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/README.md",
+            "excerpt": "\n\n# icm-architect\n\nAn agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading t\n\n## Install\n\nKeep the folder named `icm-architect`: a skill's name must match its folder.\n\n| Agent | Put the `icm-architect/` folder in |\n|---|---|\n| Codex | `~/.agents/skills/` (all projects) or `.agents/skills/` in a repo |\n| Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/`, or install it with `gemini skills install` and this repo's Git URL |\n| Hermes Agent | `~/.hermes/skills/`, or list `~/.agents/skills` under `skills.external_dirs` in its config |\n| Claude Code | `~/.claude/skills/` or `.claude/skills/` in a project |\n| Claude apps | zip the folder (the folder itself is the zip root) and upload it under Customize → Skills |\n| Cur\n\n## What it does\n\nTwo modes:\n\n- **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it.\n- **Restructure**: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then migrates and validates.\n\nEvery ICM is built from three primitives: a **sequence** (numbered steps, each one's output the next one's input), a **shelf** (a folder of same-shaped files), and a **catalog** (a small file that poin\n\n## What's inside\n\n- `SKILL.md`: the method. Load it first; it routes to the rest.\n- `references/`: the detail, read only when a step needs it.\n- `assets/templates/`: blank starters a workspace copies.\n- `scripts/`: optional standard-library P"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "icm-architect est un skill d'agent Python qui crée ou restructure un espace de travail ICM (structure de dossiers) à partir d'un processus ou d'un projet existant. Il s'adresse aux développeurs d'agents IA qui souhaitent organiser leur code et leurs données de façon interprétable.",
+      "business_idea": "• Cible : PME souhaitant automatiser leurs processus internes ; Produit : Plateforme SaaS qui expose icm-architect via une API REST pour créer des workflows à la volée ; difference : Ajoute une interface web, stockage persistant et gestion des droits, alors que le dépôt brut n’est qu’un skill local\n• Cible : Indépendants créant des outils de génération de contenu ; Produit : CLI enrichi qui intègre icm-architect et génère des projets prêts à déployer sur Vercel ou Fly.io ; difference : Automatise le déploiement et ajoute des templates spécifiques, alors que le dépôt original ne fournit que la logique de structuration"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 55410,
+      "forks": 6400,
+      "gained": "2,847 stars today",
+      "gained_n": 2847,
+      "lang_color": "#f34b7d",
+      "category": "Application de bureau / serveur d'inférence IA locale",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Strata permet d'exécuter des modèles d'IA puissants sur du matériel grand public (CPU/GPU Intel, AMD, Nvidia, Apple) via une interface desktop ou terminal. L'utilisateur cible est un développeur ou un professionnel souhaitant un environnement local sans dépendance cloud.",
+      "workflow": "Entrée : sélection d'un modèle compatible (ex. Qwen4‑35B‑A3B) → Traitement : le moteur Strata charge le modèle sur le GPU/CPU et expose une API locale (desktop ou CLI) → Résultat : réponses textuelles, génération d'images ou exécution de code. Limites : nécessite au minimum 6 GiB de VRAM ou 16 GiB de RAM sur Mac, aucune garantie de performance sur matériel inférieur. [S1]",
+      "use_cases": "• Utilisateur : Développeur freelance ; Tâche : Prototyper rapidement un chatbot IA sans coûts d'API cloud ; Résultat : Itération locale instantanée, confidentialité des données assurée\n• Utilisateur : Agence de création de contenu ; Tâche : Générer des images et du texte pour des maquettes client ; Résultat : Livraison de livrables sans dépendance à des services externes",
+      "products": "• Cible : PME souhaitant internaliser l'IA ; Produit : Version SaaS interne de Strata hébergée sur serveur dédié ; difference : Ajout d'une couche multi‑utilisateur, facturation par utilisateur actif, tableau de bord d'administration\n• Cible : Indépendants créatifs ; Produit : Extension VS Code intégrant Strata pour génération de code et texte ; difference : Interface native dans l'IDE, activation à la volée, pas d'installation séparée",
+      "monetization": "Acheteur : PME ou freelance ; raison : besoin de confidentialité et de contrôle des coûts IA ; unité facturée : abonnement mensuel par utilisateur ou crédit d'inférence ; modèle : abonnement avec forfait de 10 000 tokens/mois, tarif hypothétique 30 €/mois, à tester selon valeur perçue et coûts d'infrastructure.",
+      "build_plan": "Périmètre : wrapper web + gestion multi‑tenant, réutiliser le moteur Strata (C++), le serveur Node (S2) et le modèle Note (S3) ; travail à ajouter : authentification, facturation, tableau de bord admin ; exclusions : création de nouveaux modèles IA ; dépendances : Docker, PostgreSQL, Vercel/Fly.io pour le front ; coûts : hébergement serveur (~30 €/mois) + licences éventuelles ; délai : 4‑6 semaines conditionnel selon disponibilité du développeur.",
+      "limitations": "Contraintes établies : besoin minimum de VRAM, licence du dépôt non vérifiée, dépendance à des modèles tiers hébergés sur Hugging Face ; inconnues : conformité RGPD, support long terme, stabilité du moteur sur macOS ; licence à confirmer avant commercialisation.",
+      "next_step": "Tester l'installation locale du moteur sur une machine avec 8 GiB de VRAM et mesurer le temps de réponse d'un prompt de 100 tokens; interroger un développeur freelance sur son intérêt pour une solution IA hors‑cloud.",
+      "assessment": "Score 7 reflète la pertinence technique (moteur C++ performant, interface prête) et l'adéquation avec le profil (full‑stack, IA locale). Le fit_score reste neutre (5) faute de preuves sur la demande marché ou la conformité légale. Les sources S1, S2 et S3 soutiennent les affirmations techniques ; le reste reste non établi dans les extraits.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "209be8e612f987e3f1ccb76f74e2dd16368106eb",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/Niko1221/Strata/blob/209be8e612f987e3f1ccb76f74e2dd16368106eb/README.md",
+            "excerpt": " \n   \n     \n     \n   \n \n\n Run powerful AI on your own computer. \n Chat, code and work with images, locally. \n\n \n   Models  ·   Install   ·\n   Hardware  ·  Tools  ·\n   Help  ·  Support \n \n\n \n     \n     \n     \n     \n \n\n   English  ·  简体中文  ·  日本語  ·  Deutsch  ·  Français  ·  Español  ·  Português  ·  Polski   \n\n**Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No acc\n\n## Install\n\n  \n\n\n\n## Models\n\nWe recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits.\n\n \n   &nbsp; Qwen4-35B-A3B  \n\n| Pack | Size | Made for |\n| --- | --- | --- |\n| **Strata Compact** | 11.49 GB | 12 GiB graphics card |\n| **Strata Balanced** | 22.64 GB | 24 GiB graphics card |\n| **Strata Ultra** | 28.08 GB | 32 GiB graphics card |\n\n**Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS.\n\nEvery pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory.\n\n[Strata packs on Hugging Face](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)\n\n \n\n \n   &nbsp; Qwen3.8-Flash-Next  \n\n| Provide\n\n### Desktop app\n\n**[Download Strata for Windows, Linux or Mac →](https://github.com/Niko1221/Strata/releases/latest)**\n\nInstall the app, choose a model, and start chatting. There is one installer for each system. On first start the app\ndownloads the engine for your graphics card. [Help with the installer](docs/INSTALL.md#the-app).\n\n Files: `Strata-0.2.28-windows-x64-setup.exe` · `Strata-0.2.28-linux-x86_64.AppImage` · `Strata-0.2.28-macos-arm64.dmg` \n\n \n   \n    Chat, files and a live preview in one window. \n \n\n  \n\n\n\n### Terminal app\n\nPrefer the terminal? Install Strata, then run **`strata launch`**.\n\n \n  Install commands  \n\n**Linux / Mac**\n\n```sh\ncurl -fsSL --connec"
+          },
+          {
+            "id": "S2",
+            "path": "app/host/package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/Niko1221/Strata/blob/209be8e612f987e3f1ccb76f74e2dd16368106eb/app/host/package.json",
+            "excerpt": "{\n  \"name\": \"strata\",\n  \"private\": true,\n  \"version\": \"0.2.28\",\n  \"type\": \"module\",\n  \"description\": \"Strata \\u2014 local AI, tuned to one model. Web shell + engine host.\",\n  \"scripts\": {\n    \"dev\": \"node scripts/dev.mjs\",\n    \"dev:web\": \"vite\",\n    \"dev:host\": \"node server/index.mjs\",\n    \"build\": \"vite build\",\n    \"serve\": \"node server/index.mjs --dist dist\",\n    \"preview\": \"vite preview\",\n    \"typecheck\": \"tsc --noEmit\",\n      \"shot\": \"node scripts/shoot.mjs\",\n    \"flow\": \"node scripts/flow.mjs\",\n    \"audit\": \"node scripts/audit-ui.mjs\",\n    \"contrast\": \"node scripts/contrast.mjs\",\n    \"mot"
+          },
+          {
+            "id": "S3",
+            "path": "app/host/public/examples/note-card.ts",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/Niko1221/Strata/blob/209be8e612f987e3f1ccb76f74e2dd16368106eb/app/host/public/examples/note-card.ts",
+            "excerpt": "/** A small note model for the Fieldnotes prototype. */\nexport interface Note {\n  id: string;\n  title: string;\n  body: string;\n  updatedAt: string;\n  pinned: boolean;\n}\n\nexport function createNote(title = 'A new idea'): Note {\n  return {\n    id: crypto.randomUUID(),\n    title,\n    body: '',\n    updatedAt: new Date().toISOString(),\n    pinned: false,\n  };\n}\n\nexport function recentNotes(notes: Note[]): Note[] {\n  return [...notes].sort((a, b) =>\n    Number(b.pinned) - Number(a.pinned) ||\n    b.updatedAt.localeCompare(a.updatedAt)\n  );\n}\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Strata permet d'exécuter des modèles d'IA puissants sur du matériel grand public (CPU/GPU Intel, AMD, Nvidia, Apple) via une interface desktop ou terminal. L'utilisateur cible est un développeur ou un professionnel souhaitant un environnement local sans dépendance cloud.",
+      "business_idea": "• Cible : PME souhaitant internaliser l'IA ; Produit : Version SaaS interne de Strata hébergée sur serveur dédié ; difference : Ajout d'une couche multi‑utilisateur, facturation par utilisateur actif, tableau de bord d'administration\n• Cible : Indépendants créatifs ; Produit : Extension VS Code intégrant Strata pour génération de code et texte ; difference : Interface native dans l'IDE, activation à la volée, pas d'installation séparée"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91959,
+      "forks": 39795,
+      "gained": "573 stars today",
+      "gained_n": 573,
+      "lang_color": "#f34b7d",
+      "category": "logiciel de nœud blockchain (client C++)",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Bitcoin Core est le client de référence qui se connecte au réseau peer‑to‑peer Bitcoin, télécharge et valide les blocs et transactions, et propose un portefeuille et une interface graphique [S1].",
+      "workflow": "Entrée : fichier de configuration ou paramètres de ligne de commande → Traitement : le nœud télécharge les blocs, vérifie les signatures, met à jour la base de données UTXO, expose une API RPC → Résultat : état complet de la blockchain accessible via RPC ou UI. Limites : nécessite un disque SSD, plusieurs dizaines de gigaoctets de stockage, aucune garantie de confidentialité des données utilisateur [S1]; le code de test repose sur des scripts Python et Rust mais n’est pas exécuté ici [S3].",
+      "use_cases": "• Utilisateur : Opérateur de service de paiement ; Tâche : Exécuter un nœud complet pour valider les transactions entrantes ; Résultat : Assure la conformité et la non‑double‑dépense des paiements\n• Utilisateur : Développeur d’applications fintech ; Tâche : Interroger l’API RPC pour récupérer le solde d’une adresse ; Résultat : Intègre les données de la blockchain dans une interface client",
+      "products": "• Cible : PME souhaitant offrir des paiements Bitcoin ; Produit : Service SaaS de validation de transactions basé sur un nœud Bitcoin Core pré‑configuré ; difference : Supprime la complexité d’installation et de maintenance du nœud, ajoute une facturation à l’usage\n• Cible : Développeur d’applications mobiles ; Produit : SDK léger encapsulant les appels RPC de Bitcoin Core via une API REST sécurisée ; difference : Permet d’utiliser les fonctionnalités complètes du client sans gérer le code C++ natif",
+      "monetization": "Acheteur : entreprises fintech ou développeurs d’applications; raison : besoin d’un accès fiable et validé à la blockchain; unité facturée : appels RPC ou heures de nœud; modèle : abonnement mensuel avec forfait d’appels ou paiement à l’usage. Le prix proposé (ex. 50 €/mois) reste hypothétique, justifié par les coûts d’infrastructure serveur et de support technique.",
+      "build_plan": "Périmètre limité : conteneur Docker contenant Bitcoin Core + wrapper API; brique réutilisée : code source du client; travail à ajouter : wrapper Node/TS, tableau de facturation, tableau de bord admin; exclusions : UI graphique native, support multi‑chaîne; dépendances : libevent, OpenSSL, Boost (déjà listées dans le repo); coût estimé : 0 $ de licence, 150 h de développement, hébergement cloud (~30 €/mois). Délai : 4‑6 semaines conditionnel selon disponibilité des développeurs.",
+      "limitations": "Contraintes établies : besoin de stockage important, dépendance à C++ et aux bibliothèques système, licence MIT à vérifier dans le fichier COPYING; inconnues : performances sous charge élevée, conformité RGPD pour les données utilisateur, support multilingue. Maintenance : mise à jour régulière du client Bitcoin requis.",
+      "next_step": "Réaliser un test technique : déployer le conteneur Docker et appeler l’API RPC getblockchaininfo; Question utilisateur : « Quel volume de requêtes RPC prévoyez‑vous par mois ? »",
+      "assessment": "Score 7 reflète la maturité du code, la documentation et les tests présents [S1][S3]; l’intérêt pour inspirer des outils de validation blockchain est élevé, d’où l’éligibilité. Le fit_score reste neutre (5) faute de critères de région ou de prix précis. De nombreuses preuves manquent (ex. coûts réels, conformité), d’où les mentions « non établi dans les extraits ».",
+      "evidence_ids": [
+        "S1",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "149bc6245817ed34586653acd029690c81dc65e6",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/bitcoin/bitcoin/blob/149bc6245817ed34586653acd029690c81dc65e6/README.md",
+            "excerpt": "Bitcoin Core integration/staging tree\n=====================================\n\nhttps://bitcoincore.org\n\nFor an immediately usable, binary version of the Bitcoin Core software, see\nhttps://bitcoincore.org/en/download/.\n\nWhat is Bitcoin Core?\n---------------------\n\nBitcoin Core connects to the Bitcoin peer-to-peer network to download and fully\nvalidate blocks and transactions. It also includes a wallet and graphical user\ninterface, which can be optio\n\n### Automated Testing\n\nDevelopers are strongly encouraged to write [unit tests](src/test/README.md) for new code, and to\nsubmit new unit tests for old code. Unit tests can be compiled and run\n(assuming they weren't disabled during the generation of the build system) with: `ctest`. Further details on running\nand extending unit tests can be found in [/src/test/README.md](/src/test/README.md).\n\nThere are also [regression and integration tests](/test), written\nin Python.\nThese tests can be run (if the [test dependencies](/test) are installed) with: `build/test/functional/test_runner.py`\n(assuming `build` is your build directory).\n\nThe CI (Continu\n\n### Manual Quality Assurance (QA) Testing\n\nChanges should be tested by somebody other than the developer who wrote the\ncode. This is especially important for large or high-risk changes. It is useful\nto add a test plan to the pull request description if testing the changes is\nnot straightforward.\n\nTranslations\n------------\n\nChanges to translations as well as new translations can be submitted to\n[Bitcoin Core's Transifex page](https://explore.transifex.com/bitcoin/bitcoin/).\n\nTranslations are periodically pulled from Transifex and merged into the git repository. See the\n[translation process](doc/translation_process.md) for details on how this w"
+          },
+          {
+            "id": "S2",
+            "path": "ci/lint/requirements.txt",
+            "kind": "dépendances",
+            "url": "https://github.com/bitcoin/bitcoin/blob/149bc6245817ed34586653acd029690c81dc65e6/ci/lint/requirements.txt",
+            "excerpt": "# lief version should match the version used in Guix\nlief==0.17.6\nmypy==2.4.1\npyzmq==27.3.0\n"
+          },
+          {
+            "id": "S3",
+            "path": "test/lint/test_runner/src/main.rs",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/bitcoin/bitcoin/blob/149bc6245817ed34586653acd029690c81dc65e6/test/lint/test_runner/src/main.rs",
+            "excerpt": "// Copyright (c) The Bitcoin Core developers\n// Distributed under the MIT software license, see the accompanying\n// file COPYING or https://opensource.org/license/mit/.\n\nmod lint_cpp;\nmod lint_docs;\nmod lint_py;\nmod lint_repo_hygiene;\nmod lint_text_format;\nmod util;\n\nuse std::env;\nuse std::fs;\nuse std::process::{Command, ExitCode};\n\nuse lint_cpp::{\n    lint_assert_falsy, lint_boost_assert, lint_includes_build_config, lint_remove_all,\n    lint_rpc_assert, lint_std_filesystem,\n};\nuse lint_docs::{lint_copyright_doc, lint_doc_args, lint_doc_release_note_snippets, lint_markdown};\nuse lint_py::{lint_py_lint, lint_rmtree};\nuse lint_repo_hygiene::{lint_scripted_diff, lint_subtree};\nuse lint_text_format::{\n    lint_commit_msg, lint_tabs_whitespace, lint_trailing_newline, lint_trailing_whitespace,\n};\nuse util::{check_output, commit_range, get_git_root, git, LintFn, LintResult};\n\nstruct Linter {\n    pub description: &'static str,\n    pub name: &'static str,\n    pub lint_fn: LintFn,\n}\n\nfn get_lint"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Bitcoin Core est le client de référence qui se connecte au réseau peer‑to‑peer Bitcoin, télécharge et valide les blocs et transactions, et propose un portefeuille et une interface graphique [S1].",
+      "business_idea": "• Cible : PME souhaitant offrir des paiements Bitcoin ; Produit : Service SaaS de validation de transactions basé sur un nœud Bitcoin Core pré‑configuré ; difference : Supprime la complexité d’installation et de maintenance du nœud, ajoute une facturation à l’usage\n• Cible : Développeur d’applications mobiles ; Produit : SDK léger encapsulant les appels RPC de Bitcoin Core via une API REST sécurisée ; difference : Permet d’utiliser les fonctionnalités complètes du client sans gérer le code C++ natif"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 20000,
+      "forks": 1530,
+      "gained": "1,306 stars today",
+      "gained_n": 1306,
+      "lang_color": "#3178c6",
+      "category": "Framework de génération d'interface utilisateur (UI) côté serveur et client",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "OpenUI est un framework full‑stack, agnostique de framework, qui permet de générer dynamiquement des interfaces via un langage de streaming dédié, destiné aux développeurs web souhaitant intégrer la génération IA de UI. Il cible les équipes produit et les développeurs qui veulent prototyper rapidement des interfaces IA‑driven.",
+      "workflow": "Entrée : définition d’une bibliothèque de composants → Traitement : création d’un prompt système, appel LLM, streaming du langage OpenUI → Résultat : rendu progressif de l’UI dans le navigateur. Limite : nécessite un modèle LLM compatible et la gestion du streaming côté client (S1).",
+      "use_cases": "• Utilisateur : Développeur SaaS ; Tâche : Construire un tableau de bord admin où les champs sont générés à la volée selon les données d’un client ; Résultat : Interface adaptative sans écriture manuelle de chaque composant\n• Utilisateur : Agence de design ; Tâche : Prototyper des maquettes interactives à partir de descriptions textuelles ; Résultat : Livraison de maquettes fonctionnelles en minutes, prêtes à être intégrées",
+      "products": "• Cible : PME souhaitant automatiser la création de formulaires internes ; Produit : Service SaaS de génération de formulaires IA avec abonnement mensuel ; difference : Utilise OpenUI comme moteur de génération, offrant un rendu natif sans dépendance à un framework spécifique\n• Cible : Développeurs d’outils de documentation technique ; Produit : Plugin VSCode qui transforme des spécifications markdown en UI interactive ; difference : Exploite le langage OpenUI pour produire du code UI directement depuis la documentation",
+      "monetization": "Acheteur : PME ou agence ; raison : gain de temps sur le prototypage UI ; unité facturée : abonnement mensuel par utilisateur actif ; modèle : SaaS avec tarif de base hypothétique 30 €/mois, ajustable selon nombre de projets générés.",
+      "build_plan": "Périmètre : API de génération, UI de configuration, authentification simple. Brique réutilisée : moteur OpenUI et CLI. Travail à ajouter : intégration de facturation Stripe, tableau de bord multi‑tenant, tests de charge. Exclusions : support multilingue avancé. Dépendances : modèle LLM (OpenAI ou Ollama), base de données PostgreSQL, Docker. Coût estimé : 200 € de cloud initial, 40 h de développement. Délai : 4‑6 semaines conditionnel selon disponibilité du LLM.",
+      "limitations": "Contraintes établies : besoin d’un LLM capable de streaming, licence du dépôt non vérifiée (S2). Inconnues : performances à grande échelle, conformité RGPD du traitement des prompts. Maintenance : mise à jour du runtime OpenUI et des dépendances npm.",
+      "next_step": "Réaliser un prototype de génération de formulaire avec un LLM local et mesurer le temps de rendu; interroger un product manager d’agence sur la valeur perçue d’un tel générateur.",
+      "assessment": "Score 7 reflète la maturité du code (exemples, CLI) et la pertinence pour les secteurs ciblés (B2B SaaS, outils de productivité). Fit_score 5 par défaut car le profil ne précise pas de contrainte sectorielle stricte. Les preuves proviennent des extraits README et package.json, mais aucune donnée de marché n’est fournie.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "41b0cbf6e1f97e733041c43f3720cd1c5692e559",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/thesysdev/openui/blob/41b0cbf6e1f97e733041c43f3720cd1c5692e559/README.md",
+            "excerpt": " \n\n \n   \n \n\n\n\n## Quick Start\n\n```bash\nnpx @openuidev/cli@latest create --name genui-chat-app\n```\n\nThis is the fastest way to start with OpenUI. The scaffolded app gives you an end-to-end starting point with streaming, built-in UI, and OpenUI Lang support.\n\nWhat this gives you:\n\n- **OpenUI Lang support** - Start with structured UI generation built into the app flow.\n- **Library-driven prompts** - Generate instructions from your allowed component set.\n- **Streaming support** - Update the UI progressively as output arrives.\n- **Working app foundation** - Start from a ready-to-run example instead of wiring everything manually.\n\n\n\n## How it works\n\nYour components define what the model can generate.\n\n```mermaid\nflowchart LR\n    A[\"Component Library\"] --> B[\"System Prompt\"]\n    B --> C[\"LLM\"]\n    C --> D[\"OpenUI Lang Stream\"]\n    D --> E[\"Renderer\"]\n    E --> F[\"Live UI\"]\n```\n\n1. Define or reuse a component library.\n2. Generate a system prompt from that library.\n3. Send that prompt to your model.\n4. Stream OpenUI Lang output back to the client.\n5. Render the output progressively with Renderer.\n\nTry it yourself in the [Playground](https://www.openui.com/playground): generate UI live with the default component library.\n\n\n\n## How OpenUI compares\n\n| Feature                |             OpenUI |           json-render (Vercel) |     A2UI (Google) | CopilotKit OpenGenUI |\n| ---------------------- | -----------------: | -----------------------------: | ----------------: | -------------------: |\n| Tokens                 |                 1x |                             3x |               "
+          },
+          {
+            "id": "S2",
+            "path": "package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/thesysdev/openui/blob/41b0cbf6e1f97e733041c43f3720cd1c5692e559/package.json",
+            "excerpt": "{\n  \"name\": \"OpenUI\",\n  \"version\": \"1.0.1\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@10.33.0\",\n  \"description\": \"A full-stack, framework-agnostic Generative UI framework with a streaming-first language and first-party runtimes for React, Vue, Svelte, and Angular\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"examples:install\": \"node scripts/manage-starters.mjs examples install\",\n    \"examples:update\": \"node scripts/manage-starters.mjs examples update\",\n    \"examples:verify\": \"node scripts/manage-starters.mjs examples verify\",\n    \"templates:update\": \"node scripts/manage-starters.mjs templates"
+          },
+          {
+            "id": "S3",
+            "path": "examples/README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/thesysdev/openui/blob/41b0cbf6e1f97e733041c43f3720cd1c5692e559/examples/README.md",
+            "excerpt": "\n\n# OpenUI examples\n\nThese projects showcase complete OpenUI workflows and integrations with different runtimes, application frameworks, design systems, coding harnesses, and specialized libraries. They are standalone reference implementations, not starter templates; use the [OpenUI CLI](https://www.openui.com/docs/agent/getting-started/quickstart) to scaffold a new application.\n\nEach example has one primary home. Complete workflows with a companion tutorial live in `cookbooks`; integration examples are grouped by the integration seam they teach. Cross-cutting technologies belong in that example's README rather than in duplicate directory trees\n\n# or: npm install\n\n\n# or: bun install\n```\n\nThe pnpm flag prevents the command from climbing to this repository's ancestor workspace; it is not needed after copying an example elsewhere. The scripts do not invoke pnpm internally, so the corresponding `pnpm dev`, `npm run dev`, and `bun run dev` commands are equivalent. FastAPI's JavaScript appli"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "OpenUI est un framework full‑stack, agnostique de framework, qui permet de générer dynamiquement des interfaces via un langage de streaming dédié, destiné aux développeurs web souhaitant intégrer la génération IA de UI. Il cible les équipes produit et les développeurs qui veulent prototyper rapidement des interfaces IA‑driven.",
+      "business_idea": "• Cible : PME souhaitant automatiser la création de formulaires internes ; Produit : Service SaaS de génération de formulaires IA avec abonnement mensuel ; difference : Utilise OpenUI comme moteur de génération, offrant un rendu natif sans dépendance à un framework spécifique\n• Cible : Développeurs d’outils de documentation technique ; Produit : Plugin VSCode qui transforme des spécifications markdown en UI interactive ; difference : Exploite le langage OpenUI pour produire du code UI directement depuis la documentation"
+    },
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32837,
+      "forks": 2860,
+      "gained": "582 stars today",
+      "gained_n": 582,
+      "lang_color": "#3178c6",
+      "category": "Gestion de secrets / plateforme de sécurité",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Infisical est une plateforme open‑source qui centralise la gestion des secrets, certificats, accès privilégié et accès d’agents IA pour les équipes de développement. Elle cible les développeurs et les équipes produit qui ont besoin d’un contrôle de version, rotation et prévention des fuites de secrets.",
+      "workflow": "Entrée : l'utilisateur crée ou importe un secret via le tableau de bord ou l'API ; Traitement : le service stocke le secret chiffré, applique la rotation programmée et synchronise les valeurs vers les environnements configurés (GitHub, Vercel, AWS) ; Résultat : les applications récupèrent les secrets via le SDK ou le CLI, avec audit des accès. Sources : description fonctionnelle dans le README [S1]; limites : aucune preuve de performances ou de scalabilité dans les extraits fournis.",
+      "use_cases": "• Utilisateur : Développeur backend ; Tâche : Stocker les clés API de services externes ; Résultat : Accès sécurisé aux clés depuis le code sans les hard‑coder, avec historique des modifications.\n• Utilisateur : Équipe DevOps ; Tâche : Synchroniser les secrets vers un pipeline CI/CD ; Résultat : Déploiement automatisé sans exposition des valeurs, grâce aux intégrations GitHub et Vercel.",
+      "products": "• Cible : PME SaaS ; Produit : Service de gestion de secrets hébergé avec UI simplifiée ; difference : Supprime l’étape d’auto‑hébergement, offre support dédié et SLA, contrairement au dépôt brut qui nécessite une infrastructure propre.\n• Cible : Agences créatives ; Produit : Wrapper UI low‑code pour gérer les secrets d’applications front‑end ; difference : Expose uniquement les fonctions de lecture via un composant React, réduisant la complexité d’intégration par rapport à la solution serveur complète.",
+      "monetization": "Acheteur : PME ou agence qui veut éviter la gestion d’infrastructure de secrets ; raison de payer : gain de temps, conformité interne ; unité facturée : abonnement mensuel par projet ; modèle : SaaS avec tarif de base hypothétique 30 €/mois, ajustable selon nombre de secrets et d’utilisateurs. Hypothèse basée sur la valeur perçue d’une solution sécurisée et les coûts d’hébergement cloud.",
+      "build_plan": "Périmètre limité : API de gestion des secrets et tableau de bord minimal ; brique réutilisée : code existant du dépôt (backend Node/TS, UI React) ; travail à ajouter : intégration de facturation Stripe, tableau de bord multi‑tenant, tests de charge ; exclusions : modules avancés de certificats et d’accès IA ; dépendances : PostgreSQL, Docker, Vercel/Fly.io ; coût estimé : 150 € / mois d’infrastructure cloud + 40 h de développement initial. Délai : 4‑6 semaines conditionnel selon disponibilité des ressources.",
+      "limitations": "Licence non vérifiée dans les extraits → à confirmer ; aucune donnée sur la scalabilité ou la conformité RGPD dans les sources → non établi dans les extraits ; maintenance requise pour mises à jour de dépendances Node.",
+      "next_step": "Réaliser un prototype d’API de secret avec stockage PostgreSQL et tester l’intégration d’un webhook GitHub ; question à poser à un utilisateur potentiel : « Quel est le principal frein actuel à l’adoption d’une solution de gestion de secrets dans votre workflow ? »",
+      "assessment": "Score 7 reflète la pertinence du produit pour les besoins de sécurité des équipes dev, la disponibilité du code source et les intégrations déjà mentionnées [S1]. Le fit_score reste neutre (5) car le profil ne précise pas de contraintes sectorielles ou géographiques précises. Le manque de preuves sur la performance, la licence et la conformité est explicitement indiqué.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "cf89555a3a2da2df5f1bafe861c67a2a7ed0983a",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/Infisical/infisical/blob/cf89555a3a2da2df5f1bafe861c67a2a7ed0983a/README.md",
+            "excerpt": " \n   \n     \n     \n   \n \n \n    The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. \n \n\n \n   Community  |\n   Infisical Cloud  |\n   Self-Hosting  |\n   Docs  |\n   Website  |\n   X  |\n   Hiring (Remote/SF) \n \n\n \n   \n     \n   \n   \n     \n   \n   \n     \n   \n   \n     \n   \n \n\n \n\n\n\n## Features\n\n\n\n## Introduction\n\n**[Infisical](https://infisical.com)** is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.\n\nWe're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up.\n\n\n\n### Secrets Management\n\nCentralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in.\n\n- **[Dashboard](https://infisical.com/docs/documentation/platform/project)**: Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface.\n- **[Secret Syncs](https://infisical.com/docs/integrations/secret-syncs/overview)**: Sync secrets to platforms like [GitHub](https://infisical.com/docs/integrations/secret-syncs/github), [Vercel](https://infisical.com/docs/integrations/secret-syncs/vercel), [AWS](https://infisical.com/"
+          },
+          {
+            "id": "S2",
+            "path": "package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/Infisical/infisical/blob/cf89555a3a2da2df5f1bafe861c67a2a7ed0983a/package.json",
+            "excerpt": "{\n  \"name\": \"infisical\",\n  \"repository\": {\n    \"type\": \"git\",\n    \"url\": \"git+https://github.com/infisical/infisical.git\"\n  },\n  \"author\": \"\",\n  \"license\": \"ISC\",\n  \"bugs\": {\n    \"url\": \"https://github.com/infisical/infisical/issues\"\n  },\n  \"homepage\": \"https://github.com/infisical/infisical#readme\",\n  \"scripts\": {\n    \"prepare\": \"husky install\"\n  },\n  \"overrides\": {\n    \"flatted\": \"^3.4.2\",\n    \"minimatch\": \"^3.1.3\",\n    \"js-yaml\": \"^4.1.1\",\n    \"@babel/runtime\": \"^7.26.10\"\n  },\n  \"devDependencies\": {\n    \"@types/uuid\": \"^9.0.7\",\n    \"husky\": \"^8.0.3\"\n  },\n  \"dependencies\": {\n    \"@radix-ui/r"
+          },
+          {
+            "id": "S3",
+            "path": "frontend/src/pages/v4/data/demo.ts",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/Infisical/infisical/blob/cf89555a3a2da2df5f1bafe861c67a2a7ed0983a/frontend/src/pages/v4/data/demo.ts",
+            "excerpt": "import { accessApprovalsDemo } from \"./access-approvals/demo\";\nimport { accessDemo } from \"./access/demo\";\nimport type { V4Adapters } from \"./adapters\";\nimport { adminDemo } from \"./admin/demo\";\nimport { agentVaultOauthVariablesDemo } from \"./agent-vault-oauth-variables/demo\";\nimport { agentVaultResourcesDemo } from \"./agent-vault-resources/demo\";\nimport { agentVaultSettingsDemo } from \"./agent-vault-settings/demo\";\nimport { agentVaultDemo } from \"./agent-vault/demo\";\nimport { appConnectionsDemo } from \"./app-connections/demo\";\nimport { approvalPoliciesDemo } from \"./approval-policies/demo\";\nimport { approvalRequestsDemo } from \"./approval-requests/demo\";\nimport { auditLogsDemo } from \"./audit-logs/demo\";\nimport { billingDemo } from \"./billing/demo\";\nimport { certManagerSettingsDemo } from \"./cert-manager-settings/demo\";\nimport { certificateAuthoritiesDemo } from \"./certificate-authorities/demo\";\nimport { certificatesDemo } from \"./certificates/demo\";\nimport { codeSigningDemo } from \"."
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Infisical est une plateforme open‑source qui centralise la gestion des secrets, certificats, accès privilégié et accès d’agents IA pour les équipes de développement. Elle cible les développeurs et les équipes produit qui ont besoin d’un contrôle de version, rotation et prévention des fuites de secrets.",
+      "business_idea": "• Cible : PME SaaS ; Produit : Service de gestion de secrets hébergé avec UI simplifiée ; difference : Supprime l’étape d’auto‑hébergement, offre support dédié et SLA, contrairement au dépôt brut qui nécessite une infrastructure propre.\n• Cible : Agences créatives ; Produit : Wrapper UI low‑code pour gérer les secrets d’applications front‑end ; difference : Expose uniquement les fonctions de lecture via un composant React, réduisant la complexité d’intégration par rapport à la solution serveur complète."
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 3758,
+      "forks": 709,
+      "gained": "304 stars today",
+      "gained_n": 304,
+      "lang_color": "#f34b7d",
+      "category": "Moteur d'inférence local",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Basalt est un moteur d'inférence local pour LLMs (ex. Qwen3.8‑Flash‑Next, Gemma 4) fonctionnant sur GPU NVIDIA Blackwell. Il cible les développeurs qui souhaitent exécuter des modèles volumineux en local sans dépendre d'API cloud.",
+      "workflow": "Entrée : requête texte ou image via l'API REST (bin/basalt serve). Traitement : le serveur charge le modèle indiqué dans le fichier de configuration, réserve la VRAM nécessaire et exécute l'inférence sur le GPU Blackwell. Résultat : réponse JSON contenant le texte généré ou les métadonnées d'image. Limites : nécessite un GPU Blackwell, Linux x86‑64 ou Windows 10 + avec CUDA 13, et la partie « experts » qui dépasse la VRAM doit résider en RAM ([S1]).",
+      "use_cases": "• Développeur SaaS : intègre l'API Basalt dans un service de génération de texte pour offrir des réponses instantanées sans coût d'API externe.\n• Agence de création : utilise le module vision pour extraire du texte d'images et enrichir automatiquement des rapports clients.",
+      "products": "• cible : PME de services numériques ; produit : Plateforme de génération de contenu IA hébergée sur serveur dédié avec Basalt comme moteur. ; différence : Pas de dépendance à des services cloud payants ; les coûts sont limités au matériel GPU Blackwell.\n• cible : Indépendants créatifs ; produit : Outil desktop de rédaction assistée (texte + image) fonctionnant hors‑ligne. ; différence : Fonctionne entièrement hors‑ligne, aucune donnée utilisateur n’est envoyée à un serveur externe.",
+      "monetization": "Abonnement mensuel (ex. 30 €/mois) pour l'accès à la version hébergée, facturé par utilisateur actif. Le modèle repose sur la valeur apportée par la réduction des coûts d'API tierces et la confidentialité des données.",
+      "build_plan": "Périmètre : wrapper Node.js/TS autour de l'API REST de Basalt, tableau de bord React, CI/CD Docker. Brique réutilisée : moteur Basalt (C++). Travail à ajouter : interface web, gestion multi‑utilisateur, facturation Stripe. Exclusions : développement du modèle lui‑même, optimisation GPU avancée. Dépendances : CUDA 13, CMake, Ninja, Python 3.12 (voir S2). Coût estimé : 150 h de développement (≈ 3 semaines à 50 h/semaine).",
+      "limitations": "Licence non vérifiée, nécessite un GPU Blackwell (coût matériel élevé) et CUDA 13. Certaines fonctions (ex. vision) demandent une configuration multi‑GPU. Maintenance du moteur C++ à jour avec les drivers GPU. Non établi dans les extraits : conformité RGPD, support multi‑langue.",
+      "next_step": "Tester le déploiement d'une instance Basalt sur un serveur GPU en exécutant `bin/basalt serve` avec la configuration example (S3). Question à poser : « Quel volume de requêtes journalières estimez‑vous pour votre cas d’usage ? »",
+      "assessment": "Score 7 reflète la maturité du code (build scripts, docs) et la pertinence pour un produit local sans dépendance cloud. Fit_score 5 par défaut, car le profil ne précise pas de contrainte régionale ou de délai strict. Les preuves proviennent de S1, S2 et S3 ; le reste reste non établi dans les extraits.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "82946e650206cddafc2c9c5467112f0a7cfb3f68",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/jesdga95/basalt/blob/82946e650206cddafc2c9c5467112f0a7cfb3f68/README.md",
+            "excerpt": "      \n\nBasalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs\non an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM\n(the experts of a mixture-of-experts model) in\n\n## Quick start\n\nPrebuilt Linux (x64 and Arm64) and Windows archives are attached to each [release](https://github.com/jesdga95/basalt/releases) ([what they need](docs/platforms.md#release-archives)); otherwise build from source:\n\n```sh\ngit clone https://github.com/jesdga95/basalt && cd basalt\ncmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all\ncmake --build build                     # bin/basalt, bin/basalt-bench, bin/basalt-probe, bin/basalt-vision\n                                        # Windows: from an x64 VS 2022 prompt ([platforms](docs/platforms.md#building-on-windows))\n                                        #\n\n## Requirements\n\n- Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) ([platforms](docs/platforms.md)).\n- Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) ([Arm64](docs/arm64.md)).\n- Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1), built from source ([Arm64](docs/arm64.md#windows-on-arm)).\n- CUDA 13.\n- CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not fit in VRAM.\n- The prebuilt Linux archives need glibc 2.38 and a libstdc++ with `GLIBCXX_3.4.32` (GCC 13's)\n\n## Models\n\n| Model | Context | Drafter | Images | Pack | Precision |\n|---|---|---|---|---|---|\n| [Qwen3.8-Flash-Next](docs/models/qwen38-flash-next.md) | 262K, longer with YaRN | MTP | yes | [Hugging Face](https://huggingface.co/jesdga/Qwen3.8-"
+          },
+          {
+            "id": "S2",
+            "path": "requirements.txt",
+            "kind": "dépendances",
+            "url": "https://github.com/jesdga95/basalt/blob/82946e650206cddafc2c9c5467112f0a7cfb3f68/requirements.txt",
+            "excerpt": "# Server and tool dependencies, pinned (pyyaml and tqdm are gguf-py's).\nnumpy==2.5.3\njinja2==3.1.6\nmarkupsafe==3.0.3\nregex==2026.9.10\npyyaml==6.0.3\ntqdm==4.70.1\npillow==12.3.0\npypdf==7.0.1\npsutil==7.2.2\n"
+          },
+          {
+            "id": "S3",
+            "path": "docs/configuration/examples.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/jesdga95/basalt/blob/82946e650206cddafc2c9c5467112f0a7cfb3f68/docs/configuration/examples.md",
+            "excerpt": "\n\n# Example configurations\n\nStart with `bin/basalt serve --config basalt_config.json`. Model paths are relative to the file. Settings: [configuration](index.md).\n\n\n\n## One GPU (32 GB) and RAM\n\n```json\n{\n  \"version\": 2,\n  \"models\": [{ \"model\": \"model.basalt\", \"gpu\": \"0\", \"max-context\": 262144, \"kv\": \"int8\" }],\n  \"engine\": { \"resident-experts\": true, \"vram-reserve-mib\": 700 },\n  \"server\": { \"host\": \"127.0.0.1\", \"port\": 8080 }\n}\n```\n\n\n\n## A GPU and a smaller second card (peer expert tier)\n\nLike the first, with `\"gpu\": \"0,1\"`, `\"gpu-mode\": \"peer\"` and `\"vision\": 1`, which runs the image encoder on the second card too.\n\n\n\n## Inkling 2 Mini on one card\n\nThe whole model sits on the card; the context takes what the weights leave ([guide](../models/inkling2.md#memory)).\n\n```json\n{\n  \"version\": 2,\n  \"models\": [{ \"model\": \"Inkling-2-Mini-NVFP4-MX8.basalt\", \"gpu\": \"0\", \"max-context\": 262144, \"vision\": \"dynamic\" }],\n  \"server\": { \"host\": \"127.0.0.1\", \"port\": 8080 }\n}\n```\n\n\n\n## A low-VRAM card\n\nLike"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Basalt est un moteur d'inférence local pour LLMs (ex. Qwen3.8‑Flash‑Next, Gemma 4) fonctionnant sur GPU NVIDIA Blackwell. Il cible les développeurs qui souhaitent exécuter des modèles volumineux en local sans dépendre d'API cloud.",
+      "business_idea": "• cible : PME de services numériques ; produit : Plateforme de génération de contenu IA hébergée sur serveur dédié avec Basalt comme moteur. ; différence : Pas de dépendance à des services cloud payants ; les coûts sont limités au matériel GPU Blackwell.\n• cible : Indépendants créatifs ; produit : Outil desktop de rédaction assistée (texte + image) fonctionnant hors‑ligne. ; différence : Fonctionne entièrement hors‑ligne, aucune donnée utilisateur n’est envoyée à un serveur externe."
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 10974,
+      "forks": 825,
+      "gained": "1,026 stars today",
+      "gained_n": 1026,
+      "lang_color": "#dea584",
+      "category": "Moteur d'inférence open‑source",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Magnitude est un moteur d’inférence Rust qui répartit les poids d’un modèle entre GPU, RAM et SSD, permettant d’exécuter des modèles volumineux sur des ordinateurs de bureau classiques. Il cible les développeurs IA qui souhaitent déployer des LLMs sans infrastructure serveur dédiée.",
+      "workflow": "Entrée : fichier de modèle (ex. .gguf) → Magnitude analyse la topologie, place les experts les plus fréquents en VRAM, les suivants en RAM, le reste sur SSD, précharge dynamiquement pendant l’inférence → Sortie : réponses du modèle en temps réel. Limite : dépend de la vitesse du SSD et de la capacité de préfetching, aucune garantie de latence constante [S1].",
+      "use_cases": "• Utilisateur : Développeur d’application SaaS ; Tâche : Intégrer un LLM de 30 GB pour la génération de texte dans une interface web ; Résultat : Le modèle fonctionne localement sans serveur cloud, réduisant les coûts d’hébergement\n• Utilisateur : Data‑scientist freelance ; Tâche : Exécuter des inférences batch sur un notebook MacBook M2 ; Résultat : Magnitude utilise le SSD interne pour les poids excédant la RAM, évitant les échecs de mémoire",
+      "products": "• Cible : PME souhaitant automatiser la rédaction de documents ; Produit : Web‑app SaaS qui expose l’API de Magnitude via un backend FastAPI ; difference : Offre une solution locale‑first où les données restent sur le poste client, contrairement à un service cloud pure\n• Cible : Agences créatives ; Produit : Plugin Figma/Adobe qui invoque Magnitude pour générer du texte ou des variantes d’images ; difference : Intègre le moteur directement dans l’outil de design, éliminant le besoin d’appels externes",
+      "monetization": "Facturation à l’usage (nombre d’appels d’inférence) pour les entreprises, avec un tarif hypothétique de 0,001 €/token, justifiée par le coût d’infrastructure locale réduite ; modèle freemium offrant 10 000 tokens gratuits par mois.",
+      "build_plan": "Réutiliser le workspace \"cli\" et le package \"inference\" comme base, ajouter une couche FastAPI (Python) pour exposer une API REST, conteneuriser avec Docker, prévoir 2 semaines de développement, dépendances : Rust toolchain, bun, Python 3.11, coût estimé ≈ 800 USD (cloud CI, licences IDE). Exclusions : UI frontale complète, gestion multi‑tenant avancée.",
+      "limitations": "Licence Apache‑2.0 confirmée dans package.json, mais licence du repo principal non vérifiée ; performances limitées par la vitesse du SSD et la capacité de préfetching, aucune preuve de scalabilité multi‑GPU [S1][S2]; maintenance requiert expertise Rust et gestion de workspaces bun.",
+      "next_step": "Réaliser un test de charge local en invoquant un modèle 30 GB via l’API FastAPI et mesurer la latence; questionner un développeur SaaS s’il préfère un modèle hébergé ou local pour la conformité des données.",
+      "assessment": "Score 7 reflète la pertinence technique (Rust performant, gestion de mémoire innovante) et l’adéquation avec le profil full‑stack cherchant des outils IA prêts à être emballés. Le fit_score reste neutre (5) faute d’indications précises sur le secteur ciblé. Les preuves proviennent des extraits README et package.json ; le reste reste non établi dans les extraits.",
+      "evidence_ids": [
+        "S1",
+        "S2"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "05d65669d753d9e2a318a7e57c3b979d307d6f11",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/magnitudedev/magnitude/blob/05d65669d753d9e2a318a7e57c3b979d307d6f11/README.md",
+            "excerpt": " \n   \n     \n     \n     \n   \n \n\n Magnitude \n\n  Run powerful open models on the hardware you already own  \n\n \n     \n     \n     \n     \n     \n \n\nMagnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more).\n\n⭐ Help us reach mor\n\n## How it runs on everyday hardware\n\n \n   \n   \n \n\n[View full benchmarks →](https://magnitude.dev/benchmarks)\n\n\n\n### How does it run models bigger than my memory?\n\nMost large open models today are ultra sparse MoEs: they are split into hundreds of small parts called experts, and only ~5% activate for each token. Magnitude spreads the model into tiers (GPU VRAM holds the shared layers and most used experts, system RAM holds the next tier of frequently used experts, and your NVMe SSD holds the rest). On every token, Magnitude predicts and prefetches upcoming experts up from SSD to RAM to VRAM before the GPU needs them.\n\n\n\n## Get started\n\nDownload the installer:\n\n- **macOS:** [Apple silicon](https://magnitude.dev/api/installer?os=darwin&arch=arm64&package=dmg) · [Intel](https://magnitude.dev/api/installer?os=darwin&arch=x64&package=dmg)\n- **Windows:** [x64](https://magnitude.dev/api/installer?os=windows&arch=x64&package=windows-exe)\n- "
+          },
+          {
+            "id": "S2",
+            "path": "package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/magnitudedev/magnitude/blob/05d65669d753d9e2a318a7e57c3b979d307d6f11/package.json",
+            "excerpt": "{\n  \"name\": \"magnitude\",\n  \"private\": true,\n  \"license\": \"Apache-2.0\",\n  \"packageManager\": \"bun@1.4.2\",\n  \"workspaces\": [\n    \"cli\",\n    \"desktop\",\n    \"web\",\n    \"inference\",\n    \"integrations/*\",\n    \"packages/*\"\n  ],\n  \"scripts\": {\n    \"bootstrap\": \"bun scripts/bootstrap.ts\",\n    \"dev\": \"bun run scripts/dev.ts\",\n    \"devl\": \"bun run dev:version && bun run dev:client:local\",\n    \"dev:version\": \"bun run packages/version/scripts/generate-version.ts --dev\",\n    \"dev:client\": \"bun run cli/src/index.ts\",\n    \"dev:client:local\": \"MAGNITUDE_USE_LOCAL=1 bun run cli/src/index.ts\",\n    \"dev:pi\": \"bun "
+          },
+          {
+            "id": "S3",
+            "path": "packages/ai/examples/tool-use.ts",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/magnitudedev/magnitude/blob/05d65669d753d9e2a318a7e57c3b979d307d6f11/packages/ai/examples/tool-use.ts",
+            "excerpt": "import { Effect, Schema, Stream } from \"effect\"\nimport { FetchHttpClient } from \"@effect/platform\"\nimport {\n  Auth,\n  defineTool,\n  Model,\n  NativeChatCompletions,\n  PromptBuilder,\n} from \"../src/index.js\"\n\nconst weatherTool = defineTool({\n  name: \"get_weather\",\n  description: \"Get the current weather for a city.\",\n  inputSchema: Schema.Struct({ city: Schema.String }),\n  outputSchema: Schema.String,\n})\n\nconst openaiGpt4o = NativeChatCompletions.model({\n  id: \"openai/gpt-4o\",\n  modelId: \"gpt-4o\",\n  endpoint: \"https://api.openai.com/v1\",\n  contextWindow: 128_000,\n  maxOutputTokens: 16_384,\n  options: NativeChatCompletions.options,\n})\n\nconst apiKey = process.env.OPENAI_API_KEY\nif (!apiKey) throw new Error(\"Set OPENAI_API_KEY before running this example\")\n\nconst model = openaiGpt4o.bind({ auth: Auth.bearer(apiKey) })\n\nconst prompt = PromptBuilder.empty()\n  .system(\"You may call tools when they are useful.\")\n  .user(\"What's the weather in Tokyo right now?\")\n  .build()\n\nconst program = Effec"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Magnitude est un moteur d’inférence Rust qui répartit les poids d’un modèle entre GPU, RAM et SSD, permettant d’exécuter des modèles volumineux sur des ordinateurs de bureau classiques. Il cible les développeurs IA qui souhaitent déployer des LLMs sans infrastructure serveur dédiée.",
+      "business_idea": "• Cible : PME souhaitant automatiser la rédaction de documents ; Produit : Web‑app SaaS qui expose l’API de Magnitude via un backend FastAPI ; difference : Offre une solution locale‑first où les données restent sur le poste client, contrairement à un service cloud pure\n• Cible : Agences créatives ; Produit : Plugin Figma/Adobe qui invoque Magnitude pour générer du texte ou des variantes d’images ; difference : Intègre le moteur directement dans l’outil de design, éliminant le besoin d’appels externes"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81895,
+      "forks": 7801,
+      "gained": "483 stars today",
+      "gained_n": 483,
+      "lang_color": "#3572A5",
+      "category": "Application de bureau / Web UI pour exécution et entraînement de modèles IA",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "Unsloth propose une interface locale (desktop) et une UI web (Studio) permettant de charger, exécuter et entraîner des LLMs et modèles de diffusion sur Windows, Linux, macOS et WSL. L'utilisateur cible est le développeur ou data‑scientist qui veut tester rapidement des modèles sans infrastructure cloud.",
+      "workflow": "Entrée : fichier de modèle (GGUF, Qwen4, etc.) + jeu de données → Traitement : le moteur utilise le backend Vulkan/CPU/GPU via Tauri et le code Python du core pour l’inférence ou le fine‑tuning → Résultat : sortie du modèle (texte, image) affichée dans le studio ou sauvegardée sur disque. Limites : dépend des GPU disponibles, aucune preuve d’évolutivité multi‑node et la licence AGPL‑3.0 impose partage du code source modifié. [S1][S2][S3]",
+      "use_cases": "• Utilisateur : Consultant IA freelance ; Tâche : Fine‑tuner un petit LLM sur des documents clients en local ; Résultat : Modèle personnalisé livré en 2 h sans coût cloud\n• Utilisateur : Équipe produit d'une PME ; Tâche : Intégrer la génération d'images via Flux dans un prototype interne ; Résultat : Démo fonctionnelle en une journée, sans dépendance à un service SaaS externe",
+      "products": "• Cible : PME souhaitant internaliser la génération de texte ; Produit : Plateforme SaaS auto‑hébergée basée sur Unsloth Core, avec tableau de bord multi‑utilisateur ; difference : Ajoute gestion des comptes, facturation et API REST, alors que le dépôt brut ne fournit qu’une UI locale\n• Cible : Agences créatives ; Produit : Plugin Figma/Adobe qui invoque Unsloth Studio via un wrapper WebSocket ; difference : Expose la génération d’images directement dans l’outil de design, alors que le dépôt original ne propose qu’une UI séparée",
+      "monetization": "Acheteur : agence ou PME ; raison : gain de temps sur la création de contenus IA ; unité facturée : abonnement mensuel par utilisateur actif ; modèle : abonnement SaaS avec tarif hypothétique 30‑50 €/mois, justifié par le coût évité des services cloud d’inférence.",
+      "build_plan": "Périmètre : wrapper API + authentification + UI multi‑tenant. Brique réutilisée : core Python d’Unsloth et le CLI (S3). Travail à ajouter : couche API FastAPI, gestion des comptes, facturation Stripe, Dockerisation. Exclusions : support de clusters GPU, formation de modèles > 10 GB. Dépendances : Tauri CLI (S2), FastAPI, PostgreSQL. Coût estimé : 200 h de dev (≈ 4 semaines à plein temps) + licences cloud (hébergement Vercel/Fly).",
+      "limitations": "Contrainte établie : licence AGPL‑3.0 nécessite publication du code modifié. Inconnues : performances réelles sur GPU AMD, support de modèles futurs non listés. Maintenance : mise à jour du backend Tauri et des dépendances Python, coût non chiffré.",
+      "next_step": "Réaliser un test technique : déployer Unsloth Core dans un conteneur Docker et mesurer le temps d’inférence d’un modèle GGUF de 1 GB. Question utilisateur : « Quel serait le prix acceptable pour un accès illimité à l’inférence locale via votre SaaS ? »",
+      "assessment": "Score 7 reflète la maturité du produit (UI fonctionnelle, support multi‑OS) et la pertinence pour les objectifs du profil (prototype rapide, stack Python/TS). Fit_score reste neutre (5) faute d’indications précises sur la région ou le modèle de revenu souhaité. Les preuves proviennent des extraits S1‑S3 ; tout le reste est hypothétique.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "fbc351101eaa39e424fecd60fe9dc41a4a129854",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/unslothai/unsloth/blob/fbc351101eaa39e424fecd60fe9dc41a4a129854/README.md",
+            "excerpt": " \n     \n     \n \n \nUnsloth is the first desktop app to run and train models.\n \n\n \n   Features  •\n   Quickstart  •\n   Notebooks  •\n   Documentation \n \n\n \n   \n     \n   \n \n\n\n\n## ⭐ Features\nUnsloth works on **Windows, Linux, WSL** and **macOS**. We support **Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs** and the **Vulkan** backend.\n\n\n\n## 📥 Install\nUnsloth can be used in three ways: **[Unsloth Desktop](https://unsloth.ai/download)**, the desktop app; **[Unsloth Studio](https://unsloth.ai/docs/new/studio/)**, the web UI; or **Unsloth Core**, the code based version.\n\n\n\n#### Developer, Nightly, Uninstall\nTo see developer, nightly and uninstallation etc. instructions, see [advanced installation](#-advanced-installation).\n\n\n\n## 📥 Advanced Installation\nThe below advanced instructions are for Unsloth Studio. For Unsloth Core advanced installation, [view our docs](https://unsloth.ai/docs/get-started/install/pip-install#advanced-pip-installation).\n\n\n\n#### Developer / Nightly / Experimental installs: macOS, Linux, WSL:\nThe developer install builds from the `main` branch, which is the latest (nightly) source.\n```bash\ngit clone https://github.com/unslothai/unsloth\ncd unsloth\n./install.sh --local\nunsloth studio -p 8888\n```\nTo install into an isolated location, set `UNSLOTH_STUDIO_HOME`:\n```bash\nUNSLOTH_STUDIO_HOME=\"$PWD/.studio\" ./install.sh --local\nUNSLOTH_STUDIO_HOME=\"$PWD/.studio\" unsloth studio -p 8888\n```\nThen to update:\n```bash\ncd unsloth && git pull\n./install.sh --local\nunsloth studio -p 8888\n```\n\n\n\n#### Developer / Nightly / Experimental installs: Windows PowerShell:\nThe developer install builds from the `main` branch, which is the latest (nightly) source.\n```powershell\ngit clone https://github.com/unslothai/unsloth.git\ncd unsloth\nSet-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned\n.\\install.ps1 --local\nunsloth studio -p 8888\n```\nTo install into an isolated location, set `UNSLOTH_STUDIO_HOME`:\n```powershell\n$env:UNSLOTH_STUDIO_HOME=\"$PWD\\.studio\"; .\\install.ps1 --local\n$env:UNSLOTH_STUDIO_HOME=\"$PWD\\.studio\"; unsloth studio -p 8888\n```\nThen to update:\n```powershell\ncd unsloth; git pull\n.\\install.ps1 --local\nunsloth studio -\n\n#### Uninstall\n\n**"
+          },
+          {
+            "id": "S2",
+            "path": "studio/package.json",
+            "kind": "dépendances",
+            "url": "https://github.com/unslothai/unsloth/blob/fbc351101eaa39e424fecd60fe9dc41a4a129854/studio/package.json",
+            "excerpt": "{\n  \"name\": \"unsloth-studio-tauri-cli\",\n  \"version\": \"0.0.0\",\n  \"private\": true,\n  \"description\": \"Lockfile holder for @tauri-apps/cli used by the desktop release workflow. Not a real npm package; `npm ci --prefix studio` resolves the pinned Tauri CLI from this directory's package-lock.json.\",\n  \"license\": \"AGPL-3.0-only\",\n  \"devDependencies\": {\n    \"@tauri-apps/cli\": \"2.10.1\"\n  }\n}\n"
+          },
+          {
+            "id": "S3",
+            "path": "cli.py",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/unslothai/unsloth/blob/fbc351101eaa39e424fecd60fe9dc41a4a129854/cli.py",
+            "excerpt": "# SPDX-License-Identifier: AGPL-3.0-only\n# Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0\n\nimport sys\n\n# Match the console-script setup before importing commands.\nif __name__ == \"__main__\":\n    sys.argv[0] = \"unsloth\"\n\nfrom unsloth_cli import app\n\nif __name__ == \"__main__\":\n    app()\n"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Unsloth propose une interface locale (desktop) et une UI web (Studio) permettant de charger, exécuter et entraîner des LLMs et modèles de diffusion sur Windows, Linux, macOS et WSL. L'utilisateur cible est le développeur ou data‑scientist qui veut tester rapidement des modèles sans infrastructure cloud.",
+      "business_idea": "• Cible : PME souhaitant internaliser la génération de texte ; Produit : Plateforme SaaS auto‑hébergée basée sur Unsloth Core, avec tableau de bord multi‑utilisateur ; difference : Ajoute gestion des comptes, facturation et API REST, alors que le dépôt brut ne fournit qu’une UI locale\n• Cible : Agences créatives ; Produit : Plugin Figma/Adobe qui invoque Unsloth Studio via un wrapper WebSocket ; difference : Expose la génération d’images directement dans l’outil de design, alors que le dépôt original ne propose qu’une UI séparée"
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24909,
+      "forks": 2483,
+      "gained": "305 stars today",
+      "gained_n": 305,
+      "lang_color": "#3572A5",
+      "category": "serveur d'inférence LLM",
+      "eligible": true,
+      "score": 7,
+      "fit_score": 5,
+      "summary": "oMLX est un serveur d’inférence LLM optimisé pour les Mac Apple Silicon, accessible via la barre de menu macOS. Il cible les développeurs et chercheurs qui souhaitent exécuter localement des modèles texte, VLM, OCR ou d’embeddings sans dépendre du cloud.",
+      "workflow": "Entrée : fichier de modèle (ex. llama‑3b) placé dans un répertoire spécifié → Traitement : le serveur oMLX charge le modèle, applique le batching continu et le cache KV SSD, puis répond aux requêtes HTTP via l’API CLI « omlx serve » [ S1 , S3 ] → Résultat : réponses de texte ou de vision renvoyées au client, avec latence réduite grâce au batching. Limite : nécessite macOS 15+, Apple Silicon et les kernels natifs pour les meilleures performances [ S1 ].",
+      "use_cases": "• Utilisateur : Développeur d’application SaaS ; Tâche : Intégrer un modèle de génération de texte dans une API interne ; Résultat : Réponses en temps réel avec 30 × plus de vitesse grâce aux kernels personnalisés\n• Utilisateur : Chercheur en vision‑langage ; Tâche : Tester rapidement plusieurs VLM sur un Mac M3 Ultra ; Résultat : Évaluation locale sans coût cloud, stockage des poids en SSD pour rechargement instantané",
+      "products": "• Cible : PME de création de contenu ; Produit : Interface web de génération d’articles via oMLX ; difference : Exécution locale évite les frais d’API cloud et garantit la confidentialité des données\n• Cible : Agences de marketing ; Produit : Outil d’extraction OCR et d’enrichissement de texte intégré à oMLX ; difference : Combine OCR et embeddings en un seul serveur local, réduisant la latence et les coûts d’appels externes",
+      "monetization": "Facturation à l’usage (nombre de requêtes ou tokens traités) auprès des entreprises qui souhaitent garder leurs données en interne ; modèle d’abonnement mensuel hypothétique 30‑80 € selon le volume, justifié par les économies cloud et le support dédié.",
+      "build_plan": "Périmètre : wrapper web (Next.js) + API FastAPI qui appelle oMLX via CLI [ S3 ]; réutiliser le serveur existant, ajouter l’authentification et la facturation Stripe ; travail supplémentaire ≈ 200 h de dev front + 120 h back ; exclure le développement de nouveaux kernels natifs ; dépendances : Python 3.12, nanobind 3.1.0, mlx 0.32.5, Docker pour le déploiement ; coût estimé ≈ 2 k€ d’infrastructure cloud (VM macOS) et licences éventuelles.",
+      "limitations": "Fonctionne uniquement sur macOS 15+ Apple Silicon, nécessite les kernels natifs pour les meilleures performances [ S1 ]; licence du projet non vérifiée [ S2 ]; maintenance des modèles et du cache SSD à prévoir.",
+      "next_step": "Tester le lancement d’un serveur oMLX avec un modèle petit (ex. llama‑3b) et mesurer le débit ; interroger un product‑owner potentiel sur la valeur d’une solution locale vs cloud.",
+      "assessment": "Score 7 reflète la maturité du code (serveur fonctionnel, CLI documentée) et la pertinence pour le profil (full‑stack, IA locale). Le fit_score reste neutre (5) faute de contraintes de région ou de budget spécifiques. Les preuves sont limitées aux extraits README et code [ S1‑S3 ]; plusieurs aspects (licence, support, coûts réels) restent non établis dans les extraits.",
+      "evidence_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "3cd3ec7c1d8fa3ab833a22b1be8cc2b0b028db76",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/jundot/omlx/blob/3cd3ec7c1d8fa3ab833a22b1be8cc2b0b028db76/README.md",
+            "excerpt": " \n   \n     \n     \n     \n   \n \n\n oMLX \n  LLM inference, optimized for your Mac  Continuous batching and tiered KV caching, managed directly from your menu bar. \n\n \n   \n   \n   \n \n\n \n   junkim.dot@gmail.com  ·  https://omlx.ai/me \n \n\n \n   Install  ·\n   Quickstart  ·\n   Features  ·\n   Models  ·\n   CLI Configuration  ·\n   Benchmarks  ·\n   oMLX.ai \n \n\n \n   English  ·\n   中文  ·\n   한국어  ·\n   日本語  ·\n   Italiano \n \n\n---\n\n \n   \n \n\n\n\n## Install\n\n\n\n# No full Xcode? brew install jundot/omlx/omlx installs without the kernels\n\n\n\n# No full Xcode? make install-no-kernels installs without the kernels\nmake mcp                    # Optional: MCP support, restart `omlx serve` to load it\n```\n\nRequires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5).\n\n> **Note on native custom kernels:** GLM-5.2, MiniMax M3, and Qwen3.5 need them.\n> Without them those families silently fall back to much slower generic paths --\n> for GLM-5.2 the fused DSA prefill is roughly 30x faster with the kernels\n> (measured 845 vs ~29 tok/s on an M3 Ultra), and the fallback also uses more\n> memory (#2137). `make install` builds them and checks that each one loads. That\n> ne\n\n## Quickstart\n\n\n\n# Managed background server (macOS app or Homebrew install)\nomlx start\nomlx stop\nomlx restart\n\n\n\n## Features\n\nSupports text LLMs, vision-language models (VLM), OCR models, embeddings, an"
+          },
+          {
+            "id": "S2",
+            "path": "pyproject.toml",
+            "kind": "dépendances",
+            "url": "https://github.com/jundot/omlx/blob/3cd3ec7c1d8fa3ab833a22b1be8cc2b0b028db76/pyproject.toml",
+            "excerpt": "[build-system]\nrequires = [\n    \"setuptools>=61.0\",\n    \"wheel\",\n    \"cmake>=3.27\",\n    # Pin nanobind to match the ABI version MLX 0.32.5 was built with\n    # (MLX pins nanobind v3.1.0 via FetchContent in its CMakeLists.txt).\n    # A mismatched nanobind isolates the `mlx` NB_DOMAIN, so custom kernel\n    # extensions (omlx.custom_kernels.*) reject every mlx.core.array at the\n    # type caster with `incompatible function arguments`.\n    \"nanobind==3.1.0\",\n    \"mlx==0.32.5\",\n]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"omlx\"\ndynamic = [\"version\"]\ndescription = \"LLM inference serv"
+          },
+          {
+            "id": "S3",
+            "path": "omlx/cli.py",
+            "kind": "extrait technique non exécuté",
+            "url": "https://github.com/jundot/omlx/blob/3cd3ec7c1d8fa3ab833a22b1be8cc2b0b028db76/omlx/cli.py",
+            "excerpt": "#!/usr/bin/env python3\n# SPDX-License-Identifier: Apache-2.0\n\"\"\"\nCLI for oMLX.\n\nCommands:\n    omlx serve --model-dir /path/to/models    Start multi-model server\n\nUsage:\n    # Multi-model serving\n    omlx serve --model-dir /path/to/models\n\n    # With pinned models\n    omlx serve --model-dir /path/to/models --pin llama-3b,qwen-7b\n\"\"\"\n\nimport argparse\nimport asyncio\nimport contextlib\nimport errno\nimport faulthandler\nimport math\nimport os\nimport socket\nimport sys\nfrom pathlib import Path\n\nfrom ._version import __version__\nfrom .torch_runtime import latest_transformers, torch_runtime\n\n\ndef _positive_float(value: str) -> float:\n    try:\n        parsed = float(value)\n    except ValueError as exc:\n        raise argparse.ArgumentTypeError(\"must be a number\") from exc\n    if not math.isfinite(parsed) or parsed <= 0:\n        raise argparse.ArgumentTypeError(\"must be a finite number greater than 0\")\n    return parsed\n\n\ndef _positive_int(value: str) -> int:\n    try:\n        parsed = int(value)\n    "
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "oMLX est un serveur d’inférence LLM optimisé pour les Mac Apple Silicon, accessible via la barre de menu macOS. Il cible les développeurs et chercheurs qui souhaitent exécuter localement des modèles texte, VLM, OCR ou d’embeddings sans dépendre du cloud.",
+      "business_idea": "• Cible : PME de création de contenu ; Produit : Interface web de génération d’articles via oMLX ; difference : Exécution locale évite les frais d’API cloud et garantit la confidentialité des données\n• Cible : Agences de marketing ; Produit : Outil d’extraction OCR et d’enrichissement de texte intégré à oMLX ; difference : Combine OCR et embeddings en un seul serveur local, réduisant la latence et les coûts d’appels externes"
+    },
+    {
+      "name": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "language": "",
+      "stars": 53433,
+      "forks": 5169,
+      "gained": "1,076 stars today",
+      "gained_n": 1076,
+      "lang_color": "#8b8b8b",
+      "category": "liste de ressources / agrégateur de contenus",
+      "eligible": true,
+      "score": 6,
+      "fit_score": 5,
+      "summary": "Une collection organisée de ressources sur le travail à distance, destinée aux professionnels cherchant des articles, vidéos, offres d'emploi et communautés. Le public cible est tout travailleur ou recruteur intéressé par le télétravail.",
+      "workflow": "Entrée : l'utilisateur consulte le dépôt sur GitHub ou clone le repo. Traitement : le README expose des sections (articles, vidéos, job boards, etc.) classées par type et langue. Résultat : l'utilisateur accède à une liste de liens pertinents qu'il peut parcourir ou intégrer dans ses propres outils. Limites : le contenu dépend de contributions volontaires et n'est pas vérifié pour actualité ou exhaustivité. [S1]",
+      "use_cases": "• Utilisateur : Freelance en développement web ; Tâche : Trouver rapidement des articles et podcasts pour améliorer sa productivité en télétravail ; Résultat : Accès à une sélection curée de ressources actualisées, réduisant le temps de recherche\n• Utilisateur : RH d'une PME ; Tâche : Identifier des plateformes d'annonces d'emplois à distance pour publier des offres ; Résultat : Liste prête à l'emploi de job boards et agrégateurs, facilitant la diffusion des postes",
+      "products": "• Cible : Indépendants souhaitant un tableau de bord personnalisé ; Produit : Web app qui consomme le markdown du repo via l'API GitHub, filtre par langue et catégorie, et propose des notifications quotidiennes ; difference : Transforme la simple liste statique en service actif avec filtres, favoris et alertes\n• Cible : Agences de recrutement spécialisées en remote ; Produit : Extension Chrome qui injecte un bouton \"Sauvegarder\" sur chaque lien du tableau, stocke les ressources dans une base Supabase et génère des rapports d'utilisation ; difference : Ajoute une couche de suivi et de partage interne, absent du dépôt original",
+      "monetization": "Acheteur : agences ou freelancers payant pour des fonctionnalités avancées (alertes, sauvegarde, rapports). Raison : gain de temps et centralisation. Unité facturée : abonnement mensuel par utilisateur. Hypothèse de prix : 8‑15 € / mois selon le plan, justifiée par la valeur de la curation automatisée et les coûts d'hébergement cloud modestes.",
+      "build_plan": "Périmètre : interface web simple + API GitHub, stockage Supabase. Brique réutilisée : récupération du markdown via fetch, UI React/Next.js. Travail à ajouter : filtres dynamiques, système de notifications, authentification. Exclusions : traduction automatique du contenu, IA de recommandation. Dépendances : GitHub API, Supabase, Vercel. Coût estimé : < 30 €/mois d'infrastructure. Délai : 3‑4 semaines de développement intensif.",
+      "limitations": "Contenu dépendant de contributions volontaires → peut devenir obsolète; licence non vérifiée → risque juridique; aucune garantie de disponibilité des liens externes. Maintenance requise pour actualiser les sections et gérer les ruptures de lien.",
+      "next_step": "Réaliser un prototype d'extraction du README et afficher les catégories dans une page Next.js ; demander à un freelance s'il trouve la liste de ressources suffisante pour son quotidien.",
+      "assessment": "Score 6 reflète la pertinence du dépôt pour créer un produit de curation de ressources remote, aligné avec le profil recherchant des outils B2B SaaS. Fit_score reste neutre (5) faute de critères de région ou de budget spécifiques. La plupart des affirmations reposent sur le README, d'où le manque de preuves supplémentaires.",
+      "evidence_ids": [
+        "S1"
+      ],
+      "profile_loaded": true,
+      "evidence": {
+        "revision": "d7c1d773841358f72212c4c1a123adff6af56c78",
+        "sources": [
+          {
+            "id": "S1",
+            "path": "README.md",
+            "kind": "documentation auteur",
+            "url": "https://github.com/lukasz-madon/awesome-remote-job/blob/d7c1d773841358f72212c4c1a123adff6af56c78/README.md",
+            "excerpt": "\n\n# Awesome Remote Job [ ](https://github.com/sindresorhus/awesome) [ ](https://www.trackawesomelist.com/lukasz-madon/awesome-remote-job/)\r\n\r\nA curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecommuting) resources.\r\n\r\n\n\n## Languages\r\n\r\n- [English (default)](README.md)\r\n- [Español](README.es.md)\r\n- [Français](README.fr.md)\r\n- [简体中文](README.zh.md)\r\n- [日本語](README.ja.md)\r\n\r\n*To contribute, click README.md and then the pencil icon. Make your changes and click the \"Propose file change\" button to submit a pull request. Make sure to follow [the contributions guidelines](CONTRIBUTING.md).*\r\n\r\n\n\n## Table of Contents\r\n\r\n \r\n\r\n- [Awesome Remote Job  ](#awesome-remote-job--)\r\n  - [Languages](#languages)\r\n  - [Table of Contents](#table-of-contents)\r\n  - [Articles \\& Posts](#articles--posts)\r\n  - [Videos](#videos)\r\n  - [Books](#books)\r\n  - [Humor](#humor)\r\n  - [Job boards](#job-boards)\r\n  - [Job boards aggregators](#job-boards-aggregators)\r\n  - [Housing](#housing)\r\n  - [Relocation Incentives](#relocation-incentives)\r\n  - [Interviewing](#interviewing)\r\n  - [Events](#events)\r\n  - [Newsletters](#newsletters)\r\n  - [Podcasts](#podcasts)\r\n  - [Companies with \"remote DNA\"](#companies-with-remote-dna)\r\n  - [Q\\&A](#qa)\r\n  - [Communities](#communiti\n\n## Articles & Posts\r\n  1. [3 mistakes to avoid if you want to get hired remotely](https://x-team.com/blog/mistakes-remote-developers)\r\n  1. [5 Things I've Learned From Working Remotely](https://www.donedone.com/blog/five-things-ive-learned-working-remotely)\r\n  1. [5 Tricks to Get More Done While Working Remotely](https://rdutel.medium.com/working-remotely-getting-things-done-38dcd0413733)\r\n  1. [8 tips that will make you a more active, healthier remote developer](https://x-team.com/blog/how-to-be-healthy-remote)\r\n  1. [10 Lessons from 4 Years Working Remotely at Automattic](https://whenihavetime.com/2014/07/08/10-lessons-from-4-years-working-\n\n## Videos\r\n  1. [David Copeland: The Effective Remote Developer](https://www.infoq.com/presentations/effective-remote-developer-2017/)\r\n  1. [Fluent 2013: Mike Hostetler, “Remote Working Works!”](https://www.youtube.com/watch?v=23oBUH270YU)\r\n  1. [Jason Fr"
+          }
+        ],
+        "notes": []
+      },
+      "eli5": "Une collection organisée de ressources sur le travail à distance, destinée aux professionnels cherchant des articles, vidéos, offres d'emploi et communautés. Le public cible est tout travailleur ou recruteur intéressé par le télétravail.",
+      "business_idea": "• Cible : Indépendants souhaitant un tableau de bord personnalisé ; Produit : Web app qui consomme le markdown du repo via l'API GitHub, filtre par langue et catégorie, et propose des notifications quotidiennes ; difference : Transforme la simple liste statique en service actif avec filtres, favoris et alertes\n• Cible : Agences de recrutement spécialisées en remote ; Produit : Extension Chrome qui injecte un bouton \"Sauvegarder\" sur chaque lien du tableau, stocke les ressources dans une base Supabase et génère des rapports d'utilisation ; difference : Ajoute une couche de suivi et de partage interne, absent du dépôt original"
+    }
+  ]
+}
